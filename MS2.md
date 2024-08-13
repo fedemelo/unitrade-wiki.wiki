@@ -10,17 +10,19 @@ Four problems were selected from the [Problems 202420 Padlet](https://uniandes.p
 
 ## 2. Interview Structure
 
-Each interview is structured to cater to the specific topic that the problem encompasses. The only common elements shared by all four interviews are the introduction, where the interviewer introduces themselves and explains the purpose of the interview.
+Each interview is structured to cater to the specific topic that the problem encompasses. The only common element shared by all four interviews is the introduction, where the interviewer introduces themselves and explains the purpose of the interview.
 
 The following subsections show the questions written for each interview. The first subsection focuses on the introduction, where some freedom is given to the interviewer. The subsections after that one show the questions for each interview based on its topic. Under each question, the purpose for making the question is written.
 
 ### Introduction
 
+In the introduction, the interviewer must introduce himself and explain the purpose of the interview. It is crucial for the interviewer to ask permission to record, in case the interview is being recorded. Then, the interviewer must ask questions aimed at determining the interviewee's background. The suggested questions are asking for name, age and occupation.
+
 Each interviewer is free to integrate these questions into the introductory conversation as they see fit. Below is an example of a possible structure:
 
 General introduction:
 
-“Hello, my name is [Your Name], and I’m conducting this interview as part of a class on Mobile Application Design. The purpose of this interview is to gather your thoughts on building a mobile application that addresses a well-recognized problem on campus..."
+“Hello, my name is <name>, and I’m conducting this interview as part of a class on Mobile Application Design. The purpose of this interview is to gather your thoughts on building a mobile application that addresses a well-recognized problem on campus... Is it fine if I record this interview?..."
 
 **Purpose:** Establish rapport, set the context for the interview, and ensure the interviewee understands the purpose of the discussion.
 
@@ -28,7 +30,7 @@ Background questions:
 
 1. *“Could you please tell me your name?”*
    
-   **Purpose:** Get to know the interviewee and establish a personal connection.
+   **Purpose:** Get to know the interviewee and know their name for reference during the interview.
 
 2. *“May I ask how old you are?”*
    
