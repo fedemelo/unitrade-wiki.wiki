@@ -1,0 +1,159 @@
+# Micro-sprint 2 Deliverable
+
+## 1. Selection of Problems
+
+Four problems were selected from the [Problems 202420 Padlet](https://uniandes.padlet.org/vn_gomez/problems-202420-i7b4direr70t7v5o). The selected problems are titled:
+1. University Marketplace/Bartending App
+2. Los Andes Parking App
+3. Student Brigade
+4. Green Campus
+
+## 2. Interview Structure
+
+Each interview is structured to cater to the specific topic that the problem encompasses. The only common elements shared by all four interviews are the introduction, where the interviewer introduces themselves and explains the purpose of the interview.
+
+The following subsections show the questions written for each interview. The first subsection focuses on the introduction, where some freedom is given to the interviewer. The subsections after that one show the questions for each interview based on its topic. Under each question, the purpose for making the question is written.
+
+### Introduction
+
+Each interviewer is free to integrate these questions into the introductory conversation as they see fit. Below is an example of a possible structure:
+
+General introduction:
+
+“Hello, my name is [Your Name], and I’m conducting this interview as part of a class on Mobile Application Design. The purpose of this interview is to gather your thoughts on building a mobile application that addresses a well-recognized problem on campus..."
+
+**Purpose:** Establish rapport, set the context for the interview, and ensure the interviewee understands the purpose of the discussion.
+
+Background questions:
+
+1. *“Could you please tell me your name?”*
+   
+   **Purpose:** Get to know the interviewee and establish a personal connection.
+
+2. *“May I ask how old you are?”*
+   
+   **Purpose:** Understand the demographic profile of the interviewee, which may impact their perspective on the problem.
+
+3. *“What is your current occupation?”*
+   
+   **Purpose:** Gain insight into the interviewee's daily life and responsibilities, which may influence their experience with the problem.
+
+### Questions for Problem 1: University Marketplace/Bartending App
+
+1. *Have you ever been in a class where you needed extra materials?*
+
+   **Purpose:** Determine the frequency and necessity of additional materials among students.
+
+2. *Did you have trouble finding them, or were they so expensive that you had to find an alternative?*
+
+   **Purpose:** Identify potential barriers students face in acquiring necessary materials.
+
+3. *Do you still have materials from a class that you no longer need?*
+
+   **Purpose:** Assess the potential supply of second-hand materials available within the student community.
+
+4. *How often do you use academic materials after the course ends?*
+
+   **Purpose:** Understand the lifespan of academic materials and their value post-course.
+
+5. *Would you be open to the possibility of buying these types of materials from other students?*
+
+   **Purpose:** Gauge interest in a peer-to-peer marketplace for academic materials.
+
+6. *Would you be open to the possibility of selling these types of materials to other students?*
+
+   **Purpose:** Assess the willingness of students to participate in a second-hand marketplace.
+
+### Questions for Problem 2: Los Andes Parking App
+
+1. *What is the average time it takes you to find a parking spot?*
+
+   **Purpose:** Understand the scope of the parking problem in terms of time lost.
+
+2. *On average, how many different parking lots do you need to visit before finding one with availability?*
+
+   **Purpose:** Measure the inefficiency in the current parking system and identify potential areas for improvement.
+
+3. *Have you ever arrived late to class because you were trying to find a parking spot?*
+
+   **Purpose:** Determine the impact of parking difficulties on academic performance and punctuality.
+
+4. *Finally, do you think finding a parking spot is a problem that you and others experience?*
+
+   **Purpose:** Confirm whether the parking issue is widespread and recognized as a significant problem by the community.
+
+### Questions for Problem 3: Student Brigade
+
+**Questions for those who have been in emergency situations:**
+
+1. *How long did it take for the brigadiers to respond to the emergency?*
+
+   **Purpose:** Assess the efficiency and responsiveness of the current emergency response system.
+
+2. *Can you describe your experience with reporting emergencies on campus?*
+
+   **Purpose:** Understand the user experience and identify potential pain points in the emergency reporting process.
+
+3. *What methods are currently available for communicating with the emergency response team?*
+
+   **Purpose:** Identify existing communication channels and evaluate their effectiveness.
+
+4. *Have you ever been in a situation where you needed to contact the emergency response team? If so, what was the situation, and how did it unfold?*
+
+   **Purpose:** Gather detailed accounts of emergency situations to understand the practical challenges faced by students.
+
+5. *How often do you feel the need for a faster or more direct communication method?*
+
+   **Purpose:** Determine the demand for improved or alternative communication methods in emergencies.
+
+6. *How important is it to you that emergency communications are kept private and secure?*
+
+   **Purpose:** Assess the significance of privacy and security concerns in emergency communications.
+
+**Questions for brigadiers:**
+
+1. *Can you describe your role and responsibilities as a brigadier during campus emergencies?*
+
+   **Purpose:** Understand the duties and challenges faced by brigadiers in their role.
+
+2. *Currently, when an emergency occurs, by what means do you receive alerts?*
+
+   **Purpose:** Identify the communication channels used by brigadiers and assess their reliability.
+
+3. *Have you ever missed an alert? If so, why?*
+
+   **Purpose:** Determine the effectiveness of the alert system and identify any gaps or issues.
+
+4. *How quickly are you typically able to respond to emergencies once you are notified?*
+
+   **Purpose:** Measure the response time of brigadiers and identify factors that influence it.
+
+5. *Have you ever encountered situations where communication breakdowns occurred? If so, can you describe them?*
+
+   **Purpose:** Identify potential weaknesses in the communication system during emergencies and gather insights for improvement.
+
+### Questions for Problem 4: Green Campus
+
+1. *How do you currently find information about recycling stations, bike-sharing locations, or other sustainable features on campus?*
+
+   **Purpose:** Understand the accessibility and visibility of sustainability information on campus.
+
+2. *Have you ever struggled to locate sustainability-related events or resources on campus? Can you describe a recent experience?*
+
+   **Purpose:** Identify challenges students face in accessing sustainability resources and events.
+
+3. *What would make it easier for you to access sustainable resources, like local farmers' markets or community gardens, on campus?*
+
+   **Purpose:** Gather suggestions for improving the availability and accessibility of sustainable resources.
+
+4. *How do you usually hear about sustainability events or activities? Do you find the information easy to locate?*
+
+   **Purpose:** Evaluate the effectiveness of current communication channels for promoting sustainability initiatives.
+
+5. *What challenges do you face when trying to participate in sustainability efforts on campus?*
+
+   **Purpose:** Identify barriers that prevent students from engaging in sustainability initiatives.
+
+6. *What do you think could be done to increase awareness and participation in sustainability initiatives at the university?*
+
+   **Purpose:** Gather ideas for enhancing student involvement in sustainability efforts and improving overall awareness.
