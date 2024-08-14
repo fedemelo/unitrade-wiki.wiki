@@ -202,4 +202,9 @@ Background questions:
 
 
 ### Interview 1: Nicolas Saavedra
+### Interview 2
+- Interviewer: Mariana Ruiz Giraldo
+- Interviewee: Daniel Arango Cruz
+- [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/m_ruizg_uniandes_edu_co/EYoXzvz9pIpKsp2mIx0iTPwBFrSIpc3ZCH1-UgY_BwSLow?e=WF0Qxq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+- [Interview transcript.pdf](https://github.com/user-attachments/files/16615689/Interview.transcript.pdf)
 
