@@ -68,21 +68,54 @@ Background questions:
 
 ### Questions for Problem 2: Los Andes Parking App
 
-1. *What is the average time it takes you to find a parking spot?*
+1. *Do you use the university's parking lot regularly? Or do you use other parking lots?*
 
-   **Purpose:** Understand the scope of the parking problem in terms of time lost.
+   **Purpose:** To understand the interviewee’s typical parking behavior and preferences, including whether they rely on the university parking lot or seek alternatives.
 
-2. *On average, how many different parking lots do you need to visit before finding one with availability?*
+2. *At what time of the day do you usually try to find a parking spot?*
 
-   **Purpose:** Measure the inefficiency in the current parking system and identify potential areas for improvement.
+   **Purpose:** To identify the peak hours of parking lot usage and understand if the time of day affects the interviewee's ability to find a parking spot.
 
-3. *Have you ever arrived late to class because you were trying to find a parking spot?*
+3. *Can you tell me more about the last time you used that parking lot? What was your experience like?*
 
-   **Purpose:** Determine the impact of parking difficulties on academic performance and punctuality.
+   **Purpose:** To gather specific insights into the interviewee's recent parking experiences, highlighting any challenges or positive aspects they encountered.
 
-4. *Finally, do you think finding a parking spot is a problem that you and others experience?*
+4. *Have you ever had to visit many parking lots before finding one with availability? On average, how many different parking lots do you need to visit before finding one with availability?*
 
-   **Purpose:** Confirm whether the parking issue is widespread and recognized as a significant problem by the community.
+   **Purpose:** To assess the extent of the parking issue and determine how often and how much effort the interviewee must exert to find a parking spot.
+
+5. *What are the main reasons you choose to park at the parking lot you usually do?*
+
+   **Purpose:** To uncover the interviewee’s motivations and decision-making factors when selecting a parking lot.
+
+6. *Could you describe step-by-step how you find a parking spot at the university lot?*
+
+   **Purpose:** To get a detailed understanding of the process the interviewee follows to find parking, which can help identify specific pain points or inefficiencies.
+
+7. *Which step in the process of finding a parking spot is the most time-consuming or difficult for you? Can you quantify this? (e.g., “I usually wait 30 minutes in line.”)*
+
+   **Purpose:** To pinpoint the most significant challenges and quantify the time or effort associated with each step of the parking process.
+
+8. *If you could take out or avoid one step in the parking process, which would it be?*
+
+   **Purpose:** To identify the steps in the parking process that the interviewee finds most problematic and would like to see improved or eliminated.
+
+9. *How often do you experience problems with parking at the university?*
+
+   **Purpose:** To gauge the frequency of parking issues and determine how consistently the interviewee encounters difficulties.
+
+10. *What is the maximum you would pay to have a reliable parking solution? Are you currently paying for any parking or related solutions?*
+
+    **Purpose:** To assess the interviewee’s willingness to pay for a parking solution and understand if they are already investing in parking services.
+
+11. *As a student, how does the parking situation impact your academic/work life?*
+
+    **Purpose:** To explore the broader effects of parking challenges on the interviewee’s academic or professional responsibilities.
+
+12. *Do you feel that better information about parking availability would significantly improve your experience?*
+
+    **Purpose:** To determine the interviewee's perception of the value of real-time parking information and its potential impact on their parking experience.
+
 
 ### Questions for Problem 3: Student Brigade
 
