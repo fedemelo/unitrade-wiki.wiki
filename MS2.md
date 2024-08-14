@@ -159,3 +159,14 @@ Background questions:
 6. *What do you think could be done to increase awareness and participation in sustainability initiatives at the university?*
 
    **Purpose:** Gather ideas for enhancing student involvement in sustainability efforts and improving overall awareness.
+
+
+## 3. Interview Insights
+
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|---------------|-----------|----------|----------|----------|
+|               |           |          |          |          |
+
+
+### Interview 1: Nicolas Saavedra
+
