@@ -201,7 +201,17 @@ Background questions:
 |               |           |          |          |          |
 
 
-### Interview 1: Nicolas Saavedra
+### Interview 1:
+- Interviewer: Ernesto Carlos Perez
+- Interviewee: Nicolas Saavedra
+
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|---------------|-----------|----------|----------|----------|
+| 1 |Students from certain programs/careers are constantly required to buy materials to be able to do their course activities.| The user expresses some stress because the students are expected to buy materials on their own which can sometimes be hard to do.         | Without the materials the students can not complete the course or will be heavily punished on their grades.| Students from all carrer, however the problematic        | Students from all careers, however the problematic is more present in careers like electrical engineering, medicine, design, etc., which constantly need materials.
+| 2 |           |          |          |          |
+| 3 |           |          |          |          |
+| 4 |           |          |          |          |
+
 ### Interview 2
 - Interviewer: Mariana Ruiz Giraldo
 - Interviewee: Daniel Arango Cruz
