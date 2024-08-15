@@ -225,12 +225,15 @@ Background questions:
 - Interviewer: Santiago Martínez Novoa
 - Interviewee: Gabriel Eduardo Ardila Carrillo
 
+
 | **Situation** | **What?** | **How?** | **Why?** | **Who?** |
 |---------------|-----------|----------|----------|----------|
-| 1 |           |          |          |          |
-| 2 |           |          |          |          |
-| 3 |           |          |          |          |
-| 4 |           |          |          |          |
+| 1 | Lack of communication between students who already took a class and have the materials and those who need the materials. | Build a platform that connects students who have completed a class with students currently enrolled. | Facilitate the exchange of materials to reduce waste and promote sharing within the community. | University students who have completed the course and those currently enrolled. |
+| 2 | Students don’t reuse materials after a class ends. | Enable a buy/sell/trade feature for second-hand academic materials on the platform. | Encourage reuse, prevent materials from being forgotten or discarded, and save students money. | Students who have finished the course and students currently taking it. |
+| 3 | Some classes require materials that come in bulk quantities, leading to leftover or excess material. | Create a system to share or split the cost of materials with other students or to donate excess materials through the platform. | Minimize waste and reduce costs by redistributing unused materials. | Students in classes that require bulk materials (e.g., art, chemistry, etc.). |
+| 4 | Existing marketplaces lack specificity, making it hard to find materials, and the process is slow due to intermediaries. | Develop a student-focused platform with categorized listings for academic materials and direct peer-to-peer interactions. | Provide a more efficient and relevant way to buy/sell materials within the university community without intermediaries. | Students seeking materials or trying to sell/donate their used materials. |
+| 5 | Materials for electrical classes are very expensive and unaffordable for many students. | Allow students to pool resources or buy discounted second-hand materials on the platform. Also, explore group-buying options for expensive materials. | Make costly materials more affordable by enabling shared purchases and resale of electrical equipment. | Students enrolled in electrical and similar technical courses. |
+
 
 - [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/m_ruizg_uniandes_edu_co/EYoXzvz9pIpKsp2mIx0iTPwBFrSIpc3ZCH1-UgY_BwSLow?e=WF0Qxq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 - [Audio with key information](https://github.com/user-attachments/files/16615689/Interview.transcript.pdf)
