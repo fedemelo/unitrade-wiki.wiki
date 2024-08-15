@@ -235,6 +235,6 @@ Background questions:
 | 5 | Materials for electrical classes are very expensive and unaffordable for many students. | Allow students to pool resources or buy discounted second-hand materials on the platform. Also, explore group-buying options for expensive materials. | Make costly materials more affordable by enabling shared purchases and resale of electrical equipment. | Students enrolled in electrical and similar technical courses. |
 
 
-- [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/m_ruizg_uniandes_edu_co/EYoXzvz9pIpKsp2mIx0iTPwBFrSIpc3ZCH1-UgY_BwSLow?e=WF0Qxq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
-- [Audio with key information](https://github.com/user-attachments/files/16615689/Interview.transcript.pdf)
+- [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/s_martinezn_uniandes_edu_co/Ea9hVZlGniBOnbL0EDp-iJwBmzooWLVLAKDLiieaUZ-25g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=NnLVtC)
+- [Audio with key information](https://uniandes-my.sharepoint.com/:u:/g/personal/s_martinezn_uniandes_edu_co/EfiXXBF1qrFMhqmK953HJ2YBDSeyXZ28mLEPWT1NzxndqQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=td9HhD)
 
