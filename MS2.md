@@ -241,7 +241,7 @@ The brainstorming process was followed by the team on the class on Wednesday, Au
 
 The first stage of the Brainstorming process was Divergence. This stage is characterized by the generation of a wide range of ideas, without any restrictions. The methodology used to achieve this was a Padlet postit board, where the team members could write down their ideas freely. We were also gathered on-site so that any ideas written could be discussed by the team. The following image shows the Padlet board used for the Brainstorming process:
 
-#TODO: Add board
+<img width="1318" alt="Divergence stage, free brainstorming" src="https://github.com/user-attachments/assets/eaf3673d-0da1-4c38-931d-2e08baa74922">
 
 After this stage of gathering lots of ideas on both problems, the Team opted to focus on the University Marketplace/Bartending App problem. That decision was the basis for the Convergence stage of the Brainstorming process.
 
@@ -249,7 +249,7 @@ After this stage of gathering lots of ideas on both problems, the Team opted to 
 
 The second stage of the Brainstorming process was Convergence. As mentioned above, this stage focused on the University Marketplace/Bartending App problem. This stage is characterized by the selection and refinement of the most promising ideas, having in mind the development of a prototype for the solution. The methodology used to achieve this was a second Padlet postit board, where the team members could take ideas from the previous board and refine them, combine them, or propose new ideas based on the previous ones. The following image shows the Padlet board used for the Convergence process:
 
-#TODO: Add board
+<img width="1317" alt="Convergence stage, Uniandes marketplace" src="https://github.com/user-attachments/assets/aafc2218-6356-4fe2-9493-cbc3354d075f">
 
 After this stage of selecting and refining the most promising ideas, the Team was ready to develop a prototype for the solution. The following section shows the video of the Team presenting the solution prototype.
 
