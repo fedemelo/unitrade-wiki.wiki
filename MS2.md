@@ -12,13 +12,13 @@
     - [Questions for Problem 3: Student Brigade](#questions-for-problem-3-student-brigade)
     - [Questions for Problem 4: Green Campus](#questions-for-problem-4-green-campus)
   - [3. Interviews and Interview Summary](#3-interviews-and-interview-summary)
-  - [4. Interview Insights](#4-interview-insights)
-    - [Interview 1 Insights](#interview-1-insights)
-    - [Interview 2 Insights](#interview-2-insights)
-    - [Interview 3 Insights](#interview-3-insights)
-    - [Interview 4 Insights](#interview-4-insights)
-    - [Interview 5 Insights](#interview-5-insights)
-    - [Interview 6 Insights](#interview-6-insights)
+  - [4. Interview Situations](#4-interview-situations)
+    - [Interview 1 Situations](#interview-1-situations)
+    - [Interview 2 Situations](#interview-2-situations)
+    - [Interview 3 Situations](#interview-3-situations)
+    - [Interview 4 Situations](#interview-4-situations)
+    - [Interview 5 Situations](#interview-5-situations)
+    - [Interview 6 Situations](#interview-6-situations)
   - [5. Journey maps](#5-journey-maps)
     - [Journey map for University Marketplace/Bartending App](#journey-map-for-university-marketplacebartending-app)
     - [Journey map for Los Andes Parking App](#journey-map-for-los-andes-parking-app)
@@ -136,18 +136,9 @@ Background questions:
 | 5 | Juan Sebastián Núñez Cortes | Laura Sofia Sarmiento Gutiérrez | University Marketplace/Bartending App | [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/j_nunezc_uniandes_edu_co/EU162johu1lHhKb7J71zQzsB1fnjTBEKkuMAYyUV6gPSGQ?e=obMxPx) |
 | 6 | #TODO | #TODO | #TODO | #TODO |
 
-## 4. Interview Insights
+## 4. Interview Situations
 
-Format for the insights:
-
-| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
-|---------------|-----------|----------|----------|----------|
-|       1       |           |          |          |          |
-|       2       |           |          |          |          |
-|       3       |           |          |          |          |
-|       4       |           |          |          |          |
-
-### Interview 1 Insights
+### Interview 1 Situations
 - Interviewer: Ernesto Carlos Perez
 - Interviewee: Nicolas Saavedra
 
@@ -160,7 +151,7 @@ Format for the insights:
 | 5 | Students are looking for ways to make extra money to support their studies. | Users see the potential of selling their used materials as a way to earn some money. | The cost of living and studying is high, and students are often looking for side gigs or other ways to generate income. | Students who have completed their courses and no longer need certain materials but could benefit from selling them to others. |
 
 
-### Interview 2 Insights
+### Interview 2 Situations
 - Interviewer: Mariana Ruiz Giraldo
 - Interviewee: Daniel Arango Cruz
 
@@ -173,7 +164,7 @@ Format for the insights:
 | 5             | There isn’t an easy way to know the full prices of the parking spots. Someone has to go through every parking lot they frequent. They are stopping by each parking lot’s entrance, peering at the price boards or asking the attendants for the rates, and taking notes on their phone or a notepad. | The student is being methodical and thorough, because they want to find the best price. | This student is budget-conscious and wants to ensure they are getting the best deal for parking. They might be frustrated by the lack of transparency or the need to manually compare prices, which could be a time-consuming process. | A practical and budget-oriented student who needs to park frequently and is looking to manage their expenses carefully. |
 
 
-### Interview 3 Insights
+### Interview 3 Situations
 - Interviewer: Santiago Martínez Novoa
 - Interviewee: Gabriel Eduardo Ardila Carrillo
 
@@ -185,7 +176,7 @@ Format for the insights:
 | 4 | Existing marketplaces lack specificity, making it difficult to find materials, and the process is slow due to intermediaries. | The interviewee may talk about their experiences with online marketplaces or campus groups where it’s hard to find specific materials for their classes. They might express frustration about the slow process, mentioning that they had to wait for responses from sellers or deal with unclear listings. | This could be due to the lack of a platform tailored specifically to academic materials, leading to confusion and delays. The interviewee likely believes that a more targeted, student-focused platform would speed up the process and make it easier to find the right materials. | A student trying to buy or sell class materials, possibly with experience using general marketplaces or social media groups that are not optimized for academic needs. |
 | 5 | Materials for electrical classes are very expensive and unaffordable for many students. | The interviewee might talk about the high costs of materials for electrical courses, emphasizing that they and their peers struggle to afford them. They could express a desire for more affordable options, such as second-hand sales or group purchases. | This is likely because electrical equipment and specialized materials are often expensive, and students don’t have the budget to buy them new. The interviewee may feel that a system that facilitates resource sharing or second-hand purchases would make these courses more accessible. | A student enrolled in an electrical course who is struggling with the cost of materials. They might be budget-conscious and actively looking for ways to save money while still meeting course requirements. |
 
-### Interview 4 Insights
+### Interview 4 Situations
 
 - Interviewer: Federico Melo Barrero
 - Interviewee: David Alejandro Fuquen Flórez
@@ -199,7 +190,7 @@ Format for the insights:
 | 5             | A student struggles to find specific materials for a class on time. They wish there was an easier way to connect with others who might have the items. | The student is frustrated, feeling isolated in their search for the materials they need. | The student believes that a peer-to-peer system would simplify the process and reduce their stress. | A student who values collaboration and efficiency in acquiring academic resources. |
 
 
-### Interview 5 Insights
+### Interview 5 Situations
 
 - Interviewer: Juan Sebastián Núñez Cortes
 - Interviewee: Laura Sofia Sarmiento Gutiérrez
@@ -212,7 +203,7 @@ Format for the insights:
 |       4       |           |          |          |          |
 
 
-### Interview 6 Insights
+### Interview 6 Situations
 
 - Interviewer: #TODO
 - Interviewee: #TODO
