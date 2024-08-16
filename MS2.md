@@ -11,7 +11,7 @@
     - [Questions for Problem 2: Los Andes Parking App](#questions-for-problem-2-los-andes-parking-app)
     - [Questions for Problem 3: Student Brigade](#questions-for-problem-3-student-brigade)
     - [Questions for Problem 4: Green Campus](#questions-for-problem-4-green-campus)
-  - [3. Interviews and Interview Summary](#3-interviews-and-interview-summary)
+  - [3. Interviews](#3-interviews)
   - [4. Interview Situations](#4-interview-situations)
     - [Interview 1 Situations](#interview-1-situations)
     - [Interview 2 Situations](#interview-2-situations)
@@ -125,16 +125,22 @@ Background questions:
 |6| *“What do you think could be done to increase awareness and participation in sustainability initiatives at the university?”* | Gather ideas for enhancing student involvement in sustainability efforts and improving overall awareness. |
 
 
-## 3. Interviews and Interview Summary
+## 3. Interviews
 
-|№ | Interviewer | Interviewee | Problem | Full Interview |
-| -- |-------------|-------------|---------|------------|
-| 1 | Ernesto Carlos Perez | Nicolas Saavedra | University Marketplace/Bartending App | [Full Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/ec_perez_uniandes_edu_co/EYlOdQo6VrRKicsEXcj6CFEBLDiBBttpggFcmYDBV8x_kQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Q4TTLG) |
-| 2 | Mariana Ruiz Giraldo | Daniel Arango Cruz | Los Andes Parking App | [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/m_ruizg_uniandes_edu_co/EYoXzvz9pIpKsp2mIx0iTPwBFrSIpc3ZCH1-UgY_BwSLow?e=WF0Qxq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)<br>[Interview transcript.pdf](https://github.com/user-attachments/files/16615689/Interview.transcript.pdf)<br>[Interview summary (5 min)](https://uniandes-my.sharepoint.com/:u:/g/personal/m_ruizg_uniandes_edu_co/EU9OeC_t1fpHpLyJtl1TNbYB43_rBRLR9pj1PZV77nQRCw?e=nyitdO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)|
-| 3 | Santiago Martínez Novoa | Gabriel Eduardo Ardila Carrillo | University Marketplace/Bartending App | [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/s_martinezn_uniandes_edu_co/Ea9hVZlGniBOnbL0EDp-iJwBmzooWLVLAKDLiieaUZ-25g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=NnLVtC)<br>[Audio with key information](https://uniandes-my.sharepoint.com/:u:/g/personal/s_martinezn_uniandes_edu_co/EfiXXBF1qrFMhqmK953HJ2YBDSeyXZ28mLEPWT1NzxndqQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=td9HhD)|
-| 4 | Federico Melo Barrero | David Alejandro Fuquen Flórez | University Marketplace/Bartending App | [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/f_melo_uniandes_edu_co/ETy2pB__eSFLoSrGoZa0x6IB0LWOhcNuaE2SDAFfCDeHjw?e=f51Y15)<br>[Full Interview Transcript](https://github.com/user-attachments/files/16637743/Full.University.Marketplace.Interview.Transcript.-.f.melo.txt)|
-| 5 | Juan Sebastián Núñez Cortes | Laura Sofia Sarmiento Gutiérrez | University Marketplace/Bartending App | [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/j_nunezc_uniandes_edu_co/EU162johu1lHhKb7J71zQzsB1fnjTBEKkuMAYyUV6gPSGQ?e=obMxPx) |
-| 6 | #TODO | #TODO | #TODO | #TODO |
+Evidence is provided for each interview conducted, one per team member. The evidence includes at least the full audio recording of the interview and in some cases, a full transcript of the interview.
+
+Additionally, for each interview, a summary is provided in the form of an audio of no more than 5 minutes. 
+
+**Disclaimer**: Even though it could be interpreted from the original instruction that a single summary that encompassed all interviews was expected, professors Vivian and Camilo clarified that a summary per interview was indeed the expected deliverable.
+
+|№ | Interviewer | Interviewee | Problem | Full Interview | Interview Summary |
+|- |-------------|-------------|---------|----------------|-------------------|
+| 1 | Ernesto Carlos Perez | Nicolas Saavedra | University Marketplace/Bartending App | [Full Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/ec_perez_uniandes_edu_co/EYlOdQo6VrRKicsEXcj6CFEBLDiBBttpggFcmYDBV8x_kQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Q4TTLG) | #TODO |
+| 2 | Mariana Ruiz Giraldo | Daniel Arango Cruz | Los Andes Parking App | [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/m_ruizg_uniandes_edu_co/EYoXzvz9pIpKsp2mIx0iTPwBFrSIpc3ZCH1-UgY_BwSLow?e=WF0Qxq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)<br>[Interview transcript.pdf](https://github.com/user-attachments/files/16615689/Interview.transcript.pdf)|[Interview summary (5 min)](https://uniandes-my.sharepoint.com/:u:/g/personal/m_ruizg_uniandes_edu_co/EU9OeC_t1fpHpLyJtl1TNbYB43_rBRLR9pj1PZV77nQRCw?e=nyitdO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)|
+| 3 | Santiago Martínez Novoa | Gabriel Eduardo Ardila Carrillo | University Marketplace/Bartending App | [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/s_martinezn_uniandes_edu_co/Ea9hVZlGniBOnbL0EDp-iJwBmzooWLVLAKDLiieaUZ-25g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=NnLVtC)|[Audio with key information](https://uniandes-my.sharepoint.com/:u:/g/personal/s_martinezn_uniandes_edu_co/EfiXXBF1qrFMhqmK953HJ2YBDSeyXZ28mLEPWT1NzxndqQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=td9HhD)|
+| 4 | Federico Melo Barrero | David Alejandro Fuquen Flórez | University Marketplace/Bartending App | [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/f_melo_uniandes_edu_co/ETy2pB__eSFLoSrGoZa0x6IB0LWOhcNuaE2SDAFfCDeHjw?e=f51Y15)<br>[Full Interview Transcript](https://github.com/user-attachments/files/16637743/Full.University.Marketplace.Interview.Transcript.-.f.melo.txt)|#TODO|
+| 5 | Juan Sebastián Núñez Cortes | Laura Sofia Sarmiento Gutiérrez | University Marketplace/Bartending App | [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/j_nunezc_uniandes_edu_co/EU162johu1lHhKb7J71zQzsB1fnjTBEKkuMAYyUV6gPSGQ?e=obMxPx) |#TODO|
+| 6 | #TODO | #TODO | #TODO | #TODO | #TODO |
 
 ## 4. Interview Situations
 
