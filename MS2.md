@@ -254,4 +254,5 @@ After this stage of selecting and refining the most promising ideas, the Team wa
 
 ## 7. Video of the solution prototype
 
-#TODO: Maru, I think it may be worth it to include not only the link to the video but also the link to the Figma mockup. I'd very much like for that work to be showcased. -Fede.
+- [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/m_ruizg_uniandes_edu_co/EW7iQ6rRiTZArMsx-yk1n5cBjz_W-gTksceUMYD1Q4faOQ?e=sLjrdp&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+- [Figma Prototype](https://www.figma.com/proto/hsXMx1jLfzhNdik9Yzsguk/Uniandes-Marketplace?node-id=107-1322&t=RD3HnE3zRjRgFPEi-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A6&starting-point-node-id=107%3A1322&show-proto-sidebar=1)
