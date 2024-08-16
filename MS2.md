@@ -1,5 +1,30 @@
 # Micro-sprint 2 Deliverable
 
+## Index
+
+- [Micro-sprint 2 Deliverable](#micro-sprint-2-deliverable)
+  - [Index](#index)
+  - [1. Selection of Problems](#1-selection-of-problems)
+  - [2. Interview Structure](#2-interview-structure)
+    - [Introduction](#introduction)
+    - [Questions for Problem 1: University Marketplace/Bartending App](#questions-for-problem-1-university-marketplacebartending-app)
+    - [Questions for Problem 2: Los Andes Parking App](#questions-for-problem-2-los-andes-parking-app)
+    - [Questions for Problem 3: Student Brigade](#questions-for-problem-3-student-brigade)
+    - [Questions for Problem 4: Green Campus](#questions-for-problem-4-green-campus)
+  - [3. Interviews and Interview Summary](#3-interviews-and-interview-summary)
+  - [4. Interview Insights](#4-interview-insights)
+    - [Interview 1 Insights](#interview-1-insights)
+    - [Interview 2 Insights](#interview-2-insights)
+    - [Interview 3 Insights](#interview-3-insights)
+    - [Interview 4 Insights](#interview-4-insights)
+    - [Interview 5 Insights](#interview-5-insights)
+    - [Interview 6 Insights](#interview-6-insights)
+  - [5. Journey maps](#5-journey-maps)
+    - [Journey map for University Marketplace/Bartending App](#journey-map-for-university-marketplacebartending-app)
+    - [Journey map for Los Andes Parking App](#journey-map-for-los-andes-parking-app)
+  - [6. Brainstorming process](#6-brainstorming-process)
+  - [7. Video of the solution prototype](#7-video-of-the-solution-prototype)
+
 ## 1. Selection of Problems
 
 Four problems were selected from the [Problems 202420 Padlet](https://uniandes.padlet.org/vn_gomez/problems-202420-i7b4direr70t7v5o). The selected problems are titled:
@@ -22,186 +47,105 @@ Each interviewer is free to integrate these questions into the introductory conv
 
 General introduction:
 
-“Hello, my name is <name>... the purpose of this interview is to gather your thoughts on a well-recognized problem on campus... Is it fine if I record this interview?..."
-
-**Purpose:** Establish rapport, set the context for the interview, and ensure the interviewee understands the purpose of the discussion.
+| Introduction | Purpose |
+|--------------|---------|
+| *“Hello, my name is... the purpose of this interview is to gather your thoughts on a well-recognized problem on campus... Is it fine if I record this interview?..."* | Set the context for the interview, and ensure the interviewee understands its purpose. |
 
 Background questions:
 
-1. *“Could you please tell me your name?”*
-   
-   **Purpose:** Get to know the interviewee and know their name for reference during the interview.
-
-2. *“May I ask how old you are?”*
-   
-   **Purpose:** Understand the demographic profile of the interviewee, which may impact their perspective on the problem.
-
-3. *“What is your current occupation?”*
-   
-   **Purpose:** Gain insight into the interviewee's daily life and responsibilities, which may influence their experience with the problem.
+|№| Question | Purpose |
+|-|----------|---------|
+|1| *“Could you please tell me your name?”* | Get to know the interviewee and know their name for reference during the interview. |
+|2| *“May I ask how old you are?”* | Understand the demographic profile of the interviewee, which may impact their perspective on the problem. |
+|3| *“What is your current occupation?”* | Gain insight into the interviewee's daily life and responsibilities, which may influence their experience with the problem. |
 
 ### Questions for Problem 1: University Marketplace/Bartending App
 
-1. *Have you ever been in a class where you needed extra materials?*
-
-   **Purpose:** Determine the frequency and necessity of additional materials among students.
-
-2. *Did you have trouble finding them, or were they so expensive that you had to find an alternative?*
-
-   **Purpose:** Identify potential barriers students face in acquiring necessary materials.
-
-3. *Do you still have materials from a class that you no longer need?*
-
-   **Purpose:** Assess the potential supply of second-hand materials available within the student community.
-
-4. *How often do you use academic materials after the course ends?*
-
-   **Purpose:** Understand the lifespan of academic materials and their value post-course.
-
-5. *Would you be open to the possibility of buying these types of materials from other students?*
-
-   **Purpose:** Gauge interest in a peer-to-peer marketplace for academic materials.
-
-6. *Would you be open to the possibility of selling these types of materials to other students?*
-
-   **Purpose:** Assess the willingness of students to participate in a second-hand marketplace.
+|№| Question | Purpose |
+|-|----------|---------|
+|1| *“Have you ever been in a class where you needed extra materials?”* | Determine the frequency and necessity of additional materials among students. |
+|2| *“Did you have trouble finding them, or were they so expensive that you had to find an alternative?”* | Identify potential barriers students face in acquiring necessary materials. |
+|3| *“Do you still have materials from a class that you no longer need?”* | Assess the potential supply of second-hand materials available within the student community. |
+|4| *“How often do you use academic materials after the course ends?”* | Understand the lifespan of academic materials and their value post-course. |
+|5| *“Would you be open to the possibility of buying these types of materials from other students?”* | Gauge interest in a peer-to-peer marketplace for academic materials. |
+|6| *“Would you be open to the possibility of selling these types of materials to other students?”* | Assess the willingness of students to participate in a second-hand marketplace. |
 
 ### Questions for Problem 2: Los Andes Parking App
 
-1. *Do you use the university's parking lot regularly? Or do you use other parking lots?*
-
-   **Purpose:** To understand the interviewee’s typical parking behavior and preferences, including whether they rely on the university parking lot or seek alternatives.
-
-2. *At what time of the day do you usually try to find a parking spot?*
-
-   **Purpose:** To identify the peak hours of parking lot usage and understand if the time of day affects the interviewee's ability to find a parking spot.
-
-3. *Can you tell me more about the last time you used that parking lot? What was your experience like?*
-
-   **Purpose:** To gather specific insights into the interviewee's recent parking experiences, highlighting any challenges or positive aspects they encountered.
-
-4. *Have you ever had to visit many parking lots before finding one with availability? On average, how many different parking lots do you need to visit before finding one with availability?*
-
-   **Purpose:** To assess the extent of the parking issue and determine how often and how much effort the interviewee must exert to find a parking spot.
-
-5. *What are the main reasons you choose to park at the parking lot you usually do?*
-
-   **Purpose:** To uncover the interviewee’s motivations and decision-making factors when selecting a parking lot.
-
-6. *Could you describe step-by-step how you find a parking spot at the university lot?*
-
-   **Purpose:** To get a detailed understanding of the process the interviewee follows to find parking, which can help identify specific pain points or inefficiencies.
-
-7. *Which step in the process of finding a parking spot is the most time-consuming or difficult for you? Can you quantify this? (e.g., “I usually wait 30 minutes in line.”)*
-
-   **Purpose:** To pinpoint the most significant challenges and quantify the time or effort associated with each step of the parking process.
-
-8. *If you could take out or avoid one step in the parking process, which would it be?*
-
-   **Purpose:** To identify the steps in the parking process that the interviewee finds most problematic and would like to see improved or eliminated.
-
-9. *How often do you experience problems with parking at the university?*
-
-   **Purpose:** To gauge the frequency of parking issues and determine how consistently the interviewee encounters difficulties.
-
-10. *What is the maximum you would pay to have a reliable parking solution? Are you currently paying for any parking or related solutions?*
-
-    **Purpose:** To assess the interviewee’s willingness to pay for a parking solution and understand if they are already investing in parking services.
-
-11. *As a student, how does the parking situation impact your academic/work life?*
-
-    **Purpose:** To explore the broader effects of parking challenges on the interviewee’s academic or professional responsibilities.
-
-12. *Do you feel that better information about parking availability would significantly improve your experience?*
-
-    **Purpose:** To determine the interviewee's perception of the value of real-time parking information and its potential impact on their parking experience.
-
+|№| Question | Purpose |
+|-|----------|---------|
+|1| *“Do you use the university's parking lot regularly? Or do you use other parking lots?”* | Understand the interviewee’s typical parking behavior and preferences. |
+|2| *“At what time of the day do you usually try to find a parking spot?”* | Identify the peak hours of parking lot usage and understand if the time of day affects the interviewee's ability to find a parking spot. |
+|3| *“Can you tell me more about the last time you used that parking lot? What was your experience like?”* | Gather specific insights into the interviewee's recent parking experiences. |
+|4| *“Have you ever had to visit many parking lots before finding one with availability? On average, how many different parking lots do you need to visit before finding one with availability?”* | Assess the extent of the parking issue and determine how often and how much effort the interviewee must exert to find a parking spot. |
+|5| *“What are the main reasons you choose to park at the parking lot you usually do?”* | Uncover the interviewee’s motivations and decision-making factors when selecting a parking lot. |
+|6| *“Could you describe step-by-step how you find a parking spot at the university lot?”* | Get a detailed understanding of the process the interviewee follows to find parking. |
+|7| *“Which step in the process of finding a parking spot is the most time-consuming or difficult for you? Can you quantify this?”* | Pinpoint the most significant challenges and quantify the time or effort associated with each step of the parking process. |
+|8| *“If you could take out or avoid one step in the parking process, which would it be?”* | Identify the steps in the parking process that the interviewee finds most problematic. |
+|9| *“How often do you experience problems with parking at the university?”* | Gauge the frequency of parking issues and determine how consistently the interviewee encounters difficulties. |
+|10| *“What is the maximum you would pay to have a reliable parking solution? Are you currently paying for any parking or related solutions?”* | Assess the interviewee’s willingness to pay for a parking solution and understand if they are already investing in parking services. |
+|11| *“As a student, how does the parking situation impact your academic/work life?”* | Explore the broader effects of parking challenges on the interviewee’s academic or professional responsibilities. |
+|12| *“Do you feel that better information about parking availability would significantly improve your experience?”* | Determine the interviewee's perception of the value of real-time parking information. |
 
 ### Questions for Problem 3: Student Brigade
 
-**Questions for those who have been in emergency situations:**
+**Questions for those who have been in emergency situations**
 
-1. *How long did it take for the brigadiers to respond to the emergency?*
-
-   **Purpose:** Assess the efficiency and responsiveness of the current emergency response system.
-
-2. *Can you describe your experience with reporting emergencies on campus?*
-
-   **Purpose:** Understand the user experience and identify potential pain points in the emergency reporting process.
-
-3. *What methods are currently available for communicating with the emergency response team?*
-
-   **Purpose:** Identify existing communication channels and evaluate their effectiveness.
-
-4. *Have you ever been in a situation where you needed to contact the emergency response team? If so, what was the situation, and how did it unfold?*
-
-   **Purpose:** Gather detailed accounts of emergency situations to understand the practical challenges faced by students.
-
-5. *How often do you feel the need for a faster or more direct communication method?*
-
-   **Purpose:** Determine the demand for improved or alternative communication methods in emergencies.
-
-6. *How important is it to you that emergency communications are kept private and secure?*
-
-   **Purpose:** Assess the significance of privacy and security concerns in emergency communications.
+|№| Question | Purpose |
+|-|----------|---------|
+|1| *“Can you describe a recent emergency situation you experienced on campus?”* | Gather firsthand accounts of emergency incidents to understand the context and challenges faced by students. |
+|2| *“How long did it take for the brigadiers to respond to the emergency?”* | Assess the efficiency and responsiveness of the current emergency response system. |
+|3| *“Can you describe your experience with reporting emergencies on campus?”* | Understand the user experience and identify potential pain points in the emergency reporting process. |
+|4| *“What methods are currently available for communicating with the emergency response team?”* | Identify existing communication channels and evaluate their effectiveness. |
+|5| *“Have you ever been in a situation where you needed to contact the emergency response team? If so, what was the situation, and how did it unfold?”* | Gather detailed accounts of emergency situations to understand the practical challenges faced by students. |
+|6| *“How often do you feel the need for a faster or more direct communication method?”* | Determine the demand for improved or alternative communication methods in emergencies. |
+|7| *“How important is it to you that emergency communications are kept private and secure?”* | Assess the significance of privacy and security concerns in emergency communications. |
 
 **Questions for brigadiers:**
 
-1. *Can you describe your role and responsibilities as a brigadier during campus emergencies?*
-
-   **Purpose:** Understand the duties and challenges faced by brigadiers in their role.
-
-2. *Currently, when an emergency occurs, by what means do you receive alerts?*
-
-   **Purpose:** Identify the communication channels used by brigadiers and assess their reliability.
-
-3. *Have you ever missed an alert? If so, why?*
-
-   **Purpose:** Determine the effectiveness of the alert system and identify any gaps or issues.
-
-4. *How quickly are you typically able to respond to emergencies once you are notified?*
-
-   **Purpose:** Measure the response time of brigadiers and identify factors that influence it.
-
-5. *Have you ever encountered situations where communication breakdowns occurred? If so, can you describe them?*
-
-   **Purpose:** Identify potential weaknesses in the communication system during emergencies and gather insights for improvement.
+|№| Question | Purpose |
+|-|----------|---------|
+|1| *“Can you describe your role and responsibilities as a brigadier during campus emergencies?”* | Understand the duties and challenges faced by brigadiers in their role. |
+|2| *“Currently, when an emergency occurs, by what means do you receive alerts?”* | Identify the communication channels used by brigadiers and assess their reliability. |
+|3| *“Have you ever missed an alert? If so, why?”* | Determine the effectiveness of the alert system and identify any gaps or issues. |
+|4| *“How quickly are you typically able to respond to emergencies once you are notified?”* | Measure the response time of brigadiers and identify factors that influence it. |
+|5| *“Have you ever encountered situations where communication breakdowns occurred? If so, can you describe them?”* | Identify potential weaknesses in the communication system during emergencies and gather insights for improvement. |
 
 ### Questions for Problem 4: Green Campus
 
-1. *How do you currently find information about recycling stations, bike-sharing locations, or other sustainable features on campus?*
-
-   **Purpose:** Understand the accessibility and visibility of sustainability information on campus.
-
-2. *Have you ever struggled to locate sustainability-related events or resources on campus? Can you describe a recent experience?*
-
-   **Purpose:** Identify challenges students face in accessing sustainability resources and events.
-
-3. *What would make it easier for you to access sustainable resources, like local farmers' markets or community gardens, on campus?*
-
-   **Purpose:** Gather suggestions for improving the availability and accessibility of sustainable resources.
-
-4. *How do you usually hear about sustainability events or activities? Do you find the information easy to locate?*
-
-   **Purpose:** Evaluate the effectiveness of current communication channels for promoting sustainability initiatives.
-
-5. *What challenges do you face when trying to participate in sustainability efforts on campus?*
-
-   **Purpose:** Identify barriers that prevent students from engaging in sustainability initiatives.
-
-6. *What do you think could be done to increase awareness and participation in sustainability initiatives at the university?*
-
-   **Purpose:** Gather ideas for enhancing student involvement in sustainability efforts and improving overall awareness.
+|№| Question | Purpose |
+|-|----------|---------|
+|1| *“How do you currently find information about recycling stations, bike-sharing locations, or other sustainable features on campus?”* | Understand the accessibility and visibility of sustainability information on campus. |
+|2| *“Have you ever struggled to locate sustainability-related events or resources on campus? Can you describe a recent experience?”* | Identify challenges students face in accessing sustainability resources and events. |
+|3| *“What would make it easier for you to access sustainable resources, like local farmers' markets or community gardens, on campus?”* | Gather suggestions for improving the availability and accessibility of sustainable resources. |
+|4| *“How do you usually hear about sustainability events or activities? Do you find the information easy to locate?”* | Evaluate the effectiveness of current communication channels for promoting sustainability initiatives. |
+|5| *“What challenges do you face when trying to participate in sustainability efforts on campus?”* | Identify barriers that prevent students from engaging in sustainability initiatives. |
+|6| *“What do you think could be done to increase awareness and participation in sustainability initiatives at the university?”* | Gather ideas for enhancing student involvement in sustainability efforts and improving overall awareness. |
 
 
-## 3. Interview Insights
+## 3. Interviews and Interview Summary
+
+|№ | Interviewer | Interviewee | Problem | Full Interview |
+| -- |-------------|-------------|---------|------------|
+| 1 | Ernesto Carlos Perez | Nicolas Saavedra | University Marketplace/Bartending App | [Full Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/ec_perez_uniandes_edu_co/EYlOdQo6VrRKicsEXcj6CFEBLDiBBttpggFcmYDBV8x_kQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Q4TTLG) |
+| 2 | Mariana Ruiz Giraldo | Daniel Arango Cruz | Los Andes Parking App | [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/m_ruizg_uniandes_edu_co/EYoXzvz9pIpKsp2mIx0iTPwBFrSIpc3ZCH1-UgY_BwSLow?e=WF0Qxq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)<br>[Interview transcript.pdf](https://github.com/user-attachments/files/16615689/Interview.transcript.pdf)<br>[Interview summary (5 min)](https://uniandes-my.sharepoint.com/:u:/g/personal/m_ruizg_uniandes_edu_co/EU9OeC_t1fpHpLyJtl1TNbYB43_rBRLR9pj1PZV77nQRCw?e=nyitdO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)|
+| 3 | Santiago Martínez Novoa | Gabriel Eduardo Ardila Carrillo | University Marketplace/Bartending App | [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/s_martinezn_uniandes_edu_co/Ea9hVZlGniBOnbL0EDp-iJwBmzooWLVLAKDLiieaUZ-25g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=NnLVtC)<br>[Audio with key information](https://uniandes-my.sharepoint.com/:u:/g/personal/s_martinezn_uniandes_edu_co/EfiXXBF1qrFMhqmK953HJ2YBDSeyXZ28mLEPWT1NzxndqQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=td9HhD)|
+| 4 | Federico Melo Barrero | David Alejandro Fuquen Flórez | University Marketplace/Bartending App | [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/f_melo_uniandes_edu_co/ETy2pB__eSFLoSrGoZa0x6IB0LWOhcNuaE2SDAFfCDeHjw?e=f51Y15) |
+| 5 | #TODO | #TODO | #TODO | #TODO |
+| 6 | #TODO | #TODO | #TODO | #TODO |
+
+## 4. Interview Insights
+
+Format for the insights:
 
 | **Situation** | **What?** | **How?** | **Why?** | **Who?** |
 |---------------|-----------|----------|----------|----------|
-|               |           |          |          |          |
+|       1       |           |          |          |          |
+|       2       |           |          |          |          |
+|       3       |           |          |          |          |
+|       4       |           |          |          |          |
 
-
-### Interview 1:
+### Interview 1 Insights
 - Interviewer: Ernesto Carlos Perez
 - Interviewee: Nicolas Saavedra
 
@@ -212,15 +156,11 @@ Background questions:
 | 3 | Some materials required are not easy to find and require the user to search all around the city for a very specific material.| Users get impatient because they cannot find the correct material, they can also feel unsafe/unsure about going to stores they don’t know or locations they are not familiar with in the city.| Students usually don’t have much time to go looking for materials in the city, especially since the city tends to have very unsecure locations.|Students that have limited mobility in a city because they don’t have the means, there are also students who are from other cities and are not familiar with their surroundings. |
 | 4 | Students often end up with unused or barely used materials after completing a course. | Users express frustration over the waste of money and space occupied by these materials, which they no longer need. | Many materials are only required for a single course, leading to a surplus that students don't know how to manage. | Students from all careers who accumulate materials that are specific to certain classes and have no resale or reuse options. |
 | 5 | Students are looking for ways to make extra money to support their studies. | Users see the potential of selling their used materials as a way to earn some money. | The cost of living and studying is high, and students are often looking for side gigs or other ways to generate income. | Students who have completed their courses and no longer need certain materials but could benefit from selling them to others. |
-- [Full Audio](https://uniandes-my.sharepoint.com/:u:/g/personal/ec_perez_uniandes_edu_co/EYlOdQo6VrRKicsEXcj6CFEBLDiBBttpggFcmYDBV8x_kQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Q4TTLG)
 
 
-### Interview 2
+### Interview 2 Insights
 - Interviewer: Mariana Ruiz Giraldo
 - Interviewee: Daniel Arango Cruz
-- [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/m_ruizg_uniandes_edu_co/EYoXzvz9pIpKsp2mIx0iTPwBFrSIpc3ZCH1-UgY_BwSLow?e=WF0Qxq&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
-- [Interview transcript.pdf](https://github.com/user-attachments/files/16615689/Interview.transcript.pdf)
-- [Interview summary (5 min)](https://uniandes-my.sharepoint.com/:u:/g/personal/m_ruizg_uniandes_edu_co/EU9OeC_t1fpHpLyJtl1TNbYB43_rBRLR9pj1PZV77nQRCw?e=nyitdO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 | **Situation** | **What?** | **How?** | **Why?** | **Who?** |
 |---------------|-----------|----------|----------|----------|
@@ -231,11 +171,9 @@ Background questions:
 | 5             | There isn’t an easy way to know the full prices of the parking spots. Someone has to go through every parking lot they frequent. They are stopping by each parking lot’s entrance, peering at the price boards or asking the attendants for the rates, and taking notes on their phone or a notepad. | The student is being methodical and thorough, because they want to find the best price. | This student is budget-conscious and wants to ensure they are getting the best deal for parking. They might be frustrated by the lack of transparency or the need to manually compare prices, which could be a time-consuming process. | A practical and budget-oriented student who needs to park frequently and is looking to manage their expenses carefully. |
 
 
-
-### Interview 3:
+### Interview 3 Insights
 - Interviewer: Santiago Martínez Novoa
 - Interviewee: Gabriel Eduardo Ardila Carrillo
-
 
 | **Situation** | **What?** | **How?** | **Why?** | **Who?** |
 |---------------|-----------|----------|----------|----------|
@@ -245,7 +183,58 @@ Background questions:
 | 4 | Existing marketplaces lack specificity, making it difficult to find materials, and the process is slow due to intermediaries. | The interviewee may talk about their experiences with online marketplaces or campus groups where it’s hard to find specific materials for their classes. They might express frustration about the slow process, mentioning that they had to wait for responses from sellers or deal with unclear listings. | This could be due to the lack of a platform tailored specifically to academic materials, leading to confusion and delays. The interviewee likely believes that a more targeted, student-focused platform would speed up the process and make it easier to find the right materials. | A student trying to buy or sell class materials, possibly with experience using general marketplaces or social media groups that are not optimized for academic needs. |
 | 5 | Materials for electrical classes are very expensive and unaffordable for many students. | The interviewee might talk about the high costs of materials for electrical courses, emphasizing that they and their peers struggle to afford them. They could express a desire for more affordable options, such as second-hand sales or group purchases. | This is likely because electrical equipment and specialized materials are often expensive, and students don’t have the budget to buy them new. The interviewee may feel that a system that facilitates resource sharing or second-hand purchases would make these courses more accessible. | A student enrolled in an electrical course who is struggling with the cost of materials. They might be budget-conscious and actively looking for ways to save money while still meeting course requirements. |
 
+### Interview 4 Insights
 
-- [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/s_martinezn_uniandes_edu_co/Ea9hVZlGniBOnbL0EDp-iJwBmzooWLVLAKDLiieaUZ-25g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=NnLVtC)
-- [Audio with key information](https://uniandes-my.sharepoint.com/:u:/g/personal/s_martinezn_uniandes_edu_co/EfiXXBF1qrFMhqmK953HJ2YBDSeyXZ28mLEPWT1NzxndqQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=td9HhD)
+- Interviewer: Federico Melo Barrero
+- Interviewee: David Alejandro Fuquen Flórez
 
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|---------------|-----------|----------|----------|----------|
+|       1       |           |          |          |          |
+|       2       |           |          |          |          |
+|       3       |           |          |          |          |
+|       4       |           |          |          |          |
+
+
+### Interview 5 Insights
+
+- Interviewer: #TODO
+- Interviewee: #TODO
+
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|---------------|-----------|----------|----------|----------|
+|       1       |           |          |          |          |
+|       2       |           |          |          |          |
+|       3       |           |          |          |          |
+|       4       |           |          |          |          |
+
+
+### Interview 6 Insights
+
+- Interviewer: #TODO
+- Interviewee: #TODO
+
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|---------------|-----------|----------|----------|----------|
+|       1       |           |          |          |          |
+|       2       |           |          |          |          |
+|       3       |           |          |          |          |
+|       4       |           |          |          |          |
+
+## 5. Journey maps
+
+### Journey map for University Marketplace/Bartending App
+
+#TODO
+
+### Journey map for Los Andes Parking App
+
+#TODO
+
+## 6. Brainstorming process
+
+#TODO
+
+## 7. Video of the solution prototype
+
+#TODO
