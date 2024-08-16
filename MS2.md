@@ -228,9 +228,6 @@ Additionally, for each interview, a summary is provided in the form of an audio 
 
 ![1.Map](https://github.com/user-attachments/assets/f0be1ae7-a0bc-4ba6-bf22-118785906156)
 
-
-#TODO
-
 ### Journey map for Los Andes Parking App
 
 #TODO
