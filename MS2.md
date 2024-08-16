@@ -23,6 +23,8 @@
     - [Journey map for University Marketplace/Bartending App](#journey-map-for-university-marketplacebartending-app)
     - [Journey map for Los Andes Parking App](#journey-map-for-los-andes-parking-app)
   - [6. Brainstorming process](#6-brainstorming-process)
+    - [Divergence](#divergence)
+    - [Convergence](#convergence)
   - [7. Video of the solution prototype](#7-video-of-the-solution-prototype)
 
 ## 1. Selection of Problems
@@ -233,7 +235,23 @@ Format for the insights:
 
 ## 6. Brainstorming process
 
-#TODO
+The brainstorming process was followed by the team on the class on Wednesday, August 14. The team gathered and followed the stages of the Design Thinking process to come up with a solution for two problems: the University Marketplace/Bartending App and the Los Andes Parking App. The Brainstorming is framed in the third stage of the Design Thinking process, which is Ideate (the previous stages are followed by the team by the interviews and the synthesis of the information gathered from them, shown in the previous sections). The process was divided into two stages, adhering to the divergence-convergence pattern.
+
+### Divergence
+
+The first stage of the Brainstorming process was Divergence. This stage is characterized by the generation of a wide range of ideas, without any restrictions. The methodology used to achieve this was a Padlet postit board, where the team members could write down their ideas freely. We were also gathered on-site so that any ideas written could be discussed by the team. The following image shows the Padlet board used for the Brainstorming process:
+
+#TODO: Add board
+
+After this stage of gathering lots of ideas on both problems, the Team opted to focus on the University Marketplace/Bartending App problem. That decision was the basis for the Convergence stage of the Brainstorming process.
+
+### Convergence
+
+The second stage of the Brainstorming process was Convergence. As mentioned above, this stage focused on the University Marketplace/Bartending App problem. This stage is characterized by the selection and refinement of the most promising ideas, having in mind the development of a prototype for the solution. The methodology used to achieve this was a second Padlet postit board, where the team members could take ideas from the previous board and refine them, combine them, or propose new ideas based on the previous ones. The following image shows the Padlet board used for the Convergence process:
+
+#TODO: Add board
+
+After this stage of selecting and refining the most promising ideas, the Team was ready to develop a prototype for the solution. The following section shows the video of the Team presenting the solution prototype.
 
 ## 7. Video of the solution prototype
 
