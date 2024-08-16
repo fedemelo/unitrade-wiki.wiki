@@ -16,13 +16,13 @@ The following subsections show the questions written for each interview. The fir
 
 ### Introduction
 
-In the introduction, the interviewer must introduce himself and explain the purpose of the interview. It is crucial for the interviewer to ask permission to record, in case the interview is being recorded. Then, the interviewer must ask questions aimed at determining the interviewee's background. The suggested questions are asking for name, age and occupation.
+In the introduction, the interviewer must introduce himself and explain the purpose of the interview. Then, the interviewer must ask questions aimed at determining the interviewee's background. The suggested questions are asking for name, age and occupation.
 
 Each interviewer is free to integrate these questions into the introductory conversation as they see fit. Below is an example of a possible structure:
 
 General introduction:
 
-“Hello, my name is <name>, and I’m conducting this interview as part of a class on Mobile Application Design. The purpose of this interview is to gather your thoughts on building a mobile application that addresses a well-recognized problem on campus... Is it fine if I record this interview?..."
+“Hello, my name is <name>... the purpose of this interview is to gather your thoughts on a well-recognized problem on campus... Is it fine if I record this interview?..."
 
 **Purpose:** Establish rapport, set the context for the interview, and ensure the interviewee understands the purpose of the discussion.
 
