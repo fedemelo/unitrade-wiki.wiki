@@ -203,10 +203,11 @@ Additionally, for each interview, a summary is provided in the form of an audio 
 
 | **Situation** | **What?** | **How?** | **Why?** | **Who?** |
 |---------------|-----------|----------|----------|----------|
-|       1       |           |          |          |          |
-|       2       |           |          |          |          |
-|       3       |           |          |          |          |
-|       4       |           |          |          |          |
+| 1             | A student needs specific materials (e.g., xylitol) for a lab experiment but finds that the university has run out of these supplies. | The student looks for a special provider outside the university, feeling the process is complicated and involves additional steps. | The student needs these specific materials to conduct their experiment properly and fulfill course requirements. | A diligent chemical engineering student, who is committed to completing their coursework effectively. |
+| 2             | A student has leftover lab materials (e.g., xylitol, gloves, coat) from previous semesters. | The student keeps the leftover materials stored without using them. | The student understands the value of these materials but doesn't have a straightforward way to recycle or sell them. | A student who values the potential reuse of materials rather than waste. |
+| 3             | A student frequently has to buy lab coats, gloves, and glasses for lab courses. | The student repeatedly purchases these items, feeling the financial frustration of the redundancy. | This is necessary as the university doesn't always provide enough materials, leading to excess after course completion. | A student and her peers who engage in lab courses. |
+| 4             | A student contemplates selling leftover materials like lab coats, gloves, and glasses after they are no longer needed. | The student is enthusiastic about the idea of recycling and providing these materials to other students who might need them. | The student recognizes the economic advantage and the benefit of recycling valuable materials. | A student, looking for ways to support fellow students while benefiting personally. |
+| 5             | A student imagines a campus marketplace where things like notes, personal project materials, and lab items can be bought/sold. | The student is optimistic about the practical benefits, such as saving time and money, and supporting an internal university economy. | The student believes a marketplace would make acquiring and disposing of course materials far more efficient and accessible. | A student with a vision to simplify academic resource management among peers. |
 
 
 ### Interview 6 Situations
