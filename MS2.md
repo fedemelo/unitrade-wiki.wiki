@@ -253,4 +253,4 @@ After this stage of selecting and refining the most promising ideas, the Team wa
 
 ## 7. Video of the solution prototype
 
-#TODO
+#TODO: Maru, I think it may be worth it to include not only the link to the video but also the link to the Figma mockup. I'd very much like for that work to be showcased. -Fede.
