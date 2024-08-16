@@ -192,10 +192,11 @@ Format for the insights:
 
 | **Situation** | **What?** | **How?** | **Why?** | **Who?** |
 |---------------|-----------|----------|----------|----------|
-|       1       |           |          |          |          |
-|       2       |           |          |          |          |
-|       3       |           |          |          |          |
-|       4       |           |          |          |          |
+| 1             | A student needs specific materials like resistors and cables for a class. The materials are available at a store 1 km away from campus. | The student makes a long trip to get the materials, walking or driving out of their way. | The student needs these specific materials to complete their coursework and has no other options on campus. | A student trying to meet course requirements despite the inconvenience of acquiring materials. |
+| 2             | A student has leftover materials from previous classes that they no longer need. They are considering what to do with these items. | The student keeps the materials stored in their room, unsure of how to dispose of them. | The student is hesitant to throw them away because they see value in the items and feel they could be useful to others. | A student who values reusability but doesn't have a solution for selling or giving away their items. |
+| 3             | A student has to visit multiple stores to gather all required materials for a project. Each store is located far apart, making the process time-consuming. | The student is stressed, moving from store to store, trying to collect everything in one day. | The student is under pressure to complete the project and needs all materials quickly. | A student balancing limited time and the demands of a project. |
+| 4             | A student is looking to sell old materials but finds no easy platform to do so. They consider listing them online but are unsure where to start. | The student doesn't know how to take action, as he doesn't see any clear alternatives. | The student wants to make some money back on items they don't need, but the process seems too complicated. | A student seeking convenience and simplicity in selling used materials. |
+| 5             | A student struggles to find specific materials for a class on time. They wish there was an easier way to connect with others who might have the items. | The student is frustrated, feeling isolated in their search for the materials they need. | The student believes that a peer-to-peer system would simplify the process and reduce their stress. | A student who values collaboration and efficiency in acquiring academic resources. |
 
 
 ### Interview 5 Insights
