@@ -212,15 +212,17 @@ Additionally, for each interview, a summary is provided in the form of an audio 
 
 ### Interview 6 Situations
 
-- Interviewer: #TODO
-- Interviewee: #TODO
+- Interviewer: David Burgos Mendez
+- Interviewee: Nicolas Carvajal Chaves
 
 | **Situation** | **What?** | **How?** | **Why?** | **Who?** |
 |---------------|-----------|----------|----------|----------|
-|       1       |           |          |          |          |
-|       2       |           |          |          |          |
-|       3       |           |          |          |          |
-|       4       |           |          |          |          |
+|       1       | A student is going to the university in the morning driving their parent’s car, there is no traffic, so the student avoids the morning rush | The student is calm and in no need to rush or speed in the streets, they are confident on the road because they know well the route to the university | The student prefers waking up early to avoid traffic jams, this prevents stress and makes a smooth commute | The students who prefer early mornings and don’t like traffic jams |
+|       2       | A student has entered the SD building and is searching for an available parking space, they don’t have any problem, due to the early hour there are a lot of open spaces | The student is calm and efficient, they know well the building, they are not in any hurry because they know where to go | The student’s routine involves parking most days in this building, so he is familiar with the layout making easy this process | The students who prefer early mornings and the building they known |
+|       3       | After 30 minutes of parking the student is in class or working in a building far from the SD, they can focus on their work because they are confident in the car safety | The student is completely focused on their work without any worries, due to all the experience and knowledge | The student calmness come form all the years they have parked there, they are familiar with the process and environment | The students who prefer early mornings and familiar parking lots |
+|       4       | At the afternoon the student goes to the SD building and forms in line to pay the ticket, he prepares the cash from the wallet, already feeling slightly impatient at the prospect of waiting | The student is calm but a little bit irritated by the waiting in line and the lack of paying methods other than cash | The student dislikes waiting in line and not having some paying methods because they feel that this is a waste of time | The student who likes efficiency and values their time and get frustrated by outdated systems |
+|       5       | In the morning the student is choosing what method of transport is going to use, they are searching for the traffic and whether conditions to make the best choice | The student is thoughtful and deliberate, considering all factors before deciding, they are calm and taking the time to make an informed choice | The student wants to avoid unnecessary stress, like traffic jams or bad weather, they value a calm drive to the university, so they are taking their time to make the best choice | A calm and cautious student who likes to take informed decisions |
+
 
 ## 5. Journey maps
 
