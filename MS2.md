@@ -232,7 +232,7 @@ Additionally, for each interview, a summary is provided in the form of an audio 
 
 ### Journey map for Los Andes Parking App
 
-#TODO
+![Transporte (1)](https://github.com/user-attachments/assets/53a99c67-6f8e-49e3-b4b4-e0ce167a5f46)
 
 ## 6. Brainstorming process
 
