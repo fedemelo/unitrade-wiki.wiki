@@ -12,11 +12,15 @@
 
 ## 1. Brainstorming Process
 
-The brainstorming process was focused on enhancing the work done on [MS2](./ms2) by identifying smart features that can help solve the selected problem in a more efficient way. 
+The brainstorming process followed by the team has several characteristics that are worth mentioning:
+- The team started by identifying the two main problems that were going to be evaluated as potential problems to solve. The problems were defined as the difficulty that students have in finding and acquiring the materials they need for their classes, and the difficulty that students have in finding parking spots near the university. 
+- The team used the Divergence-convergence Pattern to select the best idea to work on. Thus, the brainstorming process was divided on two stages:
+    - **Divergence**: The team started by generating as many ideas as possible for each of the problems. The ideas were registered in a Padlet board. The goal was to generate a wide range of ideas that could potentially solve the problems.
+    - **Convergence**: After the divergence stage, the team proceeded to select the best idea to work on. This stage is characterized by the selection and refinement of the most promising ideas.
+- The team categorized the ideas generated in both stages of the brainstorming process into four categories: The Rational Choice, The Most Likely to Delight, The Darling, and The Long Shot. This categorization was done to help the team select the best idea to work on and help make the convergence process more efficient.
+- Additionally, the team identified some smart features that could be included in the application to enhance the user experience. These features were identified during the brainstorming process and were registered in a separate Padlet board. The goal was to identify features that could help solve the selected problem in a more efficient way.
 
-## 2. Decision Process: Divergence-convergence Pattern
-
-The idea that was finally chosen to be worked on during the semester was the creation of a mobile application that would serve as a marketplace for students who are looking to sell, buy or rent different type of materials that are used in classes. The decision was made following the Divergence-convergence Pattern, in which the team first diverged to generate as many ideas as possible and then converged to select the best one.
+The brainstorming process enhanced the work done on [MS2](./ms2), ending with a very robust set of ideas that allow for a comprehensive analysis of the problem and the potential solutions. 
 
 The choice was initially between two proposals: a marketplace for students who are looking to sell, buy or rent different type of materials that are used in classes, and an application that would aid students with parking spots in the university. To choose which one to work on, the team used the Divergence-convergence Pattern. The team first diverged to generate as many ideas as possible. The ideas generated were registered in the following Padlet board:
 
@@ -40,11 +44,15 @@ The categorization is shown in the following table:
 | Offer discount codes for parking fees during off-peak times or special events |                                                               |                                                               |                                                               |
 | Allow students to rate and review parking lots and garages      |                                                               |                                                               |                                                               |
 
-After having categorized the ideas, it is evident that the ideas regarding the parking spots were more rational and less innovative than the ideas regarding the marketplace for students. Many of the ideas regarding the parking spots were focused on the same functionalities, such as showing the prices of the parking lots and showing which parking lots have available slots. On the other hand, the ideas regarding the marketplace for students were more diverse and innovative, such as allowing students to lend the course materials instead of selling them, creating an exchange market inside the university of second-hand materials, creating a delivery system where students can bring the materials to others and make some money for their time, and creating a big bucket of common materials that are open to the public.
+The idea that was finally chosen to be worked on during the semester was the creation of a mobile application that would serve as a marketplace for students who are looking to sell, buy or rent different type of materials that are used in classes. The decision is explained in the following section, which describes the convergence stage of the Divergence-convergence Pattern in depth and explains why the team chose to work on the marketplace for students idea.
+
+## 2. Decision Process: Divergence-convergence Pattern
+
+After having categorized the ideas in the table shown in the previous section, it is evident that the ideas regarding the parking spots were more rational and less innovative than the ideas regarding the marketplace for students. Many of the ideas regarding the parking spots were focused on the same functionalities, such as showing the prices of the parking lots and showing which parking lots have available slots. On the other hand, the ideas regarding the marketplace for students were more diverse and innovative, such as allowing students to lend the course materials instead of selling them, creating an exchange market inside the university of second-hand materials, creating a delivery system where students can bring the materials to others and make some money for their time, and creating a big bucket of common materials that are open to the public.
 
 While many of the ideas on the marketplace are difficult to implement, many fit into the categories of the most likely to delight, the darling, and the long shot. This shows that the marketplace for students is a more innovative idea that could potentially benefit the community more than the parking spots idea. Therefore, the team agreed to work on the marketplace for students.
 
-After reaching that agreement, a second board with ideas specific to the marketplace was created. The ideas were registered in the following Padlet board as part of the convergence stage:
+After reaching that agreement, a second board with ideas specific to the marketplace was created. This constitutes the convergence stage of the Divergence-convergence Pattern. The ideas generated were registered in the following Padlet board:
 
 <img width="1317" alt="Convergence stage, Uniandes marketplace" src="https://github.com/user-attachments/assets/aafc2218-6356-4fe2-9493-cbc3354d075f">
 
@@ -61,7 +69,7 @@ Once again, the ideas were classified into the four categories explored in class
 
 It can be seen from that categorization that the team was able to extract a variety of ideas from the brainstorming process. Many are rational and sound choices, which guarantee that the app will have the basic functionalities needed to be useful. However, the team also came up with ideas that are more likely to delight, such as a reward system for students, a dedicated Uniandes marketplace app that could help connect students of the same major, and a feature to report if any inappropriate item is listed in the app. The team also came up with ideas that are darlings, such as utilizing the phone's camera to capture images showing the condition of the product, and ideas that are long shots, such as displaying a map where they can see the places inside the university destined for the material's exchange, and using GPS to meet with other people to exchange the materials.
 
-These were taking into account when exploring the perspectives of the Empathy Maps and Personas, as well as when defining the solution description.
+These were taken into account when exploring the perspectives of the Empathy Maps and Personas, as well as when defining the solution description.
 
 ## 3. Empathy Maps
 
