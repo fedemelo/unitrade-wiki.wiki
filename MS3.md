@@ -41,6 +41,6 @@ As another feature, the application will allow students to buy the materials. Th
 ![image](https://github.com/user-attachments/assets/86c5ba47-a9c6-4b6a-a81d-bf3a1fef4b7d)
 
 
-During our brainstorming process, we also defined some smart features our application will include, these are: **fede me avisas cuando lo tengas**
+During our brainstorming process, we also defined some smart features our application will include, these are: **fede me avisas cuando tengas lo tuyo para seguir metiendole carreta**
 
 With these features we plan to target the problem defined in the points above while also considering some of the pain points, we were able to identify in the Personas. The application is planned to help students with their expenses on course materials and also the time it takes for them to acquire said materials. 
