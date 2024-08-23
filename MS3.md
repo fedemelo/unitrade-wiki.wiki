@@ -69,6 +69,20 @@ Once again, the ideas were classified into the four categories explored in class
 
 It can be seen from that categorization that the team was able to extract a variety of ideas from the brainstorming process. Many are rational and sound choices, which guarantee that the app will have the basic functionalities needed to be useful. However, the team also came up with ideas that are more likely to delight, such as a reward system for students, a dedicated Uniandes marketplace app that could help connect students of the same major, and a feature to report if any inappropriate item is listed in the app. The team also came up with ideas that are darlings, such as utilizing the phone's camera to capture images showing the condition of the product, and ideas that are long shots, such as displaying a map where they can see the places inside the university destined for the material's exchange, and using GPS to meet with other people to exchange the materials.
 
+As a last refinement step of the convergence stage, the team identified some smart features that could be included in the application to enhance the user experience. These features were identified during the brainstorming process and were registered in a separate Padlet board. The goal was to identify features that could help solve the selected problem in a more efficient way. The smart features identified were written by the team in the following Padlet board:
+
+#TODO: ADD IMAGE
+
+
+As expected, some of the ideas are more realistic and easier to implement than others. However, all of them have the potential to enhance the user experience and make the app more useful. They were, once again, classified into the four categories explored in class:
+
+| The Rational Choice                                             | The Most Likely to Delight                                   | The Darling                                                      | The Long Shot                                                   |
+|-----------------------------------------------------------------|--------------------------------------------------------------|------------------------------------------------------------------|-----------------------------------------------------------------|
+| Provide personalized discounts based on purchasing habits       | Crowdsourced ratings and reviews to highlight reliable users | Use AR to preview the condition of materials before purchasing   | Program automatic self-navigating robots to deliver the materials to students |
+| Provide advanced search filters using natural language queries  | Offer chatbot assistance for finding materials and negotiating prices | Suggest materials based on course schedule                       | Use GPS to meet with other people to exchange the materials     |
+| Compare prices of similar materials within the app and on other platforms |                                                               | Material recommendations using the user's purchase history        | Implement blockchain for secure transactions and transparent history |
+| Integrate campus maps to show routes to exchange locations with real-time updates |                                                               |                                                                  |                                                                 |
+
 These were taken into account when exploring the perspectives of the Empathy Maps and Personas, as well as when defining the solution description.
 
 ## 3. Empathy Maps
