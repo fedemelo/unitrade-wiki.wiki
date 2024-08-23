@@ -32,4 +32,9 @@ Three personas were identified
 
 ## 5. Solution Description
 
-#TODO
+After a thorough process of Brainstorming and following the Divergence-convergence Pattern the team has finally reached an appropriate solution for the problematic presented. It will consist of a mobile application for both IOS and Android users and will be targeted for student population at Universidad de los Andes. The application will serve as a marketplace for students who are looking to sell, buy or rent different type of materials that are used in classes.
+The app will allow students who are interested on selling leftover materials to publish their offer on the respective materials. It will also have a similar option in which rather than selling leftover materials the student can lend them, meaning that he will get back the materials. Useful for those who would still like to keep them.
+As another feature, the application will allow students to buy the materials. The app will organize offers by classes (Math, Music, Science, Sports), search for specific materials they are looking for and filter their search results. 
+During our brainstorming process, we also defined some smart features our application will include, these are: **fede me avisas cuando lo tengas**
+
+With these features we plan to target the problem defined in the points above while also considering some of the pain points, we were able to identify in the Personas. The application is planned to help students with their expenses on course materials and also the time it takes for them to acquire said materials. 
