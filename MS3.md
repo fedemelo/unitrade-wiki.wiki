@@ -71,8 +71,7 @@ It can be seen from that categorization that the team was able to extract a vari
 
 As a last refinement step of the convergence stage, the team identified some smart features that could be included in the application to enhance the user experience. These features were identified during the brainstorming process and were registered in a separate Padlet board. The goal was to identify features that could help solve the selected problem in a more efficient way. The smart features identified were written by the team in the following Padlet board:
 
-#TODO: ADD IMAGE
-
+<img width="1315" alt="Bildschirmfoto 2024-08-23 um 6 38 48 PM" src="https://github.com/user-attachments/assets/2e267b4d-b1f4-4eb3-8a02-f8a28224f11b">
 
 As expected, some of the ideas are more realistic and easier to implement than others. However, all of them have the potential to enhance the user experience and make the app more useful. They were, once again, classified into the four categories explored in class:
 
