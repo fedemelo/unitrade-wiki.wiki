@@ -20,9 +20,19 @@
 
 ## 3. Empathy Maps
 
-The five empathy maps, each one corresponding to a prospective user of the app, are presented below:
+The six empathy maps, each one corresponding to a prospective user of the app, are presented below:
 
-#TODO
+![image](https://github.com/user-attachments/assets/eb8e1a9b-62d9-4447-bfa9-6090aabc8af0)
+
+![image](https://github.com/user-attachments/assets/ec1d3db9-14b3-44d0-bbc7-99a1e690ec15)
+
+![image](https://github.com/user-attachments/assets/472fc0b2-257d-4734-ba2e-ab7baf5a5436)
+
+![image](https://github.com/user-attachments/assets/5d2161fb-a957-444e-8573-fbbed8a0f5cf)
+
+![image](https://github.com/user-attachments/assets/00598ede-95dd-40ca-9258-dfe9dcca7a64)
+
+![image](https://github.com/user-attachments/assets/ab5e333c-57c6-4407-bee8-8ab3f14d254e)
 
 ## 4. Personas
 
