@@ -12,11 +12,56 @@
 
 ## 1. Brainstorming Process
 
-#TODO
+The brainstorming process was focused on enhancing the work done on [MS2](./ms2) by identifying smart features that can help solve the selected problem in a more efficient way. 
 
 ## 2. Decision Process: Divergence-convergence Pattern
 
-#TODO
+The idea that was finally chosen to be worked on during the semester was the creation of a mobile application that would serve as a marketplace for students who are looking to sell, buy or rent different type of materials that are used in classes. The decision was made following the Divergence-convergence Pattern, in which the team first diverged to generate as many ideas as possible and then converged to select the best one.
+
+The choice was initially between two proposals: a marketplace for students who are looking to sell, buy or rent different type of materials that are used in classes, and an application that would aid students with parking spots in the university. To choose which one to work on, the team used the Divergence-convergence Pattern. The team first diverged to generate as many ideas as possible. The ideas generated were registered in the following Padlet board:
+
+<img width="1318" alt="Divergence stage, free brainstorming" src="https://github.com/user-attachments/assets/eaf3673d-0da1-4c38-931d-2e08baa74922">
+
+After that divergence stage, the team converged to select the best idea. For the convergence stage, the team categorized the ideas into the four categories explored in class:
+- The rational choice
+- The most likely to delight
+- The darling
+- The long shot
+
+The categorization is shown in the following table:
+
+| The Rational Choice                                             | The Most Likely to Delight                                    | The Darling                                                   | The Long Shot                                                 |
+|-----------------------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------------|
+| Show the prices of all the parking lots near the university     | Something that allows finding supplies for courses easily     | An exchange market inside the university of second hand materials | Chauffeurs that use your car to get you where you want to be |
+| Show which parking lots have available slots                    | Students can LEND the course materials instead of selling them | Create a Bus route for students                                | A big bucket of common materials that are open to public     |
+| Integrate with Google Maps or a custom map to display available parking spots | Notify users when a reserved spot is about to become available or when new spots open up | A place where students can sell materials from classes         | Delivery system where students can bring the materials to others and make some money for their time |
+| Allow students to reserve parking spots in advance              |                                                               | A place where students with unused supplies can earn some money from them | If multiple students want the same item, a bidding will occur |
+| Notify users when a reserved spot is about to become available or when new spots open up |                                                               | Form for students to discuss open parking slots                |                                                               |
+| Offer discount codes for parking fees during off-peak times or special events |                                                               |                                                               |                                                               |
+| Allow students to rate and review parking lots and garages      |                                                               |                                                               |                                                               |
+
+After having categorized the ideas, it is evident that the ideas regarding the parking spots were more rational and less innovative than the ideas regarding the marketplace for students. Many of the ideas regarding the parking spots were focused on the same functionalities, such as showing the prices of the parking lots and showing which parking lots have available slots. On the other hand, the ideas regarding the marketplace for students were more diverse and innovative, such as allowing students to lend the course materials instead of selling them, creating an exchange market inside the university of second-hand materials, creating a delivery system where students can bring the materials to others and make some money for their time, and creating a big bucket of common materials that are open to the public.
+
+While many of the ideas on the marketplace are difficult to implement, many fit into the categories of the most likely to delight, the darling, and the long shot. This shows that the marketplace for students is a more innovative idea that could potentially benefit the community more than the parking spots idea. Therefore, the team agreed to work on the marketplace for students.
+
+After reaching that agreement, a second board with ideas specific to the marketplace was created. The ideas were registered in the following Padlet board as part of the convergence stage:
+
+<img width="1317" alt="Convergence stage, Uniandes marketplace" src="https://github.com/user-attachments/assets/aafc2218-6356-4fe2-9493-cbc3354d075f">
+
+Once again, the ideas were classified into the four categories explored in class:
+
+| The Rational Choice                                             | The Most Likely to Delight                                        | The Darling                                                      | The Long Shot                                                   |
+|-----------------------------------------------------------------|-------------------------------------------------------------------|------------------------------------------------------------------|-----------------------------------------------------------------|
+| A platform for students to buy, sell, or trade textbooks and other course materials | Reward system for students                                         | A dedicated Uniandes marketplace app could help connect students of the same major | Swap materials between students                                  |
+| Allow users to create a wishlist so they can know when the material they're looking for is available | Add a favorites section                                          | The app could utilize the phone's camera to capture images showing the condition of the product | Display a map where they can see the places inside the university destined for the material's exchange |
+| Allow users to upload and purchase digital versions of notes and study guides | Add a feature to report if any inappropriate item is listed in the app | It can also have a forum in which they recommend where to buy certain materials | Use GPS to meet with other people to exchange the materials      |
+| A section for students to find and rent apartments or houses near the university |                                                                 | The application should filter questionable products or offers, such as students who post exams or similar course material | Options to bid over certain materials                           |
+| Listings for freelance services like graphic design, coding, essay editing, etc. |                                                                 |                                                                 | A platform for university clubs and societies to recruit members and promote their activities |
+| A section for sharing or selling research materials and lab equipment |                                                                 |                                                                 |                                                                 |
+
+It can be seen from that categorization that the team was able to extract a variety of ideas from the brainstorming process. Many are rational and sound choices, which guarantee that the app will have the basic functionalities needed to be useful. However, the team also came up with ideas that are more likely to delight, such as a reward system for students, a dedicated Uniandes marketplace app that could help connect students of the same major, and a feature to report if any inappropriate item is listed in the app. The team also came up with ideas that are darlings, such as utilizing the phone's camera to capture images showing the condition of the product, and ideas that are long shots, such as displaying a map where they can see the places inside the university destined for the material's exchange, and using GPS to meet with other people to exchange the materials.
+
+These were taking into account when exploring the perspectives of the Empathy Maps and Personas, as well as when defining the solution description.
 
 ## 3. Empathy Maps
 
