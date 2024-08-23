@@ -36,7 +36,11 @@ After a thorough process of Brainstorming and following the Divergence-convergen
 
 The app will allow students who are interested on selling leftover materials to publish their offer on the respective materials. It will also have a similar option in which rather than selling leftover materials the student can lend them, meaning that he will get back the materials. Useful for those who would still like to keep them.
 
-As another feature, the application will allow students to buy the materials. The app will organize offers by classes (Math, Music, Science, Sports), search for specific materials they are looking for and filter their search results. 
+As another feature, the application will allow students to buy the materials. The app will organize offers by classes (Math, Music, Science, Sports), search for specific materials they are looking for and filter their search results. For illustration purposes, here is what the market place home page will look like: 
+
+![image](https://github.com/user-attachments/assets/86c5ba47-a9c6-4b6a-a81d-bf3a1fef4b7d)
+
+
 During our brainstorming process, we also defined some smart features our application will include, these are: **fede me avisas cuando lo tengas**
 
 With these features we plan to target the problem defined in the points above while also considering some of the pain points, we were able to identify in the Personas. The application is planned to help students with their expenses on course materials and also the time it takes for them to acquire said materials. 
