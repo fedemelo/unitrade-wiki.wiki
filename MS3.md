@@ -106,8 +106,8 @@ Three personas were identified:
 
 1. TODO
 
-2. Sofía Gomez, a very mindful student worried about the constant waste of materials and very interested in finding a place where she can buy the right amount of materials
-![persona2](https://github.com/user-attachments/assets/6082237f-06d3-49a7-b68b-b7d37fbf08a1)
+2. Sofía Gomez, a very mindful student worried about the constant waste of materials and very interested in finding a place where she can buy the right amount of materials.
+![Persona](https://github.com/user-attachments/assets/69283d2c-7b2f-47b4-ae08-90b1496c885f)
 
 
 3. Martin Law, a budget-conscious student interested in renting out materials he no longer uses to maximize savings and support fellow students.
