@@ -104,7 +104,9 @@ The six empathy maps, each one corresponding to a prospective user of the app, a
 
 Three personas were identified:
 
-1. TODO
+1. Patricia Smith, a diligent student who wants to organize her environment by responsibly selling unused materials, thereby supporting her peers.
+![Persona DMB FF drawio](https://github.com/user-attachments/assets/85c497e9-7cec-48f9-a7cc-42fd894a31a3)
+
 
 2. Sofía Gomez, a very mindful student worried about the constant waste of materials and very interested in finding a place where she can buy the right amount of materials.
 ![Persona](https://github.com/user-attachments/assets/69283d2c-7b2f-47b4-ae08-90b1496c885f)
