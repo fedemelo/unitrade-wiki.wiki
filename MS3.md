@@ -108,15 +108,15 @@ Three personas were identified
 
 ## 5. Solution Description
 
-After a thorough process of Brainstorming and following the Divergence-convergence Pattern the team has finally reached an appropriate solution for the problematic presented. It will consist of a mobile application for both IOS and Android users and will be targeted for student population at Universidad de los Andes. The application will serve as a marketplace for students who are looking to sell, buy or rent different type of materials that are used in classes.
+After a thorough process of brainstorming, during which the team employed the Divergence-Convergence Pattern, we successfully identified a solution tailored to the problem at hand. The outcome of this exercise is the development of a mobile application for both iOS and Android platforms, specifically designed to address the needs of the student population at Universidad de los Andes. The application will function as a marketplace where students can sell, buy, or rent various materials used in their classes.
 
-The app will allow students who are interested on selling leftover materials to publish their offer on the respective materials. It will also have a similar option in which rather than selling leftover materials the student can lend them, meaning that he will get back the materials. Useful for those who would still like to keep them.
-
-As another feature, the application will allow students to buy the materials. The app will organize offers by classes (Math, Music, Science, Sports), search for specific materials they are looking for and filter their search results. For illustration purposes, here is what the market place home page will look like: 
+The use of the Divergence-Convergence Pattern allowed us to explore a wide range of ideas and converge on the most promising solution. The marketplace concept stood out due to its potential to provide a more innovative and impactful solution compared to other proposals, such as those focused on parking issues. The final app design incorporates a blend of practical, delightful, and ambitious ideas, ensuring it meets both the essential needs of students and offers added value through unique features. For illustration purposes, here is what the market place home page will look like:
 
 ![image](https://github.com/user-attachments/assets/86c5ba47-a9c6-4b6a-a81d-bf3a1fef4b7d)
 
+Key features of the app will include the ability for students to list leftover materials for sale or lend them to others. The latter is particularly beneficial for students who wish to retain ownership of their materials while still supporting other students and gain some extra money. The app will also enable students to browse and purchase materials, with offers organized by class categories such as Math, Music, Science, and Sports. Advanced search and filtering options will help users quickly locate the specific materials they need.
 
-During our brainstorming process, we also defined some smart features our application will include, these are: **fede me avisas cuando tengas lo tuyo para seguir metiendole carreta**
+In addition to the core features, the app will include innovative functionalities identified during our decision process, called smart features. These smart features are designed to enhance the user experience and will also address the pain points identified in our user Personas (which can be seen in the section above). A lot of these smart features revolve around personalizing the user experience as well as improving the interaction between the user and the application, these enhancements ensure the app is both practical and innovative.
 
-With these features we plan to target the problem defined in the points above while also considering some of the pain points, we were able to identify in the Personas. The application is planned to help students with their expenses on course materials and also the time it takes for them to acquire said materials. 
+This solution is expected to significantly benefit the student community by creating a centralized platform for the exchange of materials, ultimately saving time and money for students and also expanding sense of community and collaboration.
+
