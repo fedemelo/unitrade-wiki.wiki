@@ -102,9 +102,14 @@ The six empathy maps, each one corresponding to a prospective user of the app, a
 
 ## 4. Personas
 
-Three personas were identified 
+Three personas were identified:
 
-#TODO
+1. TODO
+
+2. TODO
+
+3. Martin Law, a budget-conscious student interested in renting out materials he no longer uses to maximize savings and support fellow students.
+![persona3](https://github.com/user-attachments/assets/0cec6b0e-4325-4c18-84c5-df55390e05a9)
 
 ## 5. Solution Description
 
