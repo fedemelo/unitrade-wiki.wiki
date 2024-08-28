@@ -15,7 +15,7 @@
 
 ### Problem
 
-In university communities, there's a common issue of underused resources, particularly academic materials. Students often purchase textbooks and other materials for single courses, only for these items to be left unused or set aside once the course ends. This creates a challenge when trying to find these materials later, as buying them new can be expensive. While students are open to using second-hand items, current options like social media groups are often disorganized and unreliable. This leads to missed chances for students to efficiently share and obtain the necessary materials they need for their classes, making them rely on more expensive alternatives.
+In university communities, there's a common issue of underused resources, particularly academic materials. Students often purchase textbooks and other materials for single courses, only for these items to be left unused or set aside once the course ends. This creates a challenge when trying to find these materials later, as buying them new can be expensive. While students are open to using second-hand items, current options like social media groups are often disorganized and unreliable. This leads to missed chances for students to efficiently share and obtain the necessary materials they need for their classes, making them rely on more high-priced alternatives.
 
 ### Solution
 
