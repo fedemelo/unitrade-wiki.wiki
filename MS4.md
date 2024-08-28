@@ -59,7 +59,7 @@ To tackle this issue, we propose to develop a user-friendly app for iOS and Andr
     
     - Identifying underused features helps decide if they should be removed, improved, or replaced with more valuable functionalities.
 
-7. **What percentage of users are utilizing the app's search functionality?
+7. **What percentage of users are utilizing the app's search functionality?**
     
     - Analyzing search success rates helps decide whether to improve the search feature or offer better search guidance.
 
