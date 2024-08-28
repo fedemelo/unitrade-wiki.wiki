@@ -77,7 +77,7 @@ To tackle this issue, we propose to develop a user-friendly app for iOS and Andr
 
 10. **What are the most popular categories of materials listed and traded on the app?**
     
-    - **Topics Covered**: User experience improvement, feature update or removal, third-party monetization.
+    - **Types covered**: Type 2, Type 3, Type 4.
     - **Usage**: Internally, to optimize app features and focus on popular categories; externally, to provide data to retailers or advertisers interested in targeting specific items or user groups.
 
 
