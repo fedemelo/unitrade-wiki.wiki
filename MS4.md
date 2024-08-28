@@ -9,9 +9,9 @@
   - [3. Problems Alternative Solutions](#3-problems-alternative-solutions)
   - [4. Context Canvas](#4-context-canvas)
   - [5. Business Questions](#5-business-questions)
-  - [6. VD Map](#5-vd-map)
+  - [6. VD Map](#6-vd-map)
 
-## 1. Description of the problem and solution
+## 1. Description of the Problem and Solution
 
 ## 2. Analytics Persona
 
