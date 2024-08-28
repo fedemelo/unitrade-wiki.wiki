@@ -32,7 +32,7 @@ To tackle this issue, we propose to develop a user-friendly app for iOS and Andr
 ### Type 1:
 
 1.  **What is the distribution of app crashes by device type and operating system version?**
-    - Understanding which devices and OS versions are more prone to crashes can guide testing and optimization efforts.
+    - This question helps us understand which devices and OS versions are more prone to crashes which can guide testing and optimization efforts.
 
 ### Type 2:
 
@@ -42,7 +42,7 @@ To tackle this issue, we propose to develop a user-friendly app for iOS and Andr
     
 3. **Which materials or items frequently searched by the user are currently available for purchase or trade?**
     
-    - Providing real-time updates on available items that match the user’s search history improves the relevancy of the app’s content.
+    - This question could help us at providing real-time updates on available items that match the user’s search history improving the relevancy of the app’s content and the user experience.
 
 4. **How many transactions has the user successfully completed in the past month?**
     
@@ -50,7 +50,7 @@ To tackle this issue, we propose to develop a user-friendly app for iOS and Andr
 
 5. **How many times has the user’s listing been viewed or saved by other users?**
     
-    - Providing visibility metrics can motivate users to optimize their listings or engage more with the app.
+    - Looking at the visibility metrics can motivate users to optimize their listings or engage more with the app.
     
 
 ### Type 3:
@@ -61,7 +61,7 @@ To tackle this issue, we propose to develop a user-friendly app for iOS and Andr
 
 7. **What percentage of users are utilizing the app's search functionality?**
     
-    - Analyzing search success rates helps decide whether to improve the search feature or offer better search guidance.
+    - Analyzing search success rates helps decide whether to improve the search feature, offer better search guidance or implementing other search methods.
 
 8. **What are the top features offered by competitors that are not currently available in our app?**
     
