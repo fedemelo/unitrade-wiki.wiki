@@ -25,6 +25,103 @@ To tackle this issue, we propose to develop a user-friendly app for iOS and Andr
 
 ## 3. Problems Alternative Solutions
 
+### PAS 1
+
+**Problem:** “Students struggle to find affordable materials for their university courses.”
+
+**Alternative:** “They waste a lot of time looking for in online platforms and stores for the cheapest possible material which means they sometimes don’t get the exact material but some knockoff.”
+
+**Solution:** A student marketplace app with centralized product information where users can quickly find and buy the exact material they need at a cheaper price from other students.
+
+### PAS 2
+
+**Problem:** “Students have leftover materials after the bought them for a course but have no user for them.”
+
+**Alternative:** “They either throw out the materials or keep them stored up somewhere in the unlikely event they need them again.”
+
+**Solution:** Allow students to sell used materials for sale easily and secure in a mobile app, helping them to also earn some extra money.
+
+### PAS 3
+
+**Problem:** “A lot of students in University of los Andes are not familiar with the city and don’t know where to look for specific materials.”
+
+**Alternative:** “They either go to multiple stores in possibly unsafe areas and waste a lot of time or order online running the risk of waiting a lot of time for delivery or not getting what they asked for.”
+
+**Solution:** Students will be able to make the exchange on-campus promptly after they buy/rent the necessary materials and contact other students to make sure materials are the correct ones for their courses.
+
+### PAS 4
+
+**Problem:** “Some students would like to offer their materials to other students but not sell them since they might need them in the future.”
+
+**Alternative:** “Students lend their materials informally to friends or classmates, but this often leads to materials not being returned or returned in poor condition.”
+
+**Solution:** A feature in the mobile app which will allow students to rent their materials instead of selling them, with reminders to ensure the items are returned in good condition and on time.
+
+### PAS 5
+
+**Problem:** “Some students need materials temporarily and don’t want to buy them since they only need them for a short period.”
+
+**Alternative:** “They try to borrow from friends or other classmates, which can be unreliable at times, and they run the risk of damaging or forgetting to return the materials.”
+
+**Solution:** A feature in the mobile app that allows students to rent materials from others, with clear terms on the rental period, condition, and return process.
+
+### PAS 6
+
+**Problem:** “Students have limited time to search for materials, especially during busy periods of the academic year.”
+
+**Alternative:** “The postpone the search of materials until is too late and need to rush through the search of materials, which can lead to poor purchasing decisiones.”
+
+**Solution:** A marketplace app with a smart search function that quickly filters results based on the course, material type, and price range, saving students time.
+
+### PAS 7
+
+**Problem:** “Students miss out on good deals for materials because they are unaware when items become available.”
+
+**Alternative:** “They have to manually check multiple times a day, leading to frustration and missed opportunities.”
+
+**Solution:** Notification system which alerts students when materials they have added to their wishlist become available.
+
+### PAS 8
+
+**Problem:** “Students that would like to lend their materials are worried about potential damage or loss during the rental period.”
+
+**Alternative:** “They may hesitate to rent out valuable materials and may ending up not lending them at all.”
+
+**Solution:** Insurance feature within the app that covers damage or loss during the rental period, providing peace of mind for those renting out their materials.
+
+### PAS 9
+
+**Problem:** “Students that already sell materials have a hard time reaching more audience.”
+
+**Alternative:** “Creating groups or communities in other social medias to try to reach a broader audience.”
+
+**Solution:** Allow sellers to select a target audience for their products to better recommend user's products they might be interested in.
+
+### PAS 10
+
+**Problem:** “Students who are new to the university often struggle to identify which materials are essential for their courses and where they can get them at a fair price.”
+
+**Alternative:** “They might end up buying unnecessary or incorrect items and wasting money.”
+
+**Solution:** A course-specific material recommendation feature in the app that suggests essential materials based on courses the student is seeing at the moment.
+
+### PAS 11
+
+**Problem:** “Students who rent materials may forget the due dates for returning them, leading to late fees and problems with the student who lended the materials.”
+
+**Alternative:** “They might avoid renting altogether or face unexpected charges due to late returns.”
+
+**Solution:** A feature with automated reminders for return dates and an option to extend the rental period if needed, with extra fees.
+
+### PAS 12
+
+**Problem:** “Students are worried about the safety and security of the transaction both when buying and selling materials.”
+
+**Alternative:** “They might hesitate to buy or sell high-value items through the platform, fearing fraud or non-payment.”
+
+**Solution:** A secure payment feature within the app that holds funds safely until both the buyer and seller confirm they’re happy with the transaction. Which guarantees the buyer gets the product, and the seller gets the money.
+
+
 ## 4. Context Canvas
 
 ## 5. Business Questions
