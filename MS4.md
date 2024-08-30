@@ -23,6 +23,10 @@ To tackle this issue, we propose to develop a user-friendly app for iOS and Andr
 
 ## 2. Analytics Persona
 
+Sam Rivera, an analytics manager focused on detecting features that enhance user engagement and optimizing app performance.
+
+![Persona drawio](https://github.com/user-attachments/assets/31e93b79-5d29-4c38-a80b-7b3fbc160a81)
+
 ## 3. Problems Alternative Solutions
 
 ### PAS 1
