@@ -1,5 +1,3 @@
-# Why Did We Choose a Repository Instead of an Organization?
-
 This entry briefly explains our decision to use three repositories instead of an organization. In particular, we use:
 - [This repository](https://github.com/fedemelo/Team-15-Wiki), which hosts the wiki and serves as the central hub.
 - The repository for the Swift app: [Swifties](https://github.com/fedemelo/team-15-swifties).
