@@ -23,11 +23,11 @@
     - [PAS 12](#pas-12)
   - [4. Context Canvas](#4-context-canvas)
   - [5. Business Questions](#5-business-questions)
-    - [Type 1:](#type-1)
-    - [Type 2:](#type-2)
-    - [Type 3:](#type-3)
-    - [Type 4:](#type-4)
-    - [Type \*:](#type-)
+    - [Type 1](#type-1)
+    - [Type 2](#type-2)
+    - [Type 3](#type-3)
+    - [Type 4](#type-4)
+    - [Type \*](#type-)
   - [6. VD Map](#6-vd-map)
 
 ## 1. Description of the Problem and Solution
@@ -151,12 +151,12 @@ TODO: Add Context Canvas
 
 ## 5. Business Questions
 
-### Type 1:
+### Type 1
 
 1.  **What is the distribution of app crashes by device type and operating system version?**
     - This question helps us understand which devices and OS versions are more prone to crashes which can guide testing and optimization efforts.
 
-### Type 2:
+### Type 2
 
 2. **How many items listed by the user have received offers in the past week?**
     
@@ -175,7 +175,7 @@ TODO: Add Context Canvas
     - Looking at the visibility metrics can motivate users to optimize their listings or engage more with the app.
     
 
-### Type 3:
+### Type 3
 
 6. **Which existing features have a low engagement rate (e.g., used by less than 10% of users per week)?**
     
@@ -189,13 +189,13 @@ TODO: Add Context Canvas
     
     - Identifying gaps in the app’s offerings compared to competitors can guide new feature development to maintain competitive advantage.
 
-### Type 4: 
+### Type 4
     
 9. **Which days and times see the highest user engagement on the app?**
     
     - Identifying peak usage times can help negotiate better ad placements and rates with third-party advertisers looking to maximize visibility.
 
-### Type \*:
+### Type \*
 
 10. **What are the most popular categories of materials listed and traded on the app?**
     
