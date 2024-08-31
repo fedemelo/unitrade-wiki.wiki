@@ -5,10 +5,29 @@
 - [Micro-sprint 4 Deliverable](#micro-sprint-4-deliverable)
   - [Index](#index)
   - [1. Description of the Problem and Solution](#1-description-of-the-problem-and-solution)
+    - [Problem](#problem)
+    - [Solution](#solution)
   - [2. Analytics Persona](#2-analytics-persona)
   - [3. Problems Alternative Solutions](#3-problems-alternative-solutions)
+    - [PAS 1](#pas-1)
+    - [PAS 2](#pas-2)
+    - [PAS 3](#pas-3)
+    - [PAS 4](#pas-4)
+    - [PAS 5](#pas-5)
+    - [PAS 6](#pas-6)
+    - [PAS 7](#pas-7)
+    - [PAS 8](#pas-8)
+    - [PAS 9](#pas-9)
+    - [PAS 10](#pas-10)
+    - [PAS 11](#pas-11)
+    - [PAS 12](#pas-12)
   - [4. Context Canvas](#4-context-canvas)
   - [5. Business Questions](#5-business-questions)
+    - [Type 1:](#type-1)
+    - [Type 2:](#type-2)
+    - [Type 3:](#type-3)
+    - [Type 4:](#type-4)
+    - [Type \*:](#type-)
   - [6. VD Map](#6-vd-map)
 
 ## 1. Description of the Problem and Solution
@@ -128,6 +147,8 @@ Sam Rivera, an analytics manager focused on detecting features that enhance user
 
 ## 4. Context Canvas
 
+TODO: Add Context Canvas
+
 ## 5. Business Questions
 
 ### Type 1:
@@ -183,3 +204,9 @@ Sam Rivera, an analytics manager focused on detecting features that enhance user
 
 
 ## 6. VD Map
+
+Based on the business questions, a visualization-data map is created to show the relationship between the questions and the data needed to answer them.
+
+All the data in the VD Map is attainable through the mobile application, except for the data related to the competitors' features, which is publicly available by simply using the competitors' apps.
+
+TODO: Add VD Map image
