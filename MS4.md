@@ -147,7 +147,7 @@ Sam Rivera, an analytics manager focused on detecting features that enhance user
 
 ## 4. Context Canvas
 
-TODO: Add Context Canvas
+![Context Canvas](https://github.com/user-attachments/assets/226b7683-b7e5-45f0-90f9-ea67be28fd37)
 
 ## 5. Business Questions
 
