@@ -209,4 +209,4 @@ Based on the business questions, a visualization-data map is created to show the
 
 All the data in the VD Map is attainable through the mobile application, except for the data related to the competitors' features, which is publicly available by simply using the competitors' apps.
 
-![VD Map - Team 15](https://github.com/user-attachments/assets/891aa6bd-7a33-4ef7-8502-e066fb059199)
+![VD Map Dark - Team 15](https://github.com/user-attachments/assets/2161e5ae-f625-4066-8758-0c3608fd7109)
