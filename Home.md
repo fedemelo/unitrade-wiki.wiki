@@ -2,7 +2,18 @@
 
 Welcome to the Team 15 Wiki!
 
-This Wiki houses all deliverables and documentation related to the course and its central project. The content is organized by sprints, with each sprint consisting of four micro-sprints (MS).
+This Wiki houses all deliverables and documentation related to the Mobile Application Development and its central project.
+
+Important links:
+- [Kanban Board](https://github.com/users/fedemelo/projects/5)
+- [Swifties Repository](https://github.com/fedemelo/team-15-swifties)
+- [404NameNotFound Repository](https://github.com/fedemelo/Team-15-404NameNotFound) (Flutter)
+
+Notes:
+- [Contribution Guide](./Contribution-Guide)
+- [Why Did We Choose a Repo Instead of an Organization?](./Why-Did-We-Choose-a-Repository-Instead-of-an-Organization%3F)
+
+The content is organized by sprints, with each sprint consisting of four micro-sprints (MS).
 
 # Sprint 1
 
