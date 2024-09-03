@@ -16,7 +16,7 @@ The issue should:
 
 ## 2. Link the Issue to a Branch
 
-Once the issue is created, link it to a branch where the development will take place. The branch should have the same name as the issue and reference it by number (e.g., `feat/12-add-user-authentication`). This is the name GitHub will automatically suggest when creating a new branch from the issue. 
+Once the issue is created, link it to a branch where the development will take place. The branch should have the same name as the issue, but it should reference the issue by number after the type and before the name (e.g., `feat/12-add-user-authentication`).
 
 The new branch must stem from the `develop` branch.
 
