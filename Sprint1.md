@@ -1,0 +1,96 @@
+# Sprint 1: Deliverable
+
+This page gathers all the work done during Sprint 1 into a written report, focused on the University Marketplace/Bartending App.
+
+Many of the items lead to the respective pages where the work was originally done. This page is meant to be an accessible summary of all the deliverables expected for Sprint 1.
+
+## Index
+- [Sprint 1: Deliverable](#sprint-1-deliverable)
+  - [Index](#index)
+  - [1.1. Selected  problem](#11-selected--problem)
+  - [1.2. Proposed solution](#12-proposed-solution)
+  - [1.3. Revenue model](#13-revenue-model)
+  - [1.4. Value proposal](#14-value-proposal)
+  - [2. Problem Description Through PAS](#2-problem-description-through-pas)
+  - [3. Context Canvas](#3-context-canvas)
+  - [4. Personas](#4-personas)
+  - [5. Empathy Maps](#5-empathy-maps)
+  - [6. Business Questions](#6-business-questions)
+    - [6.1. Additional Business Questions](#61-additional-business-questions)
+  - [7. VD Map](#7-vd-map)
+    - [Updated VD Map](#updated-vd-map)
+  - [8. Functional Scenarios](#8-functional-scenarios)
+  - [9. Quality Scenarios](#9-quality-scenarios)
+
+## 1.1. Selected  problem
+
+The selected problem is the University Marketplace/Bartending App. The original description of the problem can be found in the [Problems Padlet](https://uniandes.padlet.org/vn_gomez/problems-202420-i7b4direr70t7v5o/wish/YBl3Z2Jbn1lgZv16). Our own description of the problem can be found in the [Problem Description section of MS4](./ms4#problem).
+
+The team agreed to tackling this problem after an extensive thought process. The though process and brainstorming behind it was documented in the [Brainstorming Process section of MS2](./ms2#6-brainstorming-process) and [Brainstorming Process section of MS3](./ms3#1-brainstorming-process). The decision process is explained thoroughly in the [Decision Process section of MS3](./ms3#2-decision-process-divergence-convergence-pattern).
+
+## 1.2. Proposed solution
+
+The proposed solution is a mobile application that serves as a University Marketplace/Bartending App. The solution is described in detail in the [Solution Description section of MS3](./ms3#5-solution-description) and more succinctly in the [Solution section of MS4](./ms4#solution).
+
+## 1.3. Revenue model
+
+TODO
+
+## 1.4. Value proposal
+
+TODO
+
+## 2. Problem Description Through PAS
+
+The problem is described through 12 Problem-Alternative-Solution (PAS) in the [Problem Alternative Solutions section of MS4](./ms4#3-problems-alternative-solutions).
+
+## 3. Context Canvas
+
+A context canvas is provided for the solution in the [Context Canvas section of MS4](./ms4#4-context-canvas).
+
+## 4. Personas
+
+Three prospective personas and an analytics persona were described for the problem. They can be found in the [Personas section of MS3](./ms3#4-personas) and [Analytics Persona section of MS4](./ms4#2-analytics-persona).
+
+## 5. Empathy Maps
+
+Six empathy maps, each one corresponding to a prospective user of the app, were described for the problem. They can be found in the [Empathy Maps section of MS3](./ms3#3-empathy-maps).
+
+## 6. Business Questions
+
+Originally, 10 business questions were formulated: 1 type 1 question, 4 type 2 questions, 3 type 3 questions, a type 4 question, and a type \* question. They can be found in the [Business Questions section of MS4](./ms4#5-business-questions).
+
+### 6.1. Additional Business Questions
+
+Four additional business questions are formulated, of types 1, 3, 4, and \*.
+
+1. Type 1 question: **TODO**
+    - TODO: Justification
+
+2. Type 3 question: **TODO**
+    - TODO: Justification
+
+3. Type 4 question: **TODO**
+    - TODO: Justification
+
+4. Type \* question: **TODO**
+    - TODO: Justification
+
+
+## 7. VD Map
+
+A Visualization-Data map was created on the [VD Map Section of MS4](./ms4#6-visualization-data-map) to show the relationship between the questions and the data needed to answer them.
+
+The updated VD Map, considering the four additional business questions formulated, is shown below:
+
+### Updated VD Map
+
+TODO: Updated VD Map
+
+## 8. Functional Scenarios
+
+TODO: 12 functional scenarios
+
+## 9. Quality Scenarios
+
+TODO: 12 quality scenarios
