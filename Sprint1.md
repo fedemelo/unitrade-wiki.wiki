@@ -35,7 +35,19 @@ The proposed solution is a mobile application that serves as a University Market
 
 ## 1.3. Revenue Model
 
-TODO
+The team contemplated different revenue models for the app, taking into account the app's nature, target audience, and features.
+
+Firstly, the team **discarded** three kinds of revenue models:
+- **Paid App (One-Time Purchase):** Charging upfront would deter students from using the app, especially when free alternatives exist (such as social media groups) and the target audience is price-sensitive, as university students seldom have disposable income.
+- **Data Monetization:** Selling user data would make the app questionable and could become public knowledge, leading to a loss of trust among users.
+- **Donations:** Even though the app could receive donations, these are unreliable and unlikely to generate a consistent revenue stream.
+
+Afterwards, the team decided to adopt a mixed revenue model, composed of:
+- **Commission for Service:** A small percentage of each transaction (5%-10%) will be charged, directly tied to the value provided by the app. This is the main model, as it best aligns with the app's usage.
+- **In-App Purchases (Freemium):** The app will offer premium features like priority when looking for items in high demand for users who pay a subscription fee. This is oriented to students that consistently need specific materials such as electric or electronic engineering students who 
+- **In-App Advertising (Native Ads):** As the application is oriented to buy, sell and rent academic materials, external businesses whose target audience is also students may be interested in advertising on the app. The app will only allow native ads, which show up as part of the app's content and are similar to listings from other users, so they don't disrupt the user experience.
+
+In conclusion, the team believes that the mixed revenue model composed of commission for service, in-app purchases, and in-app advertising is the best option for the app, as it is the most aligned with the app's nature and target audience, and it provides a diversified revenue stream that can be adjusted according to the app's growth and user feedback.
 
 ## 1.4. Value Proposition
 
@@ -44,7 +56,6 @@ TODO
 UniTrade makes it easy for students to exchange course materials: find what you need, sell your surplus, connect with peers, and get real-time directions for smooth transactions.
 
 *Save time, money, and reduce waste.*
-
 
 Explanation:
 
