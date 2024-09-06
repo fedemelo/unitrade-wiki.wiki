@@ -7,10 +7,10 @@ Many of the items lead to the respective pages where the work was originally don
 ## Index
 - [Sprint 1: Deliverable](#sprint-1-deliverable)
   - [Index](#index)
-  - [1.1. Selected  problem](#11-selected--problem)
-  - [1.2. Proposed solution](#12-proposed-solution)
-  - [1.3. Revenue model](#13-revenue-model)
-  - [1.4. Value proposal](#14-value-proposal)
+  - [1.1. Selected  Problem](#11-selected--problem)
+  - [1.2. Proposed Solution](#12-proposed-solution)
+  - [1.3. Revenue Model](#13-revenue-model)
+  - [1.4. Value Proposition](#14-value-proposition)
   - [2. Problem Description Through PAS](#2-problem-description-through-pas)
   - [3. Context Canvas](#3-context-canvas)
   - [4. Personas](#4-personas)
@@ -21,24 +21,35 @@ Many of the items lead to the respective pages where the work was originally don
     - [Updated VD Map](#updated-vd-map)
   - [8. Functional Scenarios](#8-functional-scenarios)
   - [9. Quality Scenarios](#9-quality-scenarios)
+  - [Ethics Video](#ethics-video)
 
-## 1.1. Selected  problem
+## 1.1. Selected  Problem
 
 The selected problem is the University Marketplace/Bartending App. The original description of the problem can be found in the [Problems Padlet](https://uniandes.padlet.org/vn_gomez/problems-202420-i7b4direr70t7v5o/wish/YBl3Z2Jbn1lgZv16). Our own description of the problem can be found in the [Problem Description section of MS4](./ms4#problem).
 
 The team agreed to tackling this problem after an extensive thought process. The though process and brainstorming behind it was documented in the [Brainstorming Process section of MS2](./ms2#6-brainstorming-process) and [Brainstorming Process section of MS3](./ms3#1-brainstorming-process). The decision process is explained thoroughly in the [Decision Process section of MS3](./ms3#2-decision-process-divergence-convergence-pattern).
 
-## 1.2. Proposed solution
+## 1.2. Proposed Solution
 
 The proposed solution is a mobile application that serves as a University Marketplace/Bartending App. The solution is described in detail in the [Solution Description section of MS3](./ms3#5-solution-description) and more succinctly in the [Solution section of MS4](./ms4#solution).
 
-## 1.3. Revenue model
+## 1.3. Revenue Model
 
 TODO
 
-## 1.4. Value proposal
+## 1.4. Value Proposition
 
-TODO
+**Buy, sell, or rent academic materials in minutes**
+
+UniTrade makes it easy for students to exchange course materials: find what you need, sell your surplus, connect with peers, and get real-time directions for smooth transactions.
+
+*Save time, money, and reduce waste.*
+
+
+Explanation:
+
+The above value proposition was designed by the team to be concise and impactful. It is a positioning statement that places UniTrade as the best option for students to exchange academic materials. It highlights the benefits of the app, which are basically saving the student time and money, and helping reduce waste overall. It is directed to the target audience, which are students, and their main pain point, which is the difficulty of finding and exchanging academic materials. The value proposition is unique because it is the only app that is truly convenient, is centered exclusively in academic materials and offers unseen features such as real-time directions for transactions. That makes UniTrade distinctly better than any alternatives, such as open social media groups or other platforms that are not specialized in academic materials. 
+
 
 ## 2. Problem Description Through PAS
 
@@ -94,3 +105,7 @@ TODO: 12 functional scenarios
 ## 9. Quality Scenarios
 
 TODO: 12 quality scenarios
+
+## Ethics Video
+
+TODO
