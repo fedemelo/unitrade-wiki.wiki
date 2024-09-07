@@ -107,7 +107,9 @@ The updated VD Map, considering the four additional business questions formulate
 
 ### Updated VD Map
 
-![Untitled Diagram2 drawio](https://github.com/user-attachments/assets/5eeacc28-65f5-4478-83b8-bfea41e30880)
+![Updated VD MAP](https://github.com/user-attachments/assets/5eeacc28-65f5-4478-83b8-bfea41e30880)
+
+The image is high-resolution and can be zoomed in. To take a better look at the image, left-click on it and select "Open image in new tab".
 
 ## 8. Functional Scenarios
 
