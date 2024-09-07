@@ -86,17 +86,18 @@ Originally, 10 business questions were formulated: 1 type 1 question, 4 type 2 q
 
 Four additional business questions are formulated, of types 1, 3, 4, and \*.
 
-1. Type 1 question: **TODO**
-    - TODO: Justification
+1. Type 1 question: **What is the average response time for listing a new item in the marketplace?**
+    - This question helps monitor the app's performance, particularly the speed of core functions like listing items, which directly impacts user satisfaction.
 
-2. Type 3 question: **TODO**
-    - TODO: Justification
+2. Type 3 question: **Which filtering options (e.g., by price, category, condition) are used the least when searching for materials?**
+    - Understanding which filters users rarely use helps decide if they should be optimized, removed, or replaced with more relevant options that improve the search experience.
 
-3. Type 4 question: **TODO**
-    - TODO: Justification
+3. Type 4 question: **Which geographical regions on campus see the most exchanges of materials?**
+    - This data can be used to identify exchange areas with high traffic. That can then be used to sell location based advertising to local businesses or services relevant to students.
 
-4. Type \* question: **TODO**
-    - TODO: Justification
+4. Type \* question: **Which items are consistently in high demand, and by which groups of users (e.g., majors, academic year), but are rarely listed, and who typically lists them when available?**
+    - **Types covered**: Type 3, Type 4.
+    - **Usage**: This question helps identify not only gaps in supply and demand but also which user groups are most affected by these gaps. A feature that could result from this is targeted notifications to encourage specific users to list in-demand items. Also, data could be provided to external vendors about which segments are most in need of certain materials.
 
 
 ## 7. VD Map
