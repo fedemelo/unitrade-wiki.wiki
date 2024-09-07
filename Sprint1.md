@@ -146,5 +146,4 @@ The image is high-resolution and can be zoomed in. To take a better look at the 
 | 12 | Using the App in a Dark Environment | Accessibility, usability | The user is using the app in a low-light environment, such as at night. | The screen brightness is too high, causing discomfort. | The app offers a dark mode that adjusts the luminosity and contrast, reducing eye strain and improving usability in dark environments. |
 
 ## Ethics Video
-
-TODO
+[Link to video](https://uniandes-my.sharepoint.com/:v:/g/personal/m_ruizg_uniandes_edu_co/EW7iQ6rRiTZArMsx-yk1n5cBjz_W-gTksceUMYD1Q4faOQ?e=CaYyt2&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
