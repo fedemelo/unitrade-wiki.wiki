@@ -95,10 +95,9 @@ Four additional business questions are formulated, of types 1, 3, 4, and \*.
 3. Type 4 question: **Which geographical regions on campus see the most exchanges of materials?**
     - This data can be used to identify exchange areas with high traffic. That can then be used to sell location based advertising to local businesses or services relevant to students.
 
-4. Type \* question: **Which items are consistently in high demand by a determined group of users but are rarely listed by those who tend to have them?**
-    - **Types covered**: Type 3, Type 4.
-    - **Usage**: This question helps identify not only gaps in supply and demand but also which user groups are most affected by these gaps. A feature that could result from this is targeted notifications to encourage specific users to list in-demand items. Also, data could be provided to external vendors about which segments are most in need of certain materials.
-
+4. Type \* question: **How does the proportion of renting versus purchasing materials vary among students depending on major and semester of studies?**
+    - **Types covered**: Type 2, Type 3, Type 4.
+    - **Justification**: This question helps improve the app's experience by understanding the behavior of different user segments (Type 2), such as promoting renting to majors or semesters that typically rent materials. It can also be used to implement new features (Type 3), for example a separate "rent list" and "buy list", or a filter that classifies items separately into "frequently rented" and "frequently bought". Additionally, the data could be valuable to external partners (Type 4) to adjust their offerings based on student behavior.
 
 ## 7. VD Map
 
