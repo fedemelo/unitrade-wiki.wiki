@@ -107,7 +107,7 @@ The updated VD Map, considering the four additional business questions formulate
 
 ### Updated VD Map
 
-TODO: Updated VD Map
+![Untitled Diagram drawio](https://github.com/user-attachments/assets/7f021933-565b-4283-a4f0-3b907a7bb6e5)
 
 ## 8. Functional Scenarios
 
