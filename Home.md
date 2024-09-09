@@ -15,6 +15,7 @@ The content is organized by sprints, with each sprint consisting of four micro-s
   - [MS 2](#ms-2)
   - [MS 3](#ms-3)
   - [MS 4](#ms-4)
+- [Sprint 2](#sprint-2)
   - [MS 6](#ms-6)
 - [Links to Repositories and Kanban Board](#links-to-repositories-and-kanban-board)
 - [Additional Information](#additional-information)
