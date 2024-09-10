@@ -32,11 +32,23 @@ UniTrade also outshines platforms that impose higher fees or irrelevant ads by m
 
 ### Colour Palette and Rationale
 
-**#TODO** Define the colour palette used and explain the rationale behind its choice (e.g., how it reflects the brand, user emotions, or usability factors).
+The color palette used for our app is: 
+![image](https://github.com/user-attachments/assets/15725c7a-8f31-4641-8d2d-6f37957345c4)
+
+The explanation behind the selection of each color is presented below:
+1. **#070304 (Almost Black):** This very dark color offers a strong contrast and grounding effect. It will be used for text and other elements where clarity and readability are essential, ensuring usability and sharpness in design.
+2. **#FFFFFF (White):** White represents simplicity, cleanliness, and space. It provides a neutral backdrop, allowing the other colors to stand out. White ensures the design feels open and accessible, contributing to a minimalistic, clear user experience.
+3. **#1D4E89 (Deep Blue):** We used blue tones to convey trust, professionalism, and stability. This shade can give our app a solid, reliable, and dependable feel. It’s associated with corporate and educational environments which is perfect for a university marketplace.
+4. **#FBD1A2 (Soft Peach):** Light peach tones add warmth and approachability. This color brings a touch of softness, making the overall palette feel more inviting and friendly. It also contrasts nicely with the deep blue, balancing professionalism with a human touch.
+5. **#F79256 (Vibrant Orange):** Orange is an energetic and stimulating color, often linked to enthusiasm and creativity. This vibrant shade can help draw attention and create a lively, engaging atmosphere. It suggests action, movement, and optimism, making it great for call-to-action elements.
 
 ### Fonts
 
-**#TODO** List the fonts used in the design and describe why they were chosen (e.g., readability, brand alignment).
+![image](https://github.com/user-attachments/assets/4c321441-8115-4cd7-be71-81a227deeaf9)
+
+
+![image](https://github.com/user-attachments/assets/80dae4d0-650c-4147-8c37-b7d5e9571f53)
+
 
 ### Icons and Images
 
