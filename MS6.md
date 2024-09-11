@@ -95,7 +95,6 @@ These visually engaging images help capture user attention and drive traffic to 
 
 ### UI Prototype for UniTrade
 
-**#TODO** Provide an overview of the UI prototype, including how it was designed to ensure user-friendliness and a positive user experience.
 The UniTrade design emphasizes simplicity, clear navigation, and personalization, ensuring an intuitive and engaging experience for university students.
 
 1. Login and Create Account: Simple forms with essential fields (email, password) for quick access. Includes third-party login options (Google, Facebook) to streamline the process.
