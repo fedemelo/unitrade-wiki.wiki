@@ -126,7 +126,8 @@ The UniTrade design emphasizes simplicity, clear navigation, and personalization
 
 7. Seller Dashboard: A view for sellers to manage product listings with details such as item status, price, and the ability to edit or promote listings.
 
-#TODO
+![image](https://github.com/user-attachments/assets/bea95e55-0974-463d-8c54-80b9a261f388)
+
 
 8. Product Upload: User-friendly upload process with image uploading, product details, and availability options for seamless listing creation.
 
