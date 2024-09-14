@@ -26,7 +26,7 @@ Compared to broader solutions like social media groups and general marketplaces 
 
 Additionally, UniTrade’s smart features, such as live location maps for exchanges, course-based material recommendations, and product statistics for sellers and renters, provide a user-centric experience that general platforms cannot match. Other marketplaces that involve a middleman often slow down transactions, whereas UniTrade enables direct, peer-to-peer exchanges, making the process faster and more reliable.
 
-UniTrade also outshines platforms that impose higher fees or irrelevant ads by maintaining a fair commission (5%-10%) and using native ads that blend seamlessly into the user experience. This combination of efficiency, sustainability, and student-focused features makes UniTrade the superior choice for academic material exchanges.
+UniTrade also outshines platforms that impose higher fees or irrelevant ads by maintaining a fair 3% commission and using native ads that blend seamlessly into the user experience. This combination of efficiency, sustainability, and student-focused features makes UniTrade the superior choice for academic material exchanges.
 
 ## 2. UI/UX Design
 
