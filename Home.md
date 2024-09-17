@@ -17,6 +17,7 @@ The content is organized by sprints, with each sprint consisting of four micro-s
   - [MS 4](#ms-4)
 - [Sprint 2](#sprint-2)
   - [MS 6](#ms-6)
+  - [MS 7](#ms-7)
 - [Links to Repositories and Kanban Board](#links-to-repositories-and-kanban-board)
 - [Additional Information](#additional-information)
 
@@ -45,6 +46,9 @@ No deliverables were expected in the Wiki for the first micro-sprint. The option
 ## MS 6
 
 [MS6](./ms6)
+
+## MS 7
+[MS7](./ms7)
 
 # Links to Repositories and Kanban Board
 - [Swifties Repository](https://github.com/fedemelo/team-15-swifties)
