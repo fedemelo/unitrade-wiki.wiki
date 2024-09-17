@@ -148,7 +148,7 @@ The following navigational patterns were selected to provide intuitive and direc
 * **Filters**: The category page includes horizontal tabs or segmented controls (e.g., Math, Science) for users to filter items, and we also added a filters view to add more ways to filter the items, like price, popularity and sorting.
 
 ### Link to the Figma prototype
-[Link](https://www.figma.com/proto/hsXMx1jLfzhNdik9Yzsguk/Uniandes-Marketplace?node-id=124-470&node-type=canvas&t=A6nUuAifriSaPfwF-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A6&starting-point-node-id=107%3A1322)
+[Link](https://www.figma.com/proto/hsXMx1jLfzhNdik9Yzsguk/Uniandes-Marketplace?node-id=107-1322&node-type=canvas&t=01pIQE1BlirUa5rW-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A6&starting-point-node-id=107%3A1322&show-proto-sidebar=1)
 
 
 
