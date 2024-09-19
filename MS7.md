@@ -44,7 +44,9 @@ The smart features are destined to generate value in the application. Specifical
 
 ### How do the CAS features generate value?
 
-TODO
+Similarly, the application presents Context-Aware System (CAS) features, which take advantage of real-time data from the environment and automatically adapt the application based on that. The application has two main CAS features: the first is the dynamic light and dark mode, which automatically adjusts based on the brightness of the day. This feature ensures that the app adapts to the user’s environment, providing better visibility and comfort depending on lighting conditions. In bright daylight, the app switches to light mode to ensure readability, while in darker environments, it switches to dark mode to reduce eye strain. This enhances usability, particularly when students are using the app at different times of the day, such as late at night or during the day between classes, making the interface more comfortable and accessible.
+
+The second CAS feature is the first is the map that guides users to exchange points. This feature adapts to the user’s context, utilizing the device’s GPS to determine their exact location and orientation. The app knows where the user is facing and updates the navigation in real-time as they turn, providing precise directions to the meeting point. This is particularly useful for students who may not be familiar with the campus layout or when they need to make quick exchanges, as it simplifies navigation, offers the best route and reduces the potential for confusion or delays.
 
 ## 2. UI/UX Design
 
