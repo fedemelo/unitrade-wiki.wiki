@@ -7,12 +7,20 @@
   - [1. Value Proposition](#1-value-proposition)
     - [Uniqueness of Solution](#uniqueness-of-solution)
     - [Comparison with Existing Solutions](#comparison-with-existing-solutions)
+  - [How do the smart features generate value](#how-do-the-smart-features-generate-value)
     - [How do the CAS features generate value?](#how-do-the-cas-features-generate-value)
   - [2. UI/UX Design](#2-uiux-design)
     - [Colour Palette and Rationale](#colour-palette-and-rationale)
     - [Fonts](#fonts)
+      - [Urbanist](#urbanist)
+      - [Inter](#inter)
     - [Icons and Images](#icons-and-images)
-    - [UI Prototype](#ui-prototype)
+      - [Category Icons](#category-icons)
+      - [Navigation Icons](#navigation-icons)
+      - [Action Icons](#action-icons)
+      - [Product images](#product-images)
+      - [Banner Images](#banner-images)
+    - [UI Prototype for UniTrade](#ui-prototype-for-unitrade)
     - [Navigational Patterns](#navigational-patterns)
     - [Link to the Figma prototype](#link-to-the-figma-prototype)
 
@@ -30,7 +38,13 @@ Additionally, UniTrade’s smart features, such as live location maps for exchan
 
 UniTrade also outshines platforms that impose higher fees or irrelevant ads by maintaining a fair 3% commission and using native ads that blend seamlessly into the user experience. This combination of efficiency, sustainability, and student-focused features makes UniTrade the superior choice for academic material exchanges.
 
+## How do the smart features generate value
+
+The smart features are destined to generate value in the application. Specifically, the tailored and customized recommendations to the user based on their preferences and needs make UniTrade a better alternative than a generic marketplace. The fact that the app is centered in university students addresses a key pain point: the difficulty of finding second-hand materials, mostly when they are very career-specific and may be very weird outside the context of the university. Moreover, the integration of maps for real-time navigation to locations where both parties can hold the exchange provide significant value, as this significantly makes the trade-off easier and saves time for both. That feature also allows for near-instant exchange of materials, which is never the case on other alternatives, as one must either go to a physical store or wait for the delivery, which is unable to match the speed of just meeting someone on campus. Overall, the smart features add to the value because they are very convenient, they take a step further than the alternatives, and they make the application unique based on its specific objetive which is usefulness for university students.
+
 ### How do the CAS features generate value?
+
+TODO
 
 ## 2. UI/UX Design
 
