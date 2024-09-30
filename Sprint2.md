@@ -22,9 +22,8 @@ The chosen diagrams are:
 - Technology Stack Overview
 - High-Level Architecture Diagram
 - UML Component Diagram
-- UML Deployment Diagram
-- UML Class Diagram (Swift)
-- Widget/Component Diagram (Flutter)
+- UML Class Diagrams (Swift)
+- Widget/Component Diagrams (Flutter)
 
 ### 3.1 Technology Stack Overview
 
