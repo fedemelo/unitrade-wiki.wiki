@@ -55,7 +55,7 @@ The following table contains all the features that were implemented in this spri
 
 | № | Feature | Description | Characteristics |
 | - | --- | --- | --- |
-| 1 | Login/Registration and Interests View | This feature allows users to register and log in, while also asking them for their interests (e.g., study major or hobbies), similar to Pinterest's onboarding. This data helps categorize users and personalize their experience. | 1. User authentication<br/> 2. External service integration (Firebase)<br/>3. Aids the smart feature functionality (interest-based personalization) |
+| 1 | Login/Registration and Interests View | This feature allows users to register and log in, while also asking them for their interests (e.g., study major or hobbies), similar to Pinterest's onboarding. This data helps categorize users and personalize their experience. | 1. User authentication<br/> 2. Aids the smart feature functionality (interest-based personalization) |
 | 2 | Available Products View (Buy/Rent) | A homepage that displays available products to buy or rent. It includes filters, categories, and personalized recommendations based on the user's interests. | 1. Smart feature (personalized suggestions based on user tags)<br/>2. External service integration (Firebase) |
 | 3 | Product Upload View | A form where users can upload a product for sale or rent, including details such as name, description, price, and type (rent/sale). Users can also upload or take a picture of the product. | 1. Uses phone sensors (camera for photos) |
-| 4 | Context-aware dark mode | The app automatically switches between light and dark mode based on the time of day. | 1. Context-aware feature (time of day) |
+| 4 | Context-aware light or dark mode | The app automatically switches between light and dark mode based on the time of day. | 1. Context-aware feature (time of day) |
