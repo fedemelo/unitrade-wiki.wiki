@@ -46,7 +46,8 @@ TODO: Diagram and explanation/rationale
 
 ### 3.5 UML Class Diagrams (Swift)
 
-TODO: Diagram and explanation/rationale
+![StrategyClassDiagram](https://github.com/user-attachments/assets/de04ddee-e44b-45c6-98e3-b099a6ade6b9)
+The class 
 
 ### 3.6 Widget/Component Diagrams (Flutter)
 
