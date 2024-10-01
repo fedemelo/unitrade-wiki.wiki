@@ -9,9 +9,9 @@ This page gathers all deliverables expected for Sprint 2.
     - [3.1 Technology Stack Overview](#31-technology-stack-overview)
     - [3.2 High-Level Architecture Diagram](#32-high-level-architecture-diagram)
     - [3.3 UML Component Diagram](#33-uml-component-diagram)
-    - [3.5 UML Class Diagrams (Swift)](#35-uml-class-diagrams-swift)
-      - [3.5.1 Class Diagram: Strategy Pattern](#351-class-diagram-strategy-pattern)
-    - [3.6 Widget/Component Diagrams (Flutter)](#36-widgetcomponent-diagrams-flutter)
+    - [3.4 UML Class Diagrams (Swift)](#34-uml-class-diagrams-swift)
+      - [3.4.1 Class Diagram: Strategy Pattern](#341-class-diagram-strategy-pattern)
+    - [3.5 Widget/Component Diagrams (Flutter)](#35-widgetcomponent-diagrams-flutter)
   - [4. List of implemented features](#4-list-of-implemented-features)
 
 ## 1. Business Questions
@@ -51,15 +51,15 @@ The previous diagram represents a high-level architecture diagram that will be i
 
 TODO: Diagram and explanation/rationale
 
-### 3.5 UML Class Diagrams (Swift)
+### 3.4 UML Class Diagrams (Swift)
 
-#### 3.5.1 Class Diagram: Strategy Pattern
+#### 3.4.1 Class Diagram: Strategy Pattern
 
 ![StrategyClassDiagram](https://github.com/user-attachments/assets/de04ddee-e44b-45c6-98e3-b099a6ade6b9)
 
 The class diagram above shows the implementation of the Strategy design pattern in the Swift application. The Strategy pattern allows a class, typically called the *context*, to choose its behavior at runtime, by selecting an *strategy*. In this case, the `UploadProductForm` class is the context, and it can choose between two strategies: `SaleProductStrategy` and `RentProductStrategy`. The `ProductUploadStrategy` protocol defines the interface for the strategies, which are then implemented by the concrete classes. The context class has a property of type `ProductUploadStrategy`, which is set at runtime to either of the concrete strategies. This way, the context class can delegate the behavior to the strategy class, which can be changed without modifying the context class.
 
-### 3.6 Widget/Component Diagrams (Flutter)
+### 3.5 Widget/Component Diagrams (Flutter)
 
 TODO: Diagram and explanation/rationale
 
