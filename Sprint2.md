@@ -18,9 +18,17 @@ This page gathers all deliverables expected for Sprint 2.
 
 The following table contains all the business questions that were implemented in this sprint, with their respective type, rationale, and the view in which they were implemented. Notice the questions are a subset of [those presented in the Sprint 1 Deliverable](./Sprint1#6-business-questions).
 
-| № | Business question | Type | Rationale | View in which it was implemented |
-| - | --- | --- | --- | --- |
-| 1 | TODO | TODO | TODO | TODO |
+| №  | Business question                                                                                              | Type  | Rationale                                                                                                      | View in which it was implemented  |
+| -- | -------------------------------------------------------------------------------------------------------------- | ----- | -------------------------------------------------------------------------------------------------------------- | --------------------------------- |
+| 1  | What is the distribution of app crashes by device type and operating system version?                            | Type 1 | Helps understand which devices and OS versions are more prone to crashes, guiding testing and optimization.     | Analytics pipeline (Dashboard)    |
+| 2  | How many items listed by the user have received offers in the past week?                                        | Type 2 | Keeps users engaged by notifying them about interest in their listed items.                                     | Seller Dashboard                  |
+| 3  | Which materials or items frequently searched by the user are currently available for purchase or trade?         | Type 2 | Provides real-time updates on available items that match the user’s search history, improving content relevancy. | Categories Page                   |
+| 4  | How many transactions has the user successfully completed in the past month?                                    | Type 2 | Builds trust and reputation by showing a user’s activity and reliability.                                       | Buyer/Renter History               |
+| 5  | How many times has the user’s listing been viewed or saved by other users?                                      | Type 2 | Visibility metrics motivate users to optimize their listings or engage more with the app.                       | Product Detail View               |
+| 9  | Which days and times see the highest user engagement on the app?                                                | Type 4 | Identifying peak usage times helps negotiate better ad placements and rates with third-party advertisers.        | Analytics pipeline (Dashboard)    |
+| 10 | What are the most popular categories of materials listed and traded on the app?                                 | Type * (2, 3, 4) | Optimizes features for popular categories internally and provides data to external partners.                    | Categories Page                   |
+| 11 | How does the proportion of renting vs purchasing materials vary among students depending on major and semester? | Type * (2, 3, 4) | Improves app experience by understanding user behavior; can lead to new features and external data insights.     | Analytics pipeline (Dashboard)    |
+
 
 ## 2. Analytics Pipeline
 
@@ -65,11 +73,12 @@ TODO: Diagram and explanation/rationale
 
 ## 4. List of implemented features
 
-The following table contains all the features that were implemented in this sprint with its characteristics.
+| №  | Feature                          | View                      | Description                                                                                           | Characteristics                                                    |
+| -- | -------------------------------- | ------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| 1  | User Authentication              | Login and Create Account   | Allows users to register and log in.                                                                  | 1. User authentication                                              |
+| 2  | Interest-based Personalization    | Login and Create Account   | Collects user interests (e.g., study major or hobbies) during onboarding to personalize the experience. | 1. Aids the smart feature functionality (interest-based personalization) |
+| 3  | Product Listings                 | Home Page                 | Displays products available to buy or rent on the homepage with filters and categories.                | 1. External service integration (Firebase)                          |
+| 4  | Personalized Recommendations      | Recommendations            | Recommends products based on the user's interests or preferences.                                      | 1. Smart feature (personalized suggestions based on user tags)      |
+| 5  | Product Upload                   | Product Upload             | Allows users to upload products for sale or rent, with fields for name, description, price, and type.   | 1. Uses phone sensors (camera for photos)                           |
+| 6  | Light/Dark Mode                  | N/A                        | Automatically switches between light and dark mode based on the time of day.                           | 1. Context-aware feature (time of day)                              |
 
-| № | Feature | Description | Characteristics |
-| - | --- | --- | --- |
-| 1 | Login/Registration and Interests View | This feature allows users to register and log in, while also asking them for their interests (e.g., study major or hobbies), similar to Pinterest's onboarding. This data helps categorize users and personalize their experience. | 1. User authentication<br/> 2. Aids the smart feature functionality (interest-based personalization) |
-| 2 | Available Products View (Buy/Rent) | A homepage that displays available products to buy or rent. It includes filters, categories, and personalized recommendations based on the user's interests. | 1. Smart feature (personalized suggestions based on user tags)<br/>2. External service integration (Firebase) |
-| 3 | Product Upload View | A form where users can upload a product for sale or rent, including details such as name, description, price, and type (rent/sale). Users can also upload or take a picture of the product. | 1. Uses phone sensors (camera for photos) |
-| 4 | Context-aware light or dark mode | The app automatically switches between light and dark mode based on the time of day. | 1. Context-aware feature (time of day) |
