@@ -93,11 +93,7 @@ The class diagram above shows the implementation of the Strategy design pattern 
 
 ![Singleton drawio (1)](https://github.com/user-attachments/assets/6178a715-b284-4eea-8c38-1bc906658792)
 
-The class diagram above shows the implementation done in the code of the Singleton pattern in the Flutter application. In this case the Singleton pattern is used to ensure that a class has only one instance while providing a global access point to that instance. This is particularly useful in our application for the FireBase service (specifically FireAuth) which needs to coordinate actions across all the application.  Whereas before each component of the application had to create its own FireAuth instance as shown in the figures below, now there is a single instance which all of the files call in order to use FireAuth functionalities.
-
-![image](https://github.com/user-attachments/assets/fad1b8f0-781c-46f5-b5af-2cb09bfb7eda)
-
-![image](https://github.com/user-attachments/assets/013a301c-7e38-470e-8ca5-d69f5c6d9dc4)
+The class diagram above shows the implementation done in the code of the Singleton pattern in the Flutter application. In this case the Singleton pattern is used to ensure that a class has only one instance while providing a global access point to that instance. This is particularly useful in our application for the FireBase service (specifically FireAuth) which needs to coordinate actions across all the application. Whereas before each component of the application had to create its own FireAuth instance , now there is a single instance which all of the files call in order to use FireAuth functionalities.
 
 By ensuring a single instance of Firebase services is shared across the entire application, it provides a clean, efficient, and maintainable way to handle Firebase operations. This allows the app to avoid redundancy, maintain consistent states, and ensure proper resource management.
 
