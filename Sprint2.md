@@ -57,7 +57,7 @@ The mobile app project leverages a diverse set of technologies to ensure a high-
    - **Firebase**: Core services from Firebase power key app functionalities, including:
      - **Firebase Authentication**: Provides secure user authentication, allowing users to register and log in via email and password.
      - **Firebase Storage**: Handles the storage of images and other files uploaded by users for product listings.
-     - **Firestore Database**: Supports real-time data syncing, storing user data, product details, and interactions, enabling dynamic updates without delays.
+     - **Firebase Realtime Database**: Supports real-time data syncing, storing user data, product details, and interactions, enabling dynamic updates without delays.
    - **RESTful API (FastAPI)**: In addition to Firebase, a custom backend is implemented using **FastAPI**, a modern and highly efficient Python web framework. This RESTful API provides additional functionality, such as determining product categories when users upload items. FastAPI ensures fast, scalable services that handle tasks complementary to Firebase, improving the app’s overall flexibility and performance.
 
 3. **Analytics**:
