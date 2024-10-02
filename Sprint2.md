@@ -52,8 +52,8 @@ The chosen diagrams are:
 The mobile app project leverages a diverse set of technologies to ensure a high-performance, cross-platform experience, supported by robust backend services and third-party integrations.
 
 1. **Frontend**: 
-   - **Flutter (Android-specific)**: Flutter is used for developing the Android version of the app, leveraging its widget-based architecture to create a reactive and dynamic UI. Its cross-platform capabilities also allow for future expansions or modifications.
-   - **Swift (iOS-specific)**: For the iOS version, Swift is utilized to provide native performance and platform-specific features, ensuring the app delivers an optimal experience for iOS users.
+   - **Flutter (Android-specific)**: Flutter is used for developing the Android version of the app, leveraging its widget-based architecture to create a reactive and dynamic UI. The language used in Flutter is Dart, which allows for cross-platform development and future expansion or modification.
+   - **Swift (iOS-specific)**: For the iOS version, Swift is utilized to provide native performance and platform-specific features, ensuring the app delivers an optimal experience for iOS users. The language used for iOS development is Swift.
 
 2. **Backend Services**:
    - **Firebase**: Core services from Firebase power key app functionalities, including:
