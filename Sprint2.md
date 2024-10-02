@@ -82,7 +82,7 @@ TODO: Diagram and explanation/rationale
 
 #### 3.4.1 Class Diagram: Strategy Pattern
 
-![StrategyClassDiagram](https://github.com/user-attachments/assets/de04ddee-e44b-45c6-98e3-b099a6ade6b9)
+![StrategyClassDiagram](https://github.com/user-attachments/assets/8e200c15-969e-4b76-a34a-5ec52adb5c77)
 
 The class diagram above shows the implementation of the Strategy design pattern in the Swift application. The Strategy pattern allows a class, typically called the *context*, to choose its behavior at runtime, by selecting an *strategy*. In this case, the `UploadProductForm` class is the context, and it can choose between two strategies: `SaleProductStrategy` and `RentProductStrategy`. The `ProductUploadStrategy` protocol defines the interface for the strategies, which are then implemented by the concrete classes. The context class has a property of type `ProductUploadStrategy`, which is set at runtime to either of the concrete strategies. This way, the context class can delegate the behavior to the strategy class, which can be changed without modifying the context class.
 
