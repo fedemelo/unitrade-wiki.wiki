@@ -47,7 +47,23 @@ The chosen diagrams are:
 
 ### 3.1 Technology Stack Overview
 
-TODO: Diagram and explanation/rationale
+The mobile app project leverages a diverse set of technologies to ensure a high-performance, cross-platform experience, supported by robust backend services and third-party integrations.
+
+1. **Frontend**: 
+   - **Flutter (Android-specific)**: Flutter is used for developing the Android version of the app, leveraging its widget-based architecture to create a reactive and dynamic UI. Its cross-platform capabilities also allow for future expansions or modifications.
+   - **Swift (iOS-specific)**: For the iOS version, Swift is utilized to provide native performance and platform-specific features, ensuring the app delivers an optimal experience for iOS users.
+
+2. **Backend Services**:
+   - **Firebase**: Core services from Firebase power key app functionalities, including:
+     - **Firebase Authentication**: Provides secure user authentication, allowing users to register and log in via email and password.
+     - **Firebase Storage**: Handles the storage of images and other files uploaded by users for product listings.
+     - **Firebase Realtime Database**: Supports real-time data syncing, storing user data, product details, and interactions, enabling dynamic updates without delays.
+   - **RESTful API (FastAPI)**: In addition to Firebase, a custom backend is implemented using **FastAPI**, a modern and highly efficient Python web framework. This RESTful API provides additional functionality, such as determining product categories when users upload items. FastAPI ensures fast, scalable services that handle tasks complementary to Firebase, improving the app’s overall flexibility and performance.
+
+3. **Analytics**:
+   - **Custom Analytics Pipeline**: The analytics pipeline tracks key user metrics, crashes, and engagement data, providing valuable insights that help answer business questions. These insights drive data-informed improvements, feature optimizations, and enhance decision-making processes for future development.
+
+
 
 ### 3.2 High-Level Architecture Diagram
 
