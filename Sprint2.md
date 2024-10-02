@@ -47,6 +47,8 @@ The chosen diagrams are:
 
 ### 3.1 Technology Stack Overview
 
+![Technological-Stack Mobile Web Apps](https://github.com/user-attachments/assets/5d3ef474-5ffc-428d-90e7-4c991508af22)
+
 The mobile app project leverages a diverse set of technologies to ensure a high-performance, cross-platform experience, supported by robust backend services and third-party integrations.
 
 1. **Frontend**: 
