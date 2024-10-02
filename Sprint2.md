@@ -12,6 +12,7 @@ This page gathers all deliverables expected for Sprint 2.
     - [3.4 UML Class Diagrams (Swift)](#34-uml-class-diagrams-swift)
       - [3.4.1 Class Diagram: Strategy Pattern](#341-class-diagram-strategy-pattern)
     - [3.5 Widget/Component Diagrams (Flutter)](#35-widgetcomponent-diagrams-flutter)
+      - [3.5.1 Class Diagram: Singleton pattern](#351-class-diagram-singleton-pattern)
   - [4. List of implemented features](#4-list-of-implemented-features)
 
 ## 1. Business Questions
@@ -84,7 +85,15 @@ TODO: Diagram and explanation/rationale
 
 ![StrategyClassDiagram](https://github.com/user-attachments/assets/8e200c15-969e-4b76-a34a-5ec52adb5c77)
 
-The class diagram above shows the implementation of the Strategy design pattern in the Swift application. The Strategy pattern allows a class, typically called the *context*, to choose its behavior at runtime, by selecting an *strategy*. In this case, the `UploadProductForm` class is the context, and it can choose between two strategies: `SaleProductStrategy` and `RentProductStrategy`. The `ProductUploadStrategy` protocol defines the interface for the strategies, which are then implemented by the concrete classes. The context class has a property of type `ProductUploadStrategy`, which is set at runtime to either of the concrete strategies. This way, the context class can delegate the behavior to the strategy class, which can be changed without modifying the context class.
+The class diagram above shows the relationship between the classes that implement the Product Upload feature. Given that the views designed for uploading a product for sale and those for uploading a product for rent share many similarities, writing a separate view for each would result in unnecessary code duplication. Therefore, the Strategy pattern was considered appropriate.
+
+The class diagram above shows the implementation of the Strategy design pattern. The Strategy pattern allows a class, typically called the *context*, to choose its behavior at runtime by selecting a *strategy*. In this case, the `UploadProductViewModel` class (which manages the `UploadProductView` class) is the context, and it can choose between two strategies: `SaleProductStrategy` and `RentProductStrategy`. The `ProductUploadStrategy` protocol defines the interface for the strategies, which are implemented by the concrete classes. The context class has a property of type `ProductUploadStrategy`, which is set at runtime to one of the concrete strategies. This is determined by the view where the user decides whether to sell or rent a product, which is `ChooseUploadTypeView`.
+
+In this way, the context class can modify its behavior, and this change is delegated to the strategy class. The strategy can be changed without modifying the context class. Using this pattern provides two main benefits:
+
+- If we ever want to add another option that is neither renting nor selling (e.g., donating to the university, or some other option), adding the new strategy will be straightforward. It is very clear how to add it and the code is completely independent of the other strategies.
+- If we ever want to change the way putting a product for sale or rent works, such as adding or removing fields, it is clear where the changes should be made, and they will not affect any other code (neither the main context class nor the other strategies).
+
 
 ### 3.5 Widget/Component Diagrams (Flutter)
 
