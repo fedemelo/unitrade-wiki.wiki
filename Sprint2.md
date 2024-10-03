@@ -114,6 +114,7 @@ The previous diagram represents a high-level architecture diagram that will be i
 
 ![Components](https://github.com/user-attachments/assets/bf36fd8a-f37b-4e83-b837-6bd81a79b6ff)
 
+The diagram above is a UML components diagram for both applications. Recall a component is an independent and self-contained unit of a system that performs a specific function. In this architecture, the Flutter Mobile Application and Swift Mobile Application serve as the client-side components, each communicating with Firebase services and a Category Assignment API. Firebase components include the Firestore Database for storing structured data, Firebase Storage for managing product images, and Firebase Authentication for securing user access. The Category Assignment API is the other component, responsible for assigning categories to products via its endpoint, providing essential classification functionality to both client applications.
 
 ### 3.4 UML Class Diagrams (Swift)
 
