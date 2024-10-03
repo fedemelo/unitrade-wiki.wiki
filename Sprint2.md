@@ -12,7 +12,8 @@ This page gathers all deliverables expected for Sprint 2.
     - [3.4 UML Class Diagrams (Swift)](#34-uml-class-diagrams-swift)
       - [3.4.1 Class Diagram: Strategy Pattern](#341-class-diagram-strategy-pattern)
     - [3.5 Widget/Component Diagrams (Flutter)](#35-widgetcomponent-diagrams-flutter)
-      - [3.5.1 Class Diagram: Singleton pattern](#351-class-diagram-singleton-pattern)
+      - [3.5.1 Class Diagram: Strategy pattern](#351-class-diagram-strategy-pattern)
+      - [3.5.2 Class Diagram: Singleton pattern](#352-class-diagram-singleton-pattern)
   - [4. List of implemented features](#4-list-of-implemented-features)
 
 ## 1. Business Questions
