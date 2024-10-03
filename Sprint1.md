@@ -4,6 +4,8 @@ This page gathers all the work done during Sprint 1 into a written report, focus
 
 Many of the items lead to the respective pages where the work was originally done. This page is meant to be an accessible summary of all the deliverables expected for Sprint 1.
 
+† Elements marked with a dagger were changed based on the given feedback.
+
 ## Index
 - [Sprint 1: Deliverable](#sprint-1-deliverable)
   - [Index](#index)
@@ -89,13 +91,13 @@ Four additional business questions are formulated, of types 1, 3, 4, and \*.
 1. Type 1 question: **What is the average response time for listing a new item in the marketplace?**
     - This question helps monitor the app's performance, particularly the speed of core functions like listing items, which directly impacts user satisfaction.
 
-2. Type 3 question: **What proportion of users don’t upload a photo vs. upload a photo from the gallery vs. upload a photo from the camera?**
+2. Type 3 question: **What proportion of users don’t upload a photo vs. upload a photo from the gallery vs. upload a photo from the camera?**†
     - Evaluating user behavior when listing items can inform feature improvements or removals, and optimize both the listing process for the user and the storage use.
 
 3. Type 4 question: **Which geographical regions on campus see the most exchanges of materials?**
     - This data can be used to identify exchange areas with high traffic. That can then be used to sell location based advertising to local businesses or services relevant to students.
 
-4. Type \* question: **What are the most selected interests when users log in for the first time?**
+4. Type \* question: **What are the most selected interests when users log in for the first time?**†
     - **Types covered**: Type 2, Type 4.
     - **Justification**: This question helps personalize the app experience by recommending relevant products and services, increasing engagement. It could also be of interest to third parties which are the interests of the app's audience.
 
