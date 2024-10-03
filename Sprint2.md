@@ -33,48 +33,41 @@ The following table contains all the business questions that were implemented in
 
 ## 2. Analytics Pipeline
 
-### 1. Data Source
+
+The analytics pipeline is designed to clearly define each stage that contributes to the visualization of key business questions. To achieve this, the pipeline is structured into the following six distinct steps:
+
+### 1. Data Source and 2. Data ingestion
 The initial stage of the pipeline involves collecting data from two primary sources:
 - **Users Data**: Data collected from the user interactions and profiles.
-- **Listings Data**: Data on items or listings within the system.
-
-These data sources are vital as they serve as the raw inputs that will be processed and analyzed throughout the pipeline.
-
-### 2. Data Ingestion
-At this stage, the application gathers and receives all the data from users and listings. This data is transformed into **JSON formats**, which ensures the consistency and structure needed for further processing.
-
-- The app acts as the bridge between the user interface and backend services, capturing the data inputs in real-time.
-- JSON formatting makes the data compatible with Firebase services, facilitating seamless integration.
-
+- **Listings Data**: Data on items or listings when they're uploaded.
+ 
 ### 3. Data Integration
-Once data is ingested, it's organized and formatted according to the structure of Firebase, which is the central platform used for managing data storage. The JSON formats are crucial here as they enable structured data organization.
-
-- This stage ensures that all incoming data conforms to the schema used by Firebase services, preparing it for storage.
+Once data is ingested, it's organized and formatted to **JSON** according to the structure of Firebase, which is the central platform used for managing data storage. This stage ensures that all incoming data conforms to the schema used by Firebase services, preparing it for storage.
 
 ### 4. Data Storage
 The pipeline utilizes two core Firebase services for data storage:
-- **Cloud Firestore (NoSQL)**: This database stores users and listings data in a NoSQL structure, allowing for scalability and flexibility in how data is queried and stored.
-- **Firebase Storage**: This service is used for storing larger objects like images or documents that are associated with the data, ensuring binary large objects (BLOBs) are stored efficiently.
+- **Cloud Firestore (NoSQL)**: This database stores users and listings data in a NoSQL structure.
+- **Firebase Storage**: This service is used for storing larger objects like images of the products that are associated with the data.
 
 ### 5. Data Computation
-Data computation is where specific queries are made using the **Firebase REST API**. These queries extract relevant data from Cloud Firestore, based on business logic or analytical requirements.
-
-- This stage involves extracting, filtering, and aggregating data to derive insights and prepare it for presentation.
+Data computation is where specific queries are made using the **Firebase REST API**. These queries extract relevant data from Cloud Firestore, based on the business questions and the analytical requirements. This stage involves extracting, filtering, and aggregating data to derive insights and prepare it for presentation.
 
 ### 6. Presentation
 The final stage of the pipeline is the presentation layer. Here, the processed data is visualized using **Power BI**.
-- **Power BI** allows for creating dynamic dashboards and reports, enabling decision-makers to interpret the data and make informed decisions.
+
 
 ### Business Questions (BQ) Visualization in Analytics Pipeline
 
-| Business Question (BQ) | Justification | Implemented Visualization |
-| -----------------------| --------------| -------------------------|
-|                        |               |                           |
-|                        |               |                           |
-|                        |               |                           |
-|                        |               |                           |
-|                        |               |                           |
-|                        |               |                           |
+![Analytics Pipeline](https://github.com/user-attachments/assets/8dcbaa15-0fdc-422b-b41c-baadee8f63f5)
+
+| Business Question (BQ)                                           | Transformation/Queries                                                                                                                            | Implemented Visualization (Type and Details)                                                                                     |
+|------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
+| Which days and times see the highest user engagement on the app? | Query user engagement logs by timestamp. Aggregate and group by day of the week and hour.                                                          | **Heatmap**: X-axis as days of the week, Y-axis as hours, color intensity representing engagement levels.                          |
+| What are the most selected interests when users log in for the first time? | Query the 'interests' field when a user logs in for the first time. Aggregate the count of selected interests.                                       | **Bar Chart**: X-axis representing interests, Y-axis representing the number of users selecting each interest, ordered by count.   |
+| What is the most selected group by users on the home view?       | Query the 'group' selections made by users on the home view and aggregate to find the most selected categories.                                      | **Pie Chart**: Each slice representing a category, with size based on the percentage of users selecting that category.             |
+| What is the distribution of app crashes by device type and OS version? | Query app crash logs by device type and OS version. Aggregate and group by each category to find the distribution.                                   | **Stacked Bar Chart**: X-axis as OS versions, Y-axis as crash counts, with bars stacked by device type.                           |
+| What proportion of users don’t upload a photo vs. upload a photo from the gallery vs. upload a photo from the camera? | Query photo upload behavior during the listing process and categorize as ‘no photo,’ ‘photo from gallery,’ or ‘photo from camera’. Calculate proportions. | **Donut Chart**: Each section representing a photo behavior category, with percentage values inside the chart.                    |
+| What proportion of users sell and what proportion of users rent for each category? | Query user actions in the marketplace (sell or rent) and aggregate by product category to calculate proportions.                                     | **Stacked Bar Chart**: X-axis as categories, Y-axis as percentage, with bars divided into "Sell" and "Rent" actions.              |
 
 
 ## 3. Architectural Design
