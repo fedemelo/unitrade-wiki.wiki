@@ -15,7 +15,7 @@ This page gathers all deliverables expected for Sprint 2.
       - [3.5.1 Class Diagram: Strategy pattern](#351-class-diagram-strategy-pattern)
       - [3.5.2 Class Diagram: Singleton pattern](#352-class-diagram-singleton-pattern)
   - [4. List of implemented features](#4-list-of-implemented-features)
-  - [5. Ethics Video](#4-ethics-video)
+  - [5. Ethics Video](#5-ethics-video)
 
 ## 1. Business Questions
 
