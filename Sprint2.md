@@ -184,7 +184,11 @@ The class diagram above shows the implementation done in the code of the Singlet
 
 By ensuring a single instance of Firebase services is shared across the entire application, it provides a clean, efficient, and maintainable way to handle Firebase operations. This allows the app to avoid redundancy, maintain consistent states, and ensure proper resource management.
 
+#### 3.5.3 Class Diagram: Decorator pattern
 
+![Untitled Diagram drawio (2)](https://github.com/user-attachments/assets/c780291c-047b-4a8c-858c-fe3979f5c83e)
+
+This diagram illustrates the application of the Decorator Pattern for handling product price display in a ProductCardViewModel. The diagram starts with an interface Price, which defines a method getPrice() that returns a Text widget, this interface is implemented by BasePrice, which provides the basic price presentation functionality. The class PriceDecorator acts as an abstract decorator that holds a reference to another Price object (wrapping it) and adds additional behaviors without altering the original price logic. The decorators FormatDecorator and CurrencyDecorator extend PriceDecorator and modify the way the price is formatted or how the currency symbol is handled. The ProductCardViewModel interacts with the Price interface, allowing dynamic decoration of the price presentation depending on the specific requirements (e.g., different formats, currency symbols). This structure enables flexibility and modularity in how the price is displayed, ensuring that different formatting or currency representations can be added or modified independently without changing the core logic. The Decorator Pattern offers different advantages, particularly in increasing flexibility and promoting code reusability. By using this pattern new functionalities or modifications, like formatting or currency display, can be added to an object dynamically without altering its original structure. This keeps the class BasePrice clean and free of unnecessary complexity, adhering to the Single Responsibility Principle.
 
 
 ## 4. List of implemented features
