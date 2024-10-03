@@ -128,8 +128,7 @@ The class diagram shows how the Strategy pattern is used in the Flutter app's pr
    - Each strategy class contains its own attributes, like `userId`, `type`, `name`, `description`, and specific attributes for its purpose (e.g., `rentalPeriod` for `LeaseStrategy`).
    - Provides specific implementations for the strategy methods.
 
-The Strategy pattern reduces code duplication by allowing `UploadProductViewModel` to delegate the behavior to different strategy classes based on product type (sale or lease). The context can select an appropriate strategy at runtime, enabling dynamic behavior changes without altering the context class itself. Similar to the iOS Swift case, adding new strategies (e.g., donation, exchange) is straightforward. Each new strategy can be implemented as a new class conforming to `UploadProductStrategy`, without modifying existing code. Likewise, if the logic for handling product uploads needs alteration (such as adding fields), changes are confined to the specific strategy class, preventing unintended effects in other parts of the application.
-
+The Strategy pattern helps avoid code duplication by allowing `UploadProductViewModel` to delegate tasks to different strategy classes depending on the product type (sale or lease). The appropriate strategy is chosen at runtime, enabling flexible behavior without modifying the context class. Similar to the iOS Swift implementation, adding new strategies (like donation or exchange) is simple: just create a new class that follows the `UploadProductStrategy` interface. This keeps changes isolated to specific strategy classes, so altering product upload logic (e.g., adding fields) doesn't impact other parts of the application. 
 
 #### 3.5.2 Class Diagram: Singleton pattern
 
