@@ -15,6 +15,7 @@ This page gathers all deliverables expected for Sprint 2.
       - [3.5.1 Class Diagram: Strategy pattern](#351-class-diagram-strategy-pattern)
       - [3.5.2 Class Diagram: Singleton pattern](#352-class-diagram-singleton-pattern)
   - [4. List of implemented features](#4-list-of-implemented-features)
+  - [5. Ethics Video](#4-ethics-video)
 
 ## 1. Business Questions
 
@@ -187,3 +188,6 @@ By ensuring a single instance of Firebase services is shared across the entire a
 | 5  | Product Upload                   | Product Upload             | Allows users to upload products for sale or rent, with fields for name, description, price, and type.   | 1. Uses phone sensors (camera for photos)                           |
 | 6  | Light/Dark Mode                  | N/A                        | Automatically switches between light and dark mode based on the time of day.                           | 1. Context-aware feature (time of day)                              |
 
+## 5. Ethics Video
+
+[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/j_nunezc_uniandes_edu_co/EY78vM-lpj5Esy7cLKIQB7EBAGMLSyujOIV9WeC9SIyNpQ?e=bXr5ef)
