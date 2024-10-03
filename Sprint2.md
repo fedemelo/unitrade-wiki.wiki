@@ -27,7 +27,7 @@ The following table contains all the business questions that were implemented in
 | 3  | What is the group most selected by users on the home view?         | Type 2 | Identifying popular categories can enhance user navigation by prioritizing high-interest items in the UI.             | Home Page             |
 | 4  | What is the distribution of app crashes by device type and OS version? | Type 1 | Monitoring app stability helps prioritize fixes and optimize performance, reducing user frustration and churn.       | Analytics Dashboard                        |
 | 5  | What proportion of users don’t upload a photo vs. upload a photo from the gallery vs. upload a photo from the camera? | Type 3 | Evaluating user behavior when listing items can inform feature improvements and optimize the listing process.          | Analytics Dashboard         |
-| 6  | What proportion of users sell and what proportion of users rent?   | Type 3 | Understanding the split between sellers and renters helps UniTrade tailor its marketplace to user needs.              | Analytics Dashboard           |
+| 6  | What proportion of users sell and what proportion of users rent for each category?   | Type 3 | Understanding the split between sellers and renters helps UniTrade tailor its marketplace to user needs.              | Analytics Dashboard           |
 
 
 
