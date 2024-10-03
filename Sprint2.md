@@ -138,6 +138,16 @@ The previous diagram represents the singleton pattern implemented for the Fireba
 
 Moreover, the singleton pattern enhances the ease of access to critical functionalities across different components of an application. In the context of the UniTrade application, having a single instance of FirebaseAuthManager allows any part of the app, including the login view and view model, to easily access authentication methods without the need to instantiate multiple objects. This centralized access not only promotes code reuse and consistency but also encourages best practices in software design. By managing global state effectively and reducing the complexity of dependency management, the singleton pattern contributes to cleaner, more maintainable code, which is essential for long-term project success.
 
+#### 3.4.3 Class Diagram: Observer Pattern
+
+The previous diagram represents the **Observer pattern** implemented for managing the data flow between a `ViewModel` and the SwiftUI views. This pattern provides several advantages, particularly in ensuring that changes in the data automatically reflect in the user interface without requiring manual synchronization. By enabling one class to observe changes in another, the Observer pattern promotes consistency across the app and reduces the complexity of managing state manually.
+
+For example, in the case of a `ViewModel` conforming to the `ObservableObject` protocol, the pattern ensures that all views observing the `ViewModel` are automatically updated whenever a property marked with `@Published` changes. This centralizes the state management logic, ensuring that updates propagate to all interested views, leading to efficient resource management and data consistency across the app. The views observe the data in the `ViewModel` via `@StateObject` or `@ObservedObject`, and when any data changes, they are automatically re-rendered.
+
+This leads to a streamlined architecture, where the logic for updating views is handled automatically by SwiftUI, and changes or updates to the data need only occur in the `ViewModel`. This greatly simplifies maintenance and reduces the likelihood of bugs or data inconsistencies, as all updates are handled centrally, promoting the "single source of truth" principle within the app. The **Observer pattern** enhances modularity and ensures that the user interface reacts dynamically to data changes, providing a smooth user experience without manual intervention.
+
+
+
 ### 3.5 Widget/Component Diagrams (Flutter)
 
 #### 3.5.1 Class Diagram: Strategy Pattern
