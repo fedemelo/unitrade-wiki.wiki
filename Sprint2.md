@@ -32,7 +32,49 @@ The following table contains all the business questions that were implemented in
 
 ## 2. Analytics Pipeline
 
-TODO: Describe  and  deliver  a  diagram  of  your design of your analytics stack/pipeline
+### 1. Data Source
+The initial stage of the pipeline involves collecting data from two primary sources:
+- **Users Data**: Data collected from the user interactions and profiles.
+- **Listings Data**: Data on items or listings within the system.
+
+These data sources are vital as they serve as the raw inputs that will be processed and analyzed throughout the pipeline.
+
+### 2. Data Ingestion
+At this stage, the application gathers and receives all the data from users and listings. This data is transformed into **JSON formats**, which ensures the consistency and structure needed for further processing.
+
+- The app acts as the bridge between the user interface and backend services, capturing the data inputs in real-time.
+- JSON formatting makes the data compatible with Firebase services, facilitating seamless integration.
+
+### 3. Data Integration
+Once data is ingested, it's organized and formatted according to the structure of Firebase, which is the central platform used for managing data storage. The JSON formats are crucial here as they enable structured data organization.
+
+- This stage ensures that all incoming data conforms to the schema used by Firebase services, preparing it for storage.
+
+### 4. Data Storage
+The pipeline utilizes two core Firebase services for data storage:
+- **Cloud Firestore (NoSQL)**: This database stores users and listings data in a NoSQL structure, allowing for scalability and flexibility in how data is queried and stored.
+- **Firebase Storage**: This service is used for storing larger objects like images or documents that are associated with the data, ensuring binary large objects (BLOBs) are stored efficiently.
+
+### 5. Data Computation
+Data computation is where specific queries are made using the **Firebase REST API**. These queries extract relevant data from Cloud Firestore, based on business logic or analytical requirements.
+
+- This stage involves extracting, filtering, and aggregating data to derive insights and prepare it for presentation.
+
+### 6. Presentation
+The final stage of the pipeline is the presentation layer. Here, the processed data is visualized using **Power BI**.
+- **Power BI** allows for creating dynamic dashboards and reports, enabling decision-makers to interpret the data and make informed decisions.
+
+### Business Questions (BQ) Visualization in Analytics Pipeline
+
+| Business Question (BQ) | Justification | Implemented Visualization |
+| -----------------------| --------------| -------------------------|
+|                        |               |                           |
+|                        |               |                           |
+|                        |               |                           |
+|                        |               |                           |
+|                        |               |                           |
+|                        |               |                           |
+
 
 ## 3. Architectural Design
 
