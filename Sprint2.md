@@ -96,7 +96,7 @@ In this way, the context class can modify its behavior, and this change is deleg
 
 #### 3.4.2. Class Diagram: Singleton pattern
 
-![image](https://github.com/user-attachments/assets/564bf5c1-cdbf-46e4-8672-ed824244c7fb)
+![image](https://github.com/user-attachments/assets/cc5b1402-2489-4a06-bf70-7f89d4cdc6bb)
 
 The singleton pattern offers several advantages, particularly in managing shared resources and ensuring consistent access throughout an application. By allowing only a single instance of a class to be created, the singleton pattern prevents the unnecessary overhead of creating multiple instances that could lead to resource exhaustion or data inconsistency. For example, in the case of FirebaseAuthManager, the singleton pattern ensures that all parts of the application reference the same instance of the FirebaseAuth service, thereby centralizing authentication logic and promoting efficient resource management. This leads to a more streamlined architecture, where changes or updates to authentication logic only need to occur in one place, simplifying maintenance and reducing the potential for errors.
 
