@@ -112,7 +112,7 @@ The previous diagram represents a high-level architecture diagram that will be i
 
 ### 3.3 UML Component Diagram
 
-TODO: Diagram and explanation/rationale
+![Components](https://github.com/user-attachments/assets/bf36fd8a-f37b-4e83-b837-6bd81a79b6ff)
 
 
 ### 3.4 UML Class Diagrams (Swift)
