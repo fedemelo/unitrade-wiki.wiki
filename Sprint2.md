@@ -111,7 +111,7 @@ Moreover, the singleton pattern enhances the ease of access to critical function
 
 #### 3.5.2 Class Diagram: Singleton pattern
 
-![Singleton drawio (3)](https://github.com/user-attachments/assets/bcd6c32a-7b14-477d-a38f-65ca1748cac4)
+![Singleton drawio (4)](https://github.com/user-attachments/assets/0f990154-174b-4b9a-b343-08616c0b0544)
 
 The class diagram above shows the implementation done in the code of the Singleton pattern in the Flutter application. In this case the Singleton pattern is used to ensure that a class has only one instance while providing a global access point to that instance. This is particularly useful in our application for the different FireBase services which needs to coordinate actions across all the application. Whereas before each component of the application had to create its own FireAuth instance (same for firestore and firebaseStorage), now there is a single instance which all of the files call in order to use the functionalities.
 
