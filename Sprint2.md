@@ -108,12 +108,10 @@ Moreover, the singleton pattern enhances the ease of access to critical function
 
 ![Strategy Pattern Flutter](https://github.com/user-attachments/assets/c08b9c98-92c3-4283-9017-099a3417d666)
 
-The class diagram demonstrates the use of the Strategy pattern in the Flutter application for the product upload feature, which optimizes code reuse and flexibility.
-
-Components:
+The class diagram shows how the Strategy pattern is used in the Flutter app's product upload feature to improve code reuse and flexibility. The main components are:
 
 1. **UploadProductView**
-   - Inherits from `StatelessWidget`, indicating it is a Flutter UI component.
+   - Inherits from `StatelessWidget`, indicating that it is a Flutter UI component.
    - Contains a `_type` attribute that determines the product type.
 
 2. **UploadProductViewModel (Context)**
@@ -130,9 +128,7 @@ Components:
    - Each strategy class contains its own attributes, like `userId`, `type`, `name`, `description`, and specific attributes for its purpose (e.g., `rentalPeriod` for `LeaseStrategy`).
    - Provides specific implementations for the strategy methods.
 
-The Strategy pattern reduces code duplication by allowing `UploadProductViewModel` to delegate the behavior to different strategy classes based on product type (sale or lease). The context can select an appropriate strategy at runtime, enabling dynamic behavior changes without altering the context class itself. Similar to the iOS Swift case, adding new strategies (e.g., donation, exchange) is straightforward. Each new strategy can be implemented as a new class conforming to `UploadProductStrategy`, without modifying existing code.
-
-If the logic for handling product uploads needs alteration (such as adding fields), changes are confined to the specific strategy class, preventing effects in unrelated parts of the application.
+The Strategy pattern reduces code duplication by allowing `UploadProductViewModel` to delegate the behavior to different strategy classes based on product type (sale or lease). The context can select an appropriate strategy at runtime, enabling dynamic behavior changes without altering the context class itself. Similar to the iOS Swift case, adding new strategies (e.g., donation, exchange) is straightforward. Each new strategy can be implemented as a new class conforming to `UploadProductStrategy`, without modifying existing code. Likewise, if the logic for handling product uploads needs alteration (such as adding fields), changes are confined to the specific strategy class, preventing unintended effects in other parts of the application.
 
 
 #### 3.5.2 Class Diagram: Singleton pattern
