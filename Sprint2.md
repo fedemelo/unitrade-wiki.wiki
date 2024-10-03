@@ -5,12 +5,24 @@ This page gathers all deliverables expected for Sprint 2.
 - [Sprint 2: Deliverable](#sprint-2-deliverable)
   - [1. Business Questions](#1-business-questions)
   - [2. Analytics Pipeline](#2-analytics-pipeline)
+    - [1. Data Source and 2. Data ingestion](#1-data-source-and-2-data-ingestion)
+    - [3. Data Integration](#3-data-integration)
+    - [4. Data Storage](#4-data-storage)
+    - [5. Data Computation](#5-data-computation)
+    - [6. Presentation](#6-presentation)
+    - [Business Questions (BQ) Visualization in Analytics Pipeline](#business-questions-bq-visualization-in-analytics-pipeline)
   - [3. Architectural Design](#3-architectural-design)
     - [3.1 Technology Stack Overview](#31-technology-stack-overview)
     - [3.2 High-Level Architecture Diagram](#32-high-level-architecture-diagram)
     - [3.3 UML Component Diagram](#33-uml-component-diagram)
     - [3.4 UML Class Diagrams (Swift)](#34-uml-class-diagrams-swift)
+      - [3.4.1 Class Diagram: Strategy Pattern](#341-class-diagram-strategy-pattern)
+      - [3.4.2. Class Diagram: Singleton pattern](#342-class-diagram-singleton-pattern)
+      - [3.4.3 Class Diagram: Observer Pattern](#343-class-diagram-observer-pattern)
     - [3.5 Widget/Component Diagrams (Flutter)](#35-widgetcomponent-diagrams-flutter)
+      - [3.5.1 Class Diagram: Strategy Pattern](#351-class-diagram-strategy-pattern)
+      - [3.5.2 Class Diagram: Singleton pattern](#352-class-diagram-singleton-pattern)
+      - [3.5.3 Class Diagram: Decorator pattern](#353-class-diagram-decorator-pattern)
   - [4. List of implemented features](#4-list-of-implemented-features)
   - [5. Ethics Video](#5-ethics-video)
 
@@ -60,12 +72,12 @@ The final stage of the pipeline is the presentation layer. Here, the processed d
 
 | Business Question (BQ)                                           | Transformation/Queries                                                                                                                            | Implemented Visualization (Type and Details)                                                                                     |
 |------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| Which days and times see the highest user engagement on the app? | Query user engagement logs by timestamp. Aggregate and group by day of the week and hour.                                                          | **Horizontal Bar Graph**: X-axis as days of the week, Y-axis as hours, bar lengths representing engagement levels.                |
+| Which days and times see the highest user engagement on the app? | Query user engagement logs by timestamp. Aggregate and group by day of the week and hour.                                                          | **Horizontal Grouped Bar Graph**: Y-axis as days of the week and hours, where each group of bars represents a day and each bar represents an hour; X-axis as number of logins.                |
 | What are the most selected interests when users log in for the first time? | Query the 'interests' field when a user logs in for the first time. Aggregate the count of selected interests.                                       | **Vertical Bar Graph**: X-axis representing interests, Y-axis representing the number of users selecting each interest, ordered by count.   |
 | What is the most selected group by users on the home view?       | Query the 'group' selections made by users when they interact with the home view and aggregate to find the most selected categories.                                      | **Horizontal Bar Graph**: Each bar representing a category, with bar length based on the percentage of users selecting that category.             |
 | What is the distribution of app crashes by device type and OS version? | Query app crash logs by device type and OS version. Aggregate and group by each category to find the distribution.                                   | **Vertical Bar Graph**: X-axis as OS versions, Y-axis as crash counts, with bars representing device types.                           |
-| What proportion of users don’t upload a photo vs. upload a photo from the gallery vs. upload a photo from the camera? | Query photo upload behavior during the listing process and categorize as ‘no photo,’ ‘photo from gallery,’ or ‘photo from camera’. Calculate proportions. | **Pie Chart**: Each section representing a photo behavior category, with percentage values inside the chart.                    |
-| What proportion of users sell and what proportion of users rent for each category? | Query user actions in the marketplace (sell or rent) and aggregate by product category to calculate proportions.                                     | **Vertical Grouped Bar Graph**: X-axis as categories, Y-axis as percentage, with bars divided into "Sell" and "Rent" actions.              |
+| What proportion of users don’t upload a photo vs. upload a photo from the gallery vs. upload a photo from the camera? | Query photo upload behavior during the listing process and categorize as ‘no photo,’ ‘photo from gallery,’ or ‘photo from camera’. Calculate proportions. | **Pie Chart**: Each section representing a photo behavior category, with percentage values.                    |
+| What proportion of users sell and what proportion of users rent for each category? | Query user actions in the marketplace (sell or rent) and aggregate by product category to calculate proportions.                                     | **Vertical Grouped Bar Graph**: X-axis as categories, Y-axis as percentage, with bars divided into "Sell" and "Lease" actions.              |
 
 
 ## 3. Architectural Design
