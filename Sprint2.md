@@ -94,6 +94,13 @@ In this way, the context class can modify its behavior, and this change is deleg
 - If we ever want to add another option that is neither renting nor selling (e.g., donating to the university, or some other option), adding the new strategy will be straightforward. It is very clear how to add it and the code is completely independent of the other strategies.
 - If we ever want to change the way putting a product for sale or rent works, such as adding or removing fields, it is clear where the changes should be made, and they will not affect any other code (neither the main context class nor the other strategies).
 
+#### 3.4.2. Class Diagram: Singleton pattern
+
+![image](https://github.com/user-attachments/assets/564bf5c1-cdbf-46e4-8672-ed824244c7fb)
+
+The singleton pattern offers several advantages, particularly in managing shared resources and ensuring consistent access throughout an application. By allowing only a single instance of a class to be created, the singleton pattern prevents the unnecessary overhead of creating multiple instances that could lead to resource exhaustion or data inconsistency. For example, in the case of FirebaseAuthManager, the singleton pattern ensures that all parts of the application reference the same instance of the FirebaseAuth service, thereby centralizing authentication logic and promoting efficient resource management. This leads to a more streamlined architecture, where changes or updates to authentication logic only need to occur in one place, simplifying maintenance and reducing the potential for errors.
+
+Moreover, the singleton pattern enhances the ease of access to critical functionalities across different components of an application. In the context of the UniTrade application, having a single instance of FirebaseAuthManager allows any part of the app, including the login view and view model, to easily access authentication methods without the need to instantiate multiple objects. This centralized access not only promotes code reuse and consistency but also encourages best practices in software design. By managing global state effectively and reducing the complexity of dependency management, the singleton pattern contributes to cleaner, more maintainable code, which is essential for long-term project success.
 
 ### 3.5 Widget/Component Diagrams (Flutter)
 
