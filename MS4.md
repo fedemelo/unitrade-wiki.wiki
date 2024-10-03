@@ -1,5 +1,7 @@
 # Micro-sprint 4 Deliverable
 
+† Elements marked with a dagger were changed based on the given feedback.
+
 ## Index
 
 - [Micro-sprint 4 Deliverable](#micro-sprint-4-deliverable)
@@ -69,9 +71,9 @@ The image is high-resolution and can be zoomed in. To take a better look at the 
 
 ### Type 2
 
-2. **How many items listed by the user have received offers in the past week?**
+2. **What is the most selected group by users on the home view?**†
     
-    - This question helps keep users engaged by notifying them about interest in their listed items.
+    - Identifying popular categories can enhance user navigation by prioritizing high-interest items in the UI.
     
 3. **Which materials or items frequently searched by the user are currently available for purchase or trade?**
     
@@ -92,9 +94,9 @@ The image is high-resolution and can be zoomed in. To take a better look at the 
     
     - Identifying underused features helps decide if they should be removed, improved, or replaced with more valuable functionalities.
 
-7. **What percentage of users are utilizing the app's search functionality?**
+7. **What proportion of users sell and what proportion of users rent for each category?**†
     
-    - Analyzing search success rates helps decide whether to improve the search feature, offer better search guidance or implementing other search methods.
+    - Understanding the split between sellers and renters helps UniTrade tailor its marketplace to user needs.
 
 8. **What are the top features offered by competitors that are not currently available in our app?**
     
