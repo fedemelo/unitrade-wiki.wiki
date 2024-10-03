@@ -89,15 +89,15 @@ Four additional business questions are formulated, of types 1, 3, 4, and \*.
 1. Type 1 question: **What is the average response time for listing a new item in the marketplace?**
     - This question helps monitor the app's performance, particularly the speed of core functions like listing items, which directly impacts user satisfaction.
 
-2. Type 3 question: **Which filtering options (e.g., by price, category, condition) are used the least when searching for materials?**
-    - Understanding which filters users rarely use helps decide if they should be optimized, removed, or replaced with more relevant options that improve the search experience.
+2. Type 3 question: **What proportion of users don’t upload a photo vs. upload a photo from the gallery vs. upload a photo from the camera?**
+    - Evaluating user behavior when listing items can inform feature improvements or removals, and optimize both the listing process for the user and the storage use.
 
 3. Type 4 question: **Which geographical regions on campus see the most exchanges of materials?**
     - This data can be used to identify exchange areas with high traffic. That can then be used to sell location based advertising to local businesses or services relevant to students.
 
-4. Type \* question: **How does the proportion of renting versus purchasing materials vary among students depending on major and semester of studies?**
-    - **Types covered**: Type 2, Type 3, Type 4.
-    - **Justification**: This question helps improve the app's experience by understanding the behavior of different user segments (Type 2), such as promoting renting to majors or semesters that typically rent materials. It can also be used to implement new features (Type 3), for example a separate "rent list" and "buy list", or a filter that classifies items separately into "frequently rented" and "frequently bought". Additionally, the data could be valuable to external partners (Type 4) to adjust their offerings based on student behavior.
+4. Type \* question: **What are the most selected interests when users log in for the first time?**
+    - **Types covered**: Type 2, Type 4.
+    - **Justification**: This question helps personalize the app experience by recommending relevant products and services, increasing engagement. It could also be of interest to third parties which are the interests of the app's audience.
 
 ## 7. VD Map
 
