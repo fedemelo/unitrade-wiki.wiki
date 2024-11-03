@@ -20,8 +20,6 @@ The numbering of the sections in this document follows the numbering of the sect
     - [Swift](#swift-1)
     - [Flutter](#flutter-1)
   - [7 \& 9f. Caching](#7--9f-caching)
-    - [Swift](#swift-2)
-    - [Flutter](#flutter-2)
   - [Extra: Documented Microsoft Login Error](#extra-documented-microsoft-login-error)
     - [Observed Behavior:](#observed-behavior)
     - [Unresolved Issues](#unresolved-issues)
@@ -89,12 +87,11 @@ The second use of local storage is a NoSQL database utilizing the `Hive` library
 
 ## 7 & 9f. Caching
 
-### Swift
+The same caching strategy was implemented in both the Swift and Flutter applications. The strategy can be mainly evidenced in the Upload Product View, in which a user can decide to upload a product to the marketplace to either sell or rent. The caching strategy is implemented to ensure that the user can still upload a product even when there is no internet connection. 
 
-
-
-### Flutter
-
+The user can always fill out the product information, including the title, description, price, and image, and then click the upload button. Then:
+- If there is an internet connection, the app will upload the product information and images to the marketplace, showing a loading icon while the process takes place, and then showing a success message once the product is uploaded.
+- If there is no internet connection, the app will cache the product information and image locally and show an explanatory message to the user, indicating that the product will be uploaded once the internet connection is restored. The user can then navigate to other parts of the app or close the app without losing the product information. Once the user regains internet connectivity, the app will automatically upload the product to the marketplace.
 
 ## Extra: Documented Microsoft Login Error
 
