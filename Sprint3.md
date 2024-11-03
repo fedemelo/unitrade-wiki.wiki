@@ -48,9 +48,11 @@ The following table contains all the business questions that were implemented in
 
 ### Eventual Connectivity Scenarios
 
-| ID | Title | Event description | System response | Possible antipatterns | Caching and retrieving strategy | Storage type | Stored data type |
-| - | --- | --- | --- | --- | --- | --- | --- |
-| 1 |TODO | TODO | TODO | TODO | TODO | TODO | TODO |
+| ID | Title | Event Description | System Response | Possible Antipatterns | Caching and Retrieving Strategy | Storage Type | Stored Data Type |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | No connectivity on login | The user is trying to log in with Microsoft in the app but has no internet connection (Wi-Fi or mobile) | Network only: The system does not allow login and informs the user to try again when a connection is available. | Anti-pattern #6 & #10: Redirection without connectivity check | Doesn't apply | Doesn't apply | Doesn't apply |
+| 2 | No connectivity when selecting semester, categories, and major | The user tries to upload their information but has no connectivity to upload the data. | Network falling back to cache: The app checks if there is a connection; if there is, it uploads the information. If not, it stores the data in local storage and uploads it when connectivity is restored. In the meantime, the user can navigate to the home page. | Anti-pattern #2: Stuck progress notification. The app should not be stuck because the data can't be uploaded; instead, it should queue it and allow user navigation. | Doesn't apply | NoSQL database (for Flutter, we use Hive) | We created a class, `FirebaseQueuedRequest`, which has the collection path, document ID, data, and operation. |
+
 
 ### Eventual Connectivity Diagrams
 
