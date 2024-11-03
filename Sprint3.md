@@ -22,7 +22,9 @@ The numbering of the sections in this document follows the numbering of the sect
   - [7 \& 9f. Caching](#7--9f-caching)
     - [Swift](#swift-2)
     - [Flutter](#flutter-2)
-- [Extra: Documented Microsoft Login Error](#extra-documented-microsoft-login-error)
+  - [Extra: Documented Microsoft Login Error](#extra-documented-microsoft-login-error)
+    - [Observed Behavior:](#observed-behavior)
+    - [Unresolved Issues](#unresolved-issues)
 
 ## 9.a. Delivered Features
 
@@ -36,14 +38,14 @@ All [features that were proposed for Sprint 2](./Sprint2#1-business-questions) w
 
 The following table contains all the business questions that were implemented in this sprint, with their respective type, rationale, and the view in which they were implemented. Notice the questions are a subset of [those presented in the Sprint 1 Deliverable](./Sprint1#6-business-questions) and they differ from [those used in the Sprint 2 Deliverable](./Sprint2#1-business-questions).
 
-| №   | Business question | Type | Rationale | View in which it was implemented |
-| --- | ----------------- | ---- | --------- | -------------------------------- |
-| 1   | TODO              | TODO | TODO      | TODO                             |
-| 2   | TODO              | TODO | TODO      | TODO                             |
-| 3   | TODO              | TODO | TODO      | TODO                             |
-| 4   | TODO              | TODO | TODO      | TODO                             |
-| 5   | TODO              | TODO | TODO      | TODO                             |
-| 6   | TODO              | TODO | TODO      | TODO                             |
+| №   | Business question                                                                                                           | Type | Rationale                                                                | View in which it was implemented                  |
+| --- | --------------------------------------------------------------------------------------------------------------------------- | ---- | ------------------------------------------------------------------------- | ------------------------------------------------- |
+| 1   | What is the average response time for listing a new item in the marketplace? | 1 | Helps the app developers understand and measure the efficiency of the listing process and potential areas for improvement | Analytics Dashboard |
+| 2   | How many times has the user’s listing been saved by other users? | 2 | Helps the user identify if their listings have prospective buyers or renters, and the popularity of their items, to reflect on their listings and pricing strategies.| My Listings view |
+| 3   | What is the proportion of users who manually choose a light or dark mode preference compared to those who rely on automatic? | 3 | Evaluates the usage of the manual feature versus the automatic feature to asses whether they should be maintained or removed, and may also suggest the creation of similar features. | Analytics Dashboard |
+| 4   | What is the percentage of buyers/renters that select a recommended item from the for you page vs. other pages? | 3 | Identifies the impact of the "for you" page on user selection choices, helping decide whether the "for you" page is a useful feature. | Analytics Dashboard |
+| 5   | Which user demographic (by major and semester) is most likely to buy materials compared to selling or not acquiring? | 4 | Targets marketing towards demographics most likely to purchase materials | Analytics Dashboard |
+| 6   | Which screens in the application have the longest user engagement time? | * | Identifies popular screens to improve user retention, to evaluate unused screens and to help with advertisement placing | Analytics Dashboard |
 
 ## 2, 6 & 9c. Eventual Connectivity
 

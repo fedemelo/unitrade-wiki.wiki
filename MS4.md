@@ -83,24 +83,24 @@ The image is high-resolution and can be zoomed in. To take a better look at the 
     
     - This data can be used to build trust and reputation on the platform, showing a user's activity and reliability.
 
-5. **How many times has the user’s listing been viewed or saved by other users?**
+5. **How many times has the user’s listing been saved by other users?**†
     
-    - Looking at the visibility metrics can motivate users to optimize their listings or engage more with the app.
+    - This data can help users identify if their listings have prospective buyers or renters, and the popularity of their items, to reflect on their listings and pricing strategies.
     
 
 ### Type 3
 
-6. **Which existing features have a low engagement rate (e.g., used by less than 10% of users per week)?**
+6. **What is the percentage of buyers/renters that select a recommended item from the for you page vs. other pages?**†
     
-    - Identifying underused features helps decide if they should be removed, improved, or replaced with more valuable functionalities.
+    - Identifying the impact of the "for you" page on user selection choices helps decide whether the "for you" page is a useful feature.
 
 7. **What proportion of users sell and what proportion of users rent for each category?**†
     
     - Understanding the split between sellers and renters helps UniTrade tailor its marketplace to user needs.
 
-8. **What are the top features offered by competitors that are not currently available in our app?**
+8. **What is the proportion of users who manually choose a light or dark mode preference compared to those who rely on automatic?**†
     
-    - Identifying gaps in the app’s offerings compared to competitors can guide new feature development to maintain competitive advantage.
+    - Evaluating the usage of the manual feature versus the automatic feature helps asses whether they should be maintained or removed, and may also suggest the creation of similar features.
 
 ### Type 4
     
@@ -110,10 +110,10 @@ The image is high-resolution and can be zoomed in. To take a better look at the 
 
 ### Type \*
 
-10. **What are the most popular categories of materials listed and traded on the app?**
+10. **Which screens in the application have the longest user engagement time?**†
     
     - **Types covered**: Type 2, Type 3, Type 4.
-    - **Usage**: Internally, to optimize app features and focus on popular categories; externally, to provide data to retailers or advertisers interested in targeting specific items or user groups.
+    - **Usage**: Identifies popular screens to improve user retention, to evaluate unused screens and thus think about removing the features in them, and to help with advertisement placing.
 
 
 ## 6. VD Map

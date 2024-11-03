@@ -94,8 +94,8 @@ Four additional business questions are formulated, of types 1, 3, 4, and \*.
 2. Type 3 question: **What proportion of users don’t upload a photo vs. upload a photo from the gallery vs. upload a photo from the camera?**†
     - Evaluating user behavior when listing items can inform feature improvements or removals, and optimize both the listing process for the user and the storage use.
 
-3. Type 4 question: **Which geographical regions on campus see the most exchanges of materials?**
-    - This data can be used to identify exchange areas with high traffic. That can then be used to sell location based advertising to local businesses or services relevant to students.
+3. Type 4 question: **Which user demographic (by major and semester) is most likely to buy materials compared to selling or not acquiring?**†
+    - This data helps target marketing towards demographics most likely to purchase materials.
 
 4. Type \* question: **What are the most selected interests when users log in for the first time?**†
     - **Types covered**: Type 2, Type 4.
