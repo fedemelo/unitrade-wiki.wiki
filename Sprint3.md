@@ -112,6 +112,8 @@ The console logs also show the user as signed in:
 
 ![image](https://github.com/user-attachments/assets/ec1aced1-3976-4c09-af55-ff288069fd61)
 
+Additionally, if the user recently logged into the app and the authentication token is still valid, the error will no longer appear. Instead, the user will be redirected back to the application seamlessly, without any additional issues.
+
 ### Unresolved Issues
 Additionally, here are some unresolved GitHub and Stack Overflow issues regarding the exact same error, providing further evidence that the problem originates from the authentication provider rather than the application:
 
