@@ -79,6 +79,9 @@ The eventual connectivity diagrams show how the application behaves on the event
 
 ### Flutter
 
+For the Flutter application, the main strategy we implemented for local storage is the use of the `shared_preferences` library to save essential user information. Specifically, when the user first logs into the application, we use local storage to save the user's major, categories, and semester, which can later be accessed even when the application is offline. Another instance where we save user preferences is in the user profile view, where the user has the option to select either light or dark mode or use a time-aware theme. This preference is saved in local storage, ensuring that the app theme does not rely on internet connectivity.
+
+The second use of local storage is a NoSQL database utilizing the `Hive` library, allowing the app to create an instance of a NoSQL database used by various app components to queue API requests. This way, requests that the app cannot make while offline are stored so that, once the app is back online, it can send all the requests to Firebase, ensuring no user information is lost.
 
 
 ## 7 & 9f. Caching
