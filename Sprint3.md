@@ -22,6 +22,7 @@ The numbering of the sections in this document follows the numbering of the sect
   - [7 \& 9f. Caching](#7--9f-caching)
     - [Swift](#swift-2)
     - [Flutter](#flutter-2)
+- [Extra: Documented Microsoft Login Error](#extra-documented-microsoft-login-error)
 
 ## 9.a. Delivered Features
 
