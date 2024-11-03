@@ -93,3 +93,29 @@ The second use of local storage is a NoSQL database utilizing the `Hive` library
 ### Flutter
 
 
+## Extra: Documented Microsoft Login Error
+
+This section documents an error encountered while navigating the application, specifically when using the "Login with Microsoft" functionality in the Flutter application. This error was discussed with Professor Viviand and TA Juan Sebastian Urrea; both agreed that the issue is not due to the application itself but is a known problem when implementing Microsoft authentication. The error is shown in the following image:
+
+![image](https://github.com/user-attachments/assets/38297625-70e9-4a00-bd70-8fd85b731b86)
+
+### Observed Behavior:
+1. The user taps on the `Login with Microsoft` button.
+2. The user is redirected to the browser for Microsoft sign-in authentication.
+3. The user successfully logs in through the Microsoft login flow in the browser.
+4. At the end of the process, instead of being redirected back to the app, the user encounters the "missing initial state" error.
+5. Despite this, Firebase **registers the user** as signed in.
+6. **Manually returning to the app** shows the user as successfully authenticated, allowing them to select their categories and enter user information.
+
+The console logs also show the user as signed in:
+
+![image](https://github.com/user-attachments/assets/ec1aced1-3976-4c09-af55-ff288069fd61)
+
+### Unresolved Issues
+Additionally, here are some unresolved GitHub and Stack Overflow issues regarding the exact same error, providing further evidence that the problem originates from the authentication provider rather than the application:
+
+* https://github.com/firebase/firebase-js-sdk/issues/4256
+* https://stackoverflow.com/questions/67373448/firebase-unable-to-process-request-due-to-missing-initial-state
+* https://github.com/firebase/firebase-ios-sdk/issues/13084
+
+ 
