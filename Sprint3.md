@@ -95,7 +95,7 @@ The user can always fill out the product information, including the title, descr
 
 ## Extra: Documented Microsoft Login Error
 
-This section documents an error encountered while navigating the application, specifically when using the "Login with Microsoft" functionality in the Flutter application. This error was discussed with Professor Viviand and TA Juan Sebastian Urrea; both agreed that the issue is not due to the application itself but is a known problem when implementing Microsoft authentication. The error is shown in the following image:
+This section documents an error encountered while navigating the application, specifically when using the "Login with Microsoft" functionality in the Flutter application. This error was discussed with Professor Vivian and TA Juan Sebastián Urrea; both agreed that the issue is not due to the application itself but is a known problem when implementing Microsoft authentication. Thus, the bug cannot be solved by the current development team. The error is shown in the following image:
 
 ![image](https://github.com/user-attachments/assets/38297625-70e9-4a00-bd70-8fd85b731b86)
 
@@ -114,7 +114,7 @@ The console logs also show the user as signed in:
 Additionally, if the user recently logged into the app and the authentication token is still valid, the error will no longer appear. Instead, the user will be redirected back to the application seamlessly, without any additional issues.
 
 ### Unresolved Issues
-Additionally, here are some unresolved GitHub and Stack Overflow issues regarding the exact same error, providing further evidence that the problem originates from the authentication provider rather than the application:
+Additionally, here are some unresolved GitHub and Stack Overflow issues regarding the exact same error, providing further evidence that the problem originates from the authentication provider rather than the application and is out of the development team's control:
 
 * https://github.com/firebase/firebase-js-sdk/issues/4256
 * https://stackoverflow.com/questions/67373448/firebase-unable-to-process-request-due-to-missing-initial-state
