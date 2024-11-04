@@ -91,7 +91,7 @@ The same caching strategy was implemented in both the Swift and Flutter applicat
 
 The user can always fill out the product information, including the title, description, price, and image, and then click the upload button. Then:
 - If there is an internet connection, the app will upload the product information and images to the marketplace, showing a loading icon while the process takes place, and then showing a success message once the product is uploaded.
-- If there is no internet connection, the app will cache the product information and image locally and show an explanatory message to the user, indicating that the product will be uploaded once the internet connection is restored. The user can then navigate to other parts of the app or close the app without losing the product information. Once the user regains internet connectivity, the app will automatically upload the product to the marketplace.
+- If there is no internet connection, the app will cache the product information and image locally and show an explanatory message to the user, indicating that the product will be uploaded once the internet connection is restored. The user can then navigate to other parts of the app or close the app without losing the product information. Once the user regains internet connectivity, the app will automatically upload the product to the marketplace and notify the user of the successful upload.
 
 ## Extra: Documented Microsoft Login Error
 
