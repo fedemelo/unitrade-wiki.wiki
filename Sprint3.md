@@ -58,7 +58,13 @@ The following table contains all the business questions that were implemented in
 ### Eventual Connectivity Diagrams
 
 The eventual connectivity diagrams show how the application behaves on the eventual connectivity scenarios.
+### Scenario 1)
 
+![image](https://github.com/user-attachments/assets/19a86fd7-f2d4-4c6e-861d-4bc97de0b762)
+
+### Scenario 2)
+
+![image](https://github.com/user-attachments/assets/5e04fe0a-1781-4c03-b765-2c8f7d153f2b)
 
 
 ## 4 & 9e. Concurrency or Multi-threading
