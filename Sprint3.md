@@ -139,7 +139,7 @@ The user can always fill out the product information, including the title, descr
 
 ## Extra: Documented Microsoft Login Error
 
-This section documents an error encountered while navigating the application, specifically when using the "Login with Microsoft" functionality in the Flutter application. This error was discussed with Professor Vivian and TA Juan Sebastián Urrea; both agreed that the issue is not due to the application itself but is a known problem when implementing Microsoft authentication. Thus, the bug cannot be solved by the current development team. The error is shown in the following image:
+This section documents an error encountered while navigating the application, specifically when using the "Login with Microsoft" functionality in the Flutter (and less often in Swift) application. This error was discussed with Professor Vivian and TA Juan Sebastián Urrea; both agreed that the issue is not due to the application itself but is a known problem when implementing Microsoft authentication. Thus, the bug cannot be solved by the current development team. The error is shown in the following image:
 
 ![image](https://github.com/user-attachments/assets/38297625-70e9-4a00-bd70-8fd85b731b86)
 
