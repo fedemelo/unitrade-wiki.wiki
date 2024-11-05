@@ -119,7 +119,7 @@ In the app, we call loadProductsInBackground at the start of the app to retrieve
 ## 5 & 9d. Local Storage
 
 ### Swift
-
+In Swift, we used UserDefaults to store key user preferences, including the selected major, preferred categories, semester, and theme settings (light or dark mode). By saving these settings locally, the app can maintain user preferences even when there is limited or no internet connectivity. This setup allows the application to load and apply these preferences from UserDefaults whenever there’s a connectivity issue, ensuring a consistent user experience regardless of network availability. Additionally, if preferences are updated, they are saved locally to UserDefaults and synced with Firestore once a connection is restored, effectively combining local storage with cloud-based persistence for reliable access and seamless functionality.
 
 
 ### Flutter
