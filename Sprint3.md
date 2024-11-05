@@ -101,8 +101,9 @@ The eventual connectivity diagrams show how the application behaves on the event
 
 ### Flutter
 
+To implement multi-threading in the Flutter app, we created a new class called ProductService. This class is designed as a singleton to manage and fetch product data using a secondary thread, optimizing performance by offloading this task to a separate isolate. It uses a private constructor to ensure that only one instance of the class is created, providing a centralized way to load and access product data across the app. When loadProductsInBackground is called, it spawns a new isolate to fetch data from Firebase Firestore in the background. 
 
-
+In the app, we call loadProductsInBackground at the start of the app to retrieve product data as early as possible in the execution process. This improves the efficiency of loading the home page, as the products are already loaded by the time they are needed. On the home page, the app simply accesses the ProductService class to retrieve the cached product data, avoiding redundant API calls and enhancing responsiveness. If the background thread encounters any issues during data retrieval, the app can retry the request to ensure that product data is eventually fetched, providing a more reliable and efficient user experience.
 
 ## 5 & 9d. Local Storage
 
