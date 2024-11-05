@@ -15,6 +15,8 @@ The numbering of the sections in this document follows the numbering of the sect
     - [Scenario 1)](#scenario-1)
     - [Scenario 2)](#scenario-2)
     - [Scenario 3)](#scenario-3)
+    - [Scenario 4)](#scenario-4)
+    - [Scenario 5)](#scenario-5)
   - [4 \& 9e. Concurrency or Multi-threading](#4--9e-concurrency-or-multi-threading)
     - [Swift](#swift)
     - [Flutter](#flutter)
@@ -22,6 +24,7 @@ The numbering of the sections in this document follows the numbering of the sect
     - [Swift](#swift-1)
     - [Flutter](#flutter-1)
   - [7 \& 9f. Caching](#7--9f-caching)
+  - [10. Ethics Video](#10-ethics-video)
   - [Extra: Documented Microsoft Login Error](#extra-documented-microsoft-login-error)
     - [Observed Behavior:](#observed-behavior)
     - [Unresolved Issues](#unresolved-issues)
@@ -136,6 +139,10 @@ The same caching strategy was implemented in both the Swift and Flutter applicat
 The user can always fill out the product information, including the title, description, price, and image, and then click the upload button. Then:
 - If there is an internet connection, the app will upload the product information and images to the marketplace, showing a loading icon while the process takes place, and then showing a success message once the product is uploaded.
 - If there is no internet connection, the app will cache the product information and image locally and show an explanatory message to the user, indicating that the product will be uploaded once the internet connection is restored. The user can then navigate to other parts of the app or close the app without losing the product information. Once the user regains internet connectivity, the app will automatically upload the product to the marketplace and notify the user of the successful upload.
+
+## 10. Ethics Video
+
+[Video](https://drive.google.com/file/d/1ow8dnL4-3sZqSpmxOEiNS-TodPlwebt3/view?usp=sharing)
 
 ## Extra: Documented Microsoft Login Error
 
