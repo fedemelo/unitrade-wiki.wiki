@@ -8,11 +8,13 @@ The numbering of the sections in this document follows the numbering of the sect
 
 - [Sprint 3: Deliverable](#sprint-3-deliverable)
   - [9.a. Delivered Features](#9a-delivered-features)
-    - [1. Features implemented in Sprint 2](#1-features-implemented-in-sprint-2)
-    - [3 \& 9b. Business Questions](#3--9b-business-questions)
+  - [3 \& 9b. Business Questions](#3--9b-business-questions)
   - [2, 6 \& 9c. Eventual Connectivity](#2-6--9c-eventual-connectivity)
     - [Eventual Connectivity Scenarios](#eventual-connectivity-scenarios)
     - [Eventual Connectivity Diagrams](#eventual-connectivity-diagrams)
+    - [Scenario 1)](#scenario-1)
+    - [Scenario 2)](#scenario-2)
+    - [Scenario 3)](#scenario-3)
   - [4 \& 9e. Concurrency or Multi-threading](#4--9e-concurrency-or-multi-threading)
     - [Swift](#swift)
     - [Flutter](#flutter)
@@ -26,13 +28,32 @@ The numbering of the sections in this document follows the numbering of the sect
 
 ## 9.a. Delivered Features
 
-This section lists all the features that are delivered in this third sprint. The features are comprised of those implemented for the second sprint and those implemented for the current sprint. A subsection is devoted to each.
+This section lists all the features that are delivered in this third sprint. The features are comprised of those implemented for the second sprint and those implemented for the current sprint.
 
-### 1. Features implemented in Sprint 2
 
-All [features that were proposed for Sprint 2](./Sprint2#1-business-questions) were implemented correctly and in a timely manner, so no changes were necessary.
+| №  | Feature                       | Description                                                                                                                                                 | Views in which it was implemented       |
+| --- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------- |
+| 1  | Microsoft Login (University Restricted) | Allows only students from the University of the Andes to log in using their Microsoft accounts.                                                             | Login View                              |
+| 2  | Preferences Setup             | Upon first login, users select their product preferences (e.g., sports, lab equipment) to personalize their experience.                                      | Preferences Setup View                  |
+| 3  | Semester and Major Input      | Users input their semester and major, which can be used for analysis and potentially for further user personalization.                                   | Profile Setup View                      |
+| 4  | Home View with Product Listings | Displays all products available for sale or rent, providing a central hub for browsing items.                                                                | Home View                               |
+| 5  | Text Search Functionality     | Enables users to search for products using a search bar, making it easier to find specific items.                                                            | Home View                               |
+| 6  | Price Range Filter            | Allows users to filter products based on a specific price range to match their budget constraints.                                                           | Home View                               |
+| 7  | Sort Products Feature         | Users can sort products by rating or price in ascending or descending order to organize listings according to their preferences.                              | Home View                               |
+| 8  | Category Selection            | Users can select specific categories to view all products within that category, streamlining the browsing experience.                                         | Home View                               |
+| 9  | "For You" Personalized Category | Displays products based on the user's interests selected during sign-up, offering a tailored shopping experience.                                            | Home View                               |
+| 10 | Upload Product for Sale       | Allows users to list a product for sale by entering details like name, description, price, condition, and uploading an image from the gallery or camera.      | Upload Product View                     |
+| 11 | Upload Product for Rent       | Enables users to list a product for rent, including all sale details plus specifying the rental period in days.                                               | Upload Product View                     |
+| 12 | Image Upload Capability       | Users can upload images of their products either from their device gallery or by taking a new photo, enhancing the appeal of their listings.                  | Upload Product View                     |
+| 13 | AI Category Assignment        | Utilizes an AI model to automatically assign relevant categories to uploaded products, improving searchability and organization.                             | Upload Product View (Background Process) |
+| 14 | Profile Viewing               | Users can access their profile to view and edit personal preferences.                                                                        | Profile View                            |
+| 15 | Light/Dark Mode Toggle        | Users can manually switch between light and dark themes to suit their visual comfort preferences.                                                            | Profile View (Settings)                 |
+| 16 | Context-Aware Theme Switching | Offers a time-aware mode that automatically switches between light and dark themes based on the time of day (light mode during the day, dark mode at night). | Profile View (Settings)                 |
+| 17 | View User Listings            | Users can view all the products they have listed, both for sale and rent, in one place.                                                                      | Profile View (My Listings)              |
+| 18 | Listing Popularity Metrics    | Shows users how many others have saved their listed products, providing insights into the popularity and interest in their items.                             | Profile View (My Listings)              |
 
-### 3 & 9b. Business Questions
+
+## 3 & 9b. Business Questions
 
 The following table contains all the business questions that were implemented in this sprint, with their respective type, rationale, and the view in which they were implemented. Notice the questions are a subset of [those presented in the Sprint 1 Deliverable](./Sprint1#6-business-questions) and they differ from [those used in the Sprint 2 Deliverable](./Sprint2#1-business-questions).
 
