@@ -52,7 +52,8 @@ The following table contains all the business questions that were implemented in
 | ID | Title | Event Description | System Response | Possible Antipatterns | Caching and Retrieving Strategy | Storage Type | Stored Data Type |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | No connectivity on login | The user is trying to log in with Microsoft in the app but has no internet connection (Wi-Fi or mobile) | Network only: The system does not allow login and informs the user to try again when a connection is available. | Anti-pattern #6 & #10: Redirection without connectivity check | Doesn't apply | Doesn't apply | Doesn't apply |
-| 2 | No connectivity when selecting semester, categories, and major | The user tries to upload their information but has no connectivity to upload the data. | Network falling back to cache: The app checks if there is a connection; if there is, it uploads the information. If not, it stores the data in local storage and uploads it when connectivity is restored. In the meantime, the user can navigate to the home page. | Anti-pattern #2: Stuck progress notification. The app should not be stuck because the data can't be uploaded; instead, it should queue it and allow user navigation. | Doesn't apply | NoSQL database (for Flutter, we use Hive) | We created a class, `FirebaseQueuedRequest`, which has the collection path, document ID, data, and operation. |
+| 2 | No connectivity when selecting semester, categories, and major | The user tries to upload their information but has no connectivity to upload the data. | Network falling back to cache: The app checks if there is a connection; if there is, it uploads the information. If not, it stores the data in local storage and uploads it when connectivity is restored. In the meantime, the user can navigate to the home page. | Anti-pattern #2: Stuck progress notification. The app should not be stuck because the data can't be uploaded; instead, it should queue it and allow user navigation. | Doesn't apply | NoSQL database (for Flutter, we use Hive) | We created a class, `FirebaseQueuedRequest`, which has the collection path, document ID, data, and operation.|
+| 3 | No connectivity when uploading a product | The user tries to upload product details (title, description, price, and image) without an internet connection. | The app caches the product information and image locally via cache manager. It informs the user that the product will be uploaded once connectivity is restored. The user can continue using the app without losing the entered product data. Upon reconnection, the product is automatically uploaded, and a success message is shown. | Anti-pattern #2: Stuck progress notification; should allow for navigation and automatic retries upon connectivity restoration. | Cache product information and image locally using cache manager, and automatically upload when online | Cache | Product information and image in a structured format, ready for upload |
 
 
 ### Eventual Connectivity Diagrams
@@ -65,6 +66,10 @@ The eventual connectivity diagrams show how the application behaves on the event
 ### Scenario 2)
 
 ![image](https://github.com/user-attachments/assets/2c43192e-c0d6-4190-acbf-ba41d9ad0481)
+
+### Scenario 3)
+
+![image3](https://github.com/user-attachments/assets/c2a68625-440b-435d-a440-18847b1a8f06)
 
 ## 4 & 9e. Concurrency or Multi-threading
 
