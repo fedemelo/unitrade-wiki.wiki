@@ -105,6 +105,9 @@ The eventual connectivity diagrams show how the application behaves on the event
 
 ### Swift
 
+In this sprint, we enhanced the `ExplorerViewModel` to improve data handling with multithreading. The `fetchInitialDataInBackground` function was updated to use `DispatchQueue.global(qos: .userInitiated).async`, enabling product data and personalized categories to be fetched asynchronously from Firebase Firestore. This modification allows the app to handle data-intensive tasks in the background, freeing up the main thread to maintain a smooth user interface.
+
+With these updates, the app loads critical data during startup without delaying the user experience on the home screen. When data retrieval completes, `DispatchQueue.main.async` ensures UI updates happen seamlessly. Additionally, the network monitor now runs on a background queue, continuously checking connectivity and updating the app's state, allowing it to handle both online and offline scenarios efficiently.
 
 
 ### Flutter
