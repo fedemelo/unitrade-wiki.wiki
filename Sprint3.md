@@ -66,7 +66,7 @@ The following table contains all the business questions that were implemented in
 | 2   | How many times has the user’s listing been saved by other users? | 2 | Helps the user identify if their listings have prospective buyers or renters, and the popularity of their items, to reflect on their listings and pricing strategies.| My Listings view |
 | 3   | What is the proportion of users who manually choose a light or dark mode preference compared to those who rely on automatic? | 3 | Evaluates the usage of the manual feature versus the automatic feature to asses whether they should be maintained or removed, and may also suggest the creation of similar features. | Analytics Dashboard |
 | 4   | What is the percentage of buyers/renters that select a recommended item from the for you page vs. other pages? | 3 | Identifies the impact of the "for you" page on user selection choices, helping decide whether the "for you" page is a useful feature. | Analytics Dashboard |
-| 5   | Which user demographic (by major and semester) is most likely to buy materials compared to selling or not acquiring? | 4 | Targets marketing towards demographics most likely to purchase materials | Analytics Dashboard |
+| 5   | Which user demographic, categorized by major, is most likely to sell materials rather than rent them? | 4 | Targets marketing towards demographics most likely to purchase materials | Analytics Dashboard |
 | 6   | Which screens in the application have the longest user engagement time? | * | Identifies popular screens to improve user retention, to evaluate unused screens and to help with advertisement placing | Analytics Dashboard |
 
 ## 2, 6 & 9c. Eventual Connectivity
