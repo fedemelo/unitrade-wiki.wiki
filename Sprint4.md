@@ -89,7 +89,7 @@ UniTrade makes money through a smart mix of charging small fees on transactions 
 
 ***TODO***: How many micro-optimization strategies?
 
-***TODO***: "Design, implement and justify micro-optimization strategies within the app.For this you have tofirst evaluate the performance using the profiling tool before  the  micro-optimization  implementation,  then  implement  the  optimization, finally use the profiling tool again to test the modified feature. 
+***TODO***: "Design, implement and justify micro-optimization strategies within the app. For this you have tofirst evaluate the performance using the profiling tool before  the  micro-optimization  implementation,  then  implement  the  optimization, finally use the profiling tool again to test the modified feature. 
 
 Since you have to show the implementation of micro optimization, you have to show your code and the results on the profiling tool before implementing the micro-optimization, then you have to show also snippets of code for the implementation and also the results of the profiling tool."
 
@@ -128,7 +128,7 @@ The following table contains the business questions that were implemented for th
 | №   | Business question | Type   | Rationale | View in which it was implemented |
 | --- | ----------------- | ------ | --------- | -------------------------------- |
 | 1   | What proportion of users buy or rent from the Home View versus the My Favorites view? | Type 3 | This helps the business understand where users are making purchasing decisions and optimize both views accordingly. | Analytics Dashboard |
-| 2   | Detail | Type 2 |  | Detail |
+| 2   | Is the average response time for buying or renting an item in the marketplace, in Android and iOS, below the defined objetive threshold of 1 second | Type 1 | Ensuring a fast response time is crucial for user satisfaction and retention. | Analytics Dashboard |
 | 3   | Which user demographic by semester is most likely to buy or rent materials? | Type 4 | Understanding purchase or rental behavior by semester aids in targeted marketing and partnerships with third-party companies. | Analytics Dashboard |
 | 4   | My Orders | Type 2 | | My Orders |
 | 5   | Does the average number of favorites per user exceed our maximum expected limit of 6 favorites? | Type 3 | If users are exceeding the favorites limit, it could indicate the need for design adjustments or introducing a filtering mechanism. | Analytics Dashboard |
