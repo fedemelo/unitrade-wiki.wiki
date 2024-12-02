@@ -93,6 +93,18 @@ UniTrade makes money through a smart mix of charging small fees on transactions 
 
 Since you have to show the implementation of micro optimization, you have to show your code and the results on the profiling tool before implementing the micro-optimization, then you have to show also snippets of code for the implementation and also the results of the profiling tool."
 
+### Flutter app micro-optimization
+
+For the first micro-optimization, we decided to take a look into the package that the application is currently using for checking whether the device has connection or not (connection meaning either wifi or mobile data). Previously, our application was using `connectivity_plus` package in order to constantly monitor internet connection changes. However, we noticed during our development process that this service sometimes taking some time before actually notifying changes in the connection status of the devices. We did some tests inside the app to see how the package was performing and when toggling on/off the mobile data for the phone we got the following results:
+
+![image](https://github.com/user-attachments/assets/6a467642-e1bb-4c80-b5b0-ef9ef0d0a6a3)
+
+This means that when the mobile phone experiences some sort of change in the connection status, the app takes about 10 seconds before it registers the change. This value should be taken with a grain of salt, because the process corresponds to an operation done by another package it did not appear in the CPU profiler as a process, because of this we had to manually record the start/end time of the process using Flutter logging tools which means that the raw duration of getting the internet status is lower than 10 seconds.
+Either way, we opted for a different connectivity package called `internet_connection_checker_plus` which is faster and lighter flutter package built on top of our previously used `connectivity_plus` package. When executing the same tests in the flutter app but with the new package we got the following results:
+
+![image](https://github.com/user-attachments/assets/911a57a9-760e-4564-9254-648a0128ae98)
+
+Same as before, these values are higher than what the raw connection status checking time actually is but it does show a mayor improvement in performance. Furthermore, when using the app we found that new package consistently exhibited faster response times when detecting changes in internet connectivity. As before, the recorded values include overhead, but the relative improvement in performance is clear.
 
 ## 5. View Catalogue
 
