@@ -75,9 +75,9 @@ The image is high-resolution and can be zoomed in. To take a better look at the 
     
     - Identifying popular categories can enhance user navigation by prioritizing high-interest items in the UI.
     
-3. **Which materials or items frequently searched by the user are currently available for purchase or trade?**
+3. **Is the last time that the user bought or rented a product within the expected range of 30 days?**†
     
-    - This question could help us at providing real-time updates on available items that match the user’s search history improving the relevancy of the app’s content and the user experience.
+    - If users are not buying or renting products within the expected timeframe, it could indicate a lack of interest or issues with the app or the products offered in it.
 
 4. **How many transactions has the user successfully completed in the past month?**
     

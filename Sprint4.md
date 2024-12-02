@@ -130,7 +130,7 @@ The following table contains the business questions that were implemented for th
 | 1   | What proportion of users buy or rent from the Home View versus the My Favorites view? | Type 3 | This helps the business understand where users are making purchasing decisions and optimize both views accordingly. | Analytics Dashboard |
 | 2   | Is the average response time for buying or renting an item in the marketplace, in Android and iOS, below the defined objetive threshold of 1 second | Type 1 | Ensuring a fast response time is crucial for user satisfaction and retention. | Analytics Dashboard |
 | 3   | Which user demographic by semester is most likely to buy or rent materials? | Type 4 | Understanding purchase or rental behavior by semester aids in targeted marketing and partnerships with third-party companies. | Analytics Dashboard |
-| 4   | My Orders | Type 2 | | My Orders |
+| 4   | Is the last time that the user bought or rented a product within the expected range of 30 days? | Type 2 | If users are not buying or renting products within the expected timeframe, it could indicate a lack of interest or issues with the app or the products offered in it. | My Orders |
 | 5   | Does the average number of favorites per user exceed our maximum expected limit of 6 favorites? | Type 3 | If users are exceeding the favorites limit, it could indicate the need for design adjustments or introducing a filtering mechanism. | Analytics Dashboard |
 | 6   | Which items has the user saved to My Favorites for future consideration? | Type * (2 and 3) | Helps evaluate the user’s behavior and preferences, which in turn may lead to modify My Favorites view (e.g., adding categories or folders) or determine whether the feature is helpful. | My Favorites |
 
@@ -141,7 +141,6 @@ TODO
 ## 7.d. Local Storage Strategy for Sprint 4
 
 TODO
-
 
 ## 7.e. Multi-threading Strategy for Sprint 4
 
