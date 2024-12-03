@@ -5,7 +5,7 @@ This page gathers all deliverables expected for Sprint 4.
 As in Sprint 3, the numbering of the sections in this document follows the numbering of the sections in the deliverable. However, the order of the sections differs.
 
 - [Sprint 4: Deliverable](#sprint-4-deliverable)
-  - [1, 7.a. \& 4 Delivered Features](#1-7a--4-delivered-features)
+  - [1, 4 \& 7.a. Delivered Features](#1-4--7a-delivered-features)
     - [1 \& 7.a. Features from Sprint 2](#1--7a-features-from-sprint-2)
     - [1 \& 7.a. Features from Sprint 3](#1--7a-features-from-sprint-3)
       - [Post-Feedback Changes](#post-feedback-changes)
@@ -16,22 +16,22 @@ As in Sprint 3, the numbering of the sections in this document follows the numbe
     - [Flutter App Micro-optimizations](#flutter-app-micro-optimizations)
   - [5. View Catalogue](#5-view-catalogue)
   - [6 \& 7b. Business Questions](#6--7b-business-questions)
-  - [7.c. Eventual Connectivity Strategy for Sprint 4](#7c-eventual-connectivity-strategy-for-sprint-4)
-  - [7.d. Local Storage Strategy for Sprint 4](#7d-local-storage-strategy-for-sprint-4)
+  - [4.a \& 7.e. Multi-threading Strategy for Sprint 4](#4a--7e-multi-threading-strategy-for-sprint-4)
     - [Flutter](#flutter)
     - [Swift](#swift)
-  - [7.e. Multi-threading Strategy for Sprint 4](#7e-multi-threading-strategy-for-sprint-4)
+  - [4.b \& 7.d. Local Storage Strategy for Sprint 4](#4b--7d-local-storage-strategy-for-sprint-4)
     - [Flutter](#flutter-1)
     - [Swift](#swift-1)
-  - [7.f. Caching Strategy for Sprint 4](#7f-caching-strategy-for-sprint-4)
+  - [4.c. \& 7.f. Caching Strategy for Sprint 4](#4c--7f-caching-strategy-for-sprint-4)
     - [Flutter](#flutter-2)
     - [Swift](#swift-2)
-  - [8. Ethics Video](#8-ethics-video)
+  - [4.d. \& 7.c. Eventual Connectivity Strategies](#4d--7c-eventual-connectivity-strategies)
+  - [Ethics Video](#ethics-video)
 
 
-## 1, 7.a. & 4 Delivered Features
+## 1, 4 & 7.a. Delivered Features
 
-This section lists all the features in the app.
+This section lists all the features in the app, detailing which were implemented in Sprint 2, Sprint 3, and Sprint 4.
 
 Subsections are included to distinguish between features from different sprints.
 
@@ -433,6 +433,8 @@ All in all, we see slight improvements in UI build time for some of the slow fra
 
 The following table lists all the views in the app. The features available in each view have been detailed in the [Delivered Features section](#1-7a--4-delivered-features) above.
 
+Notice that, obviously, each view is implemented in both the Swift and Flutter apps.
+
 View implemented in Sprint 4 are flagged.
 
 | Name                   | Sprint 4? |
@@ -469,30 +471,8 @@ The following table contains the business questions that were implemented for th
 | 5   | Does the average number of favorites per user exceed our maximum expected limit of 6 favorites?                                                     | Type 3           | If users are exceeding the favorites limit, it could indicate the need for design adjustments or introducing a filtering mechanism.                                                      | Analytics Dashboard              |
 | 6   | Which items has the user saved to My Favorites for future consideration?                                                                            | Type * (2 and 3) | Helps evaluate the user’s behavior and preferences, which in turn may lead to modify My Favorites view (e.g., adding categories or folders) or determine whether the feature is helpful. | My Favorites                     |
 
-## 7.c. Eventual Connectivity Strategy for Sprint 4
 
-Every single view in the application was implemented with an eventual connectivity strategy. For all existing views, eventual connectivity strategies have been described in [previous deliverables](#2-6--9c-eventual-connectivity). The following table summarizes the eventual connectivity strategy for each new view implemented in Sprint 4.
-
-| Name                   | Strategies | Sprint 4? |
-| ---------------------- | ---------- | --------- |
-| Overall | In all the screens of the aplication a banner was added to inform the user when there is no internet connection. This banner is shown when the app detects no internet connection and is shown above the bottom navigation bar, with a clear text and a no cknection icon. The banner disappears once the connection is reestablished. | X |
-| My Orders              | The eventual connectivity strategy that was followed for this view was **network falling back to local storage**. The application will first check if connection is available, if so it will request the users bought/rented products to display and also save them in local storage. In case no connection is available, it will then search local storage for previously saved products and display them instead indicating that the information might be outdated. In case there is nothing on local storage it will just display a message indicating that no connection is available, however this case is a rare case that the user will usually not encounter.           | X         |
-| Detail                 | The eventual connectivity strategy for this view ensures that all actions related to **BUY NOW** and **RENT NOW** work seamlessly under connectivity constraints: (1) If the user is offline and tries to perform these actions, a pop-up informs them of the lack of internet. That is, users are not allowed to buy or rent products without an internet connection, as that could potentially block other users from buying or renting the same product. (2) If the user is online, the app will proceed with the purchase or rental as usual. | X         |
-| My Favorites           | The eventual connectivity strategy for this view involves displaying a No Internet Connection screen with an icon when the user attempts to access it without internet. Once connectivity is restored, the favorite items are fetched and displayed. This approach ensures clarity for the user while avoiding confusion with outdated or unavailable data. Favorite products where not saved on local storage, as they are not critical information and the user can wait for the connection to be restored. | X         |
-
-Let me know if further adjustments are needed!
-
-## 7.d. Local Storage Strategy for Sprint 4
-
-### Flutter
-
-For the Flutter application, we will use Hive as a NoSQL database to store products that will be shown when the user has no internet connection. This implementation will be done mainly for the MyOrders view in which the user can see all of the products he has rented/bought over time. Hive uses a concept called boxes which is basically a data storage unite which could be equivalent to a table in a traditional database. For this strategy we have created a new box in which we save and extract the products by products id. It uses key-value pair storage and also allows for persistent storage and uses thread-safe mechanisms, making them suitable for background operations. This implementation is useful as it allows us to show the user information even when no connection is available, and maintain a smooth flow throughout the app. 
-
-### Swift
-
-For the Swift application, the MyOrdersView implements a local storage strategy using UserDefaults to ensure a seamless user experience, even in offline scenarios. When the user has an internet connection, the app retrieves the latest order data from Firestore and saves it in UserDefaults for future access. If the user is offline, the app automatically retrieves and displays the orders stored in UserDefaults, ensuring data availability regardless of connectivity.
-
-## 7.e. Multi-threading Strategy for Sprint 4
+## 4.a & 7.e. Multi-threading Strategy for Sprint 4
 
 ### Flutter
 
@@ -502,7 +482,17 @@ In the Flutter app, we implemented a new class similar to the previous multithre
 
 In the Swift app, we implemented a similar multithreading strategy to enhance performance as the one for the last Sprint. A new method, `fetchFavoritesInBackground`, was added to the `ExplorerViewModel` to handle data fetching using a secondary thread. This method leverages `DispatchQueue.global` with a quality-of-service level set to `.userInitiated`, ensuring priority for tasks critical to user experience. Initially, it loads the "IDs" for all favorites of an user in the background, updating the `isFavorite` of each of these producta upon success. Simultaneously, products are fetched asynchronously from Firestore with the method `loadProductsFromFirestore`. This approach centralizes data loading while maintaining UI responsiveness, marking `isDataLoaded` as true once both processes (products and favorites ids) completes. 
 
-## 7.f. Caching Strategy for Sprint 4
+## 4.b & 7.d. Local Storage Strategy for Sprint 4
+
+### Flutter
+
+For the Flutter application, we will use Hive as a NoSQL database to store products that will be shown when the user has no internet connection. This implementation will be done mainly for the MyOrders view in which the user can see all of the products he has rented/bought over time. Hive uses a concept called boxes which is basically a data storage unite which could be equivalent to a table in a traditional database. For this strategy we have created a new box in which we save and extract the products by products id. It uses key-value pair storage and also allows for persistent storage and uses thread-safe mechanisms, making them suitable for background operations. This implementation is useful as it allows us to show the user information even when no connection is available, and maintain a smooth flow throughout the app. 
+
+### Swift
+
+For the Swift application, the MyOrdersView implements a local storage strategy using UserDefaults to ensure a seamless user experience, even in offline scenarios. When the user has an internet connection, the app retrieves the latest order data from Firestore and saves it in UserDefaults for future access. If the user is offline, the app automatically retrieves and displays the orders stored in UserDefaults, ensuring data availability regardless of connectivity.
+
+## 4.c. & 7.f. Caching Strategy for Sprint 4
 
 > [!NOTE]
 > Notice this strategy is not implemented on a new feature. This was allowed by Professor Vivian.
@@ -515,7 +505,19 @@ For the flutter application we used a library for storage and caching of images,
 
 For the Swift application, we implemented a caching strategy to improve performance and reduce network usage by caching images of products. We utilized the **Kingfisher** library, which provides an efficient way to download and cache images from the network. Kingfisher stores images locally in a cache directory, ensuring that the app doesn't repeatedly fetch the same image from the network when navigating across screens. This significantly enhances the app's responsiveness. For example, if a product's image is loaded on the home screen, it will already be available in the cache when the user navigates to the product detail view, eliminating the need for additional network requests. In our implementation, we replaced direct calls to `UIImageView` with Kingfisher's `kf.setImage` method, which handles downloading, caching, and displaying the image seamlessly. Additionally, placeholders can be customized to show while the image loads, and fallback images are displayed in case of a failed request. This approach aligns with the goals of Flutter's caching strategy, ensuring a smooth user experience and optimized performance.
 
-## 8. Ethics Video
+
+## 4.d. & 7.c. Eventual Connectivity Strategies
+
+Every single view in the application was implemented with an eventual connectivity strategy. For all existing views, eventual connectivity strategies have been described in [previous deliverables](#2-6--9c-eventual-connectivity). The following table summarizes the eventual connectivity strategy for each new view implemented in Sprint 4.
+
+| Name         | Strategies                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | Sprint 4? |
+| ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
+| Overall      | In all the screens of the aplication a banner was added to inform the user when there is no internet connection. This banner is shown when the app detects no internet connection and is shown above the bottom navigation bar, with a clear text and a no cknection icon. The banner disappears once the connection is reestablished.                                                                                                                                                                                                                                                                                                                                | X         |
+| My Orders    | The eventual connectivity strategy that was followed for this view was **network falling back to local storage**. The application will first check if connection is available, if so it will request the users bought/rented products to display and also save them in local storage. In case no connection is available, it will then search local storage for previously saved products and display them instead indicating that the information might be outdated. In case there is nothing on local storage it will just display a message indicating that no connection is available, however this case is a rare case that the user will usually not encounter. | X         |
+| Detail       | The eventual connectivity strategy for this view ensures that all actions related to **BUY NOW** and **RENT NOW** work seamlessly under connectivity constraints: (1) If the user is offline and tries to perform these actions, a pop-up informs them of the lack of internet. That is, users are not allowed to buy or rent products without an internet connection, as that could potentially block other users from buying or renting the same product. (2) If the user is online, the app will proceed with the purchase or rental as usual.                                                                                                                     | X         |
+| My Favorites | The eventual connectivity strategy for this view involves displaying a No Internet Connection screen with an icon when the user attempts to access it without internet. Once connectivity is restored, the favorite items are fetched and displayed. This approach ensures clarity for the user while avoiding confusion with outdated or unavailable data. Favorite products where not saved on local storage, as they are not critical information and the user can wait for the connection to be restored.                                                                                                                                                         | X         |
+
+## Ethics Video
 
 [Video](https://youtu.be/32Vgno2wp6s).
 
