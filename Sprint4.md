@@ -18,6 +18,7 @@ As in Sprint 3, the numbering of the sections in this document follows the numbe
   - [6 \& 7b. Business Questions](#6--7b-business-questions)
   - [7.c. Eventual Connectivity Strategy for Sprint 4](#7c-eventual-connectivity-strategy-for-sprint-4)
   - [7.d. Local Storage Strategy for Sprint 4](#7d-local-storage-strategy-for-sprint-4)
+    - [Flutter implementation](#flutter-implementation)
   - [7.e. Multi-threading Strategy for Sprint 4](#7e-multi-threading-strategy-for-sprint-4)
   - [7.f. Caching Strategy for Sprint 4](#7f-caching-strategy-for-sprint-4)
   - [8. Ethics Video](#8-ethics-video)
@@ -97,8 +98,76 @@ Since you have to show the implementation of micro optimization, you have to sho
 
 ### Swift App Micro-optimizations
 
-- **Avoid Creating Unnecessary Objects**
-The first micro optimization identified in the Swift application is related to the creation of unnecessary objects. In this case, the unnecessary object creation does not happen inside a loop but rather inside a method that is called multiple times. The method that was identified as the culprit is the following:
+- **Reuse Created Categories Instead of Recreating Them**
+
+The first micro-optimization identified in the Swift application is related to the creation of unnecessary objects. Although this does not occur inside a loop, the identified method is frequently called, resulting in redundant object creation. The culprit in this case is the `createCategories()` method:
+
+```swift
+private func createCategories() -> [Category] {
+    let forYouCount = viewModel.forYouCategories.count
+    let forYouCategory = Category(name: "For You", itemCount: forYouCount, systemImage: "star.circle")
+    
+    return [
+        forYouCategory,
+        Category(name: "Study", itemCount: 43, systemImage: "book"),
+        Category(name: "Tech", itemCount: 57, systemImage: "desktopcomputer"),
+        Category(name: "Creative", itemCount: 96, systemImage: "paintbrush"),
+        Category(name: "Lab", itemCount: 30, systemImage: "testtube.2"),
+        Category(name: "Personal", itemCount: 78, systemImage: "backpack"),
+        Category(name: "Others", itemCount: 120, systemImage: "sportscourt")
+    ]
+}
+```
+
+This method is responsible for generating a list of categories displayed in the `ExplorerView`. Each time it is called, it creates a new array of `Category` objects, even though the data often remains static during the lifecycle of the view. To optimize this, the `createCategories()` method was replaced by a **computed property** that calculates the categories only when needed and avoids recreating them unnecessarily.
+
+The optimized computed property looks like this:
+
+```swift
+private var categories: [Category] {
+    let forYouCount = viewModel.forYouCategories.count
+    let forYouCategory = Category(name: "For You", itemCount: forYouCount, systemImage: "star.circle")
+    
+    return [
+        forYouCategory,
+        Category(name: "Study", itemCount: 43, systemImage: "book"),
+        Category(name: "Tech", itemCount: 57, systemImage: "desktopcomputer"),
+        Category(name: "Creative", itemCount: 96, systemImage: "paintbrush"),
+        Category(name: "Lab", itemCount: 30, systemImage: "testtube.2"),
+        Category(name: "Personal", itemCount: 78, systemImage: "backpack"),
+        Category(name: "Others", itemCount: 120, systemImage: "sportscourt")
+    ]
+}
+```
+
+This computed property avoids recreating the object unnecessarily by ensuring that the `categories` array is only calculated when accessed. The view then references this property instead of repeatedly invoking a method.
+
+The final optimized implementation in the `ExplorerView` looks like this:
+
+```swift
+CategoryScroll(
+    selectedCategory: $viewModel.selectedCategory,
+    categories: categories
+)
+```
+
+Instead of calling `createCategories()` multiple times, the view now accesses the `categories` computed property.
+
+Before this micro-optimization, every interaction that required accessing categories, such as scrolling or refreshing the view, triggered the creation of a new array of `Category` objects. By implementing the computed property, this overhead was removed, leading to improved CPU performance.
+
+The following graph shows the CPU usage before the micro-optimization, where the `createCategories()` method was called multiple times during user interactions. Tha graph shown corresponds to the user entering the home screen, where the categories are, and then switching between that screen and another three times:
+
+TODO
+
+The following graph shows the memory usage after implementing the computed property. As before, the test consisted of the user entering the home screen and switching between that screen and another three times:
+
+TODO
+
+By avoiding unnecessary object creation, this micro-optimization helped streamline the performance of the `ExplorerView`..
+
+- **Avoid Frequent Date Formatter Creation in Method**
+
+The second micro optimization identified in the Swift application is related to the creation of unnecessary objects. In this case, the unnecessary object creation does not happen inside a loop but rather inside a method that is called multiple times. The method that was identified as the culprit is the following:
 
 ```
 private func updateFirebase(for product: Product, isPurchase: Bool) {
@@ -208,6 +277,8 @@ The following graph shows the memory usage when three different products are bou
 The following graph shows the memory usage when three different products are bought after the micro-optimization was implemented:
 
 <img width="412" alt="Bildschirmfoto 2024-12-02 um 9 33 46 PM" src="https://github.com/user-attachments/assets/7d9ae291-595e-40a6-bc1c-986a1aa7d1b0">
+
+- **Avoid Creating Unnecessary Objects**
 
 ### Flutter App Micro-optimizations
 
