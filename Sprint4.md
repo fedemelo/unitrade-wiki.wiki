@@ -25,6 +25,7 @@ As in Sprint 3, the numbering of the sections in this document follows the numbe
     - [Swift](#swift-1)
   - [7.f. Caching Strategy for Sprint 4](#7f-caching-strategy-for-sprint-4)
     - [Flutter](#flutter-2)
+    - [Swift](#swift-2)
   - [8. Ethics Video](#8-ethics-video)
 
 
@@ -470,7 +471,7 @@ The following table contains the business questions that were implemented for th
 
 ## 7.c. Eventual Connectivity Strategy for Sprint 4
 
-Every single view in the application was implemented with an eventual connectivity strategy. For all existing views, eventual connectivity strategies have been described in [previous deliverables](#2-6--9c-eventual-connectivity). THe following table summarizes the eventual connectivity strategy for each new view implemented in Sprint 4.
+Every single view in the application was implemented with an eventual connectivity strategy. For all existing views, eventual connectivity strategies have been described in [previous deliverables](#2-6--9c-eventual-connectivity). The following table summarizes the eventual connectivity strategy for each new view implemented in Sprint 4.
 
 | Name                   | Strategies | Sprint 4? |
 | ---------------------- | ---------- | --------- |
