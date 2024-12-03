@@ -321,6 +321,46 @@ void dispose() {
   super.dispose();
 }
 ```
+Now, since all of the changes made are such small changes it was not worth comparing what the profiler shows for each of the changes. Instead, we navigate through the application before the changes and compare to the same navigation process after the micro-optimizations are made. First off, here we can see some of the data the profiler shows before the micro-optimizations:
+
+- App performance and GUI rendering
+
+![image](https://github.com/user-attachments/assets/fbde82dc-7a6b-4ef9-9ffa-f02d7d87ee0d)
+
+- Build time when changing views
+
+![image](https://github.com/user-attachments/assets/5205bfbd-6726-4eef-9be5-b20c3e8eb8ae)
+
+
+- Memory allocation in the application
+
+![image](https://github.com/user-attachments/assets/dc09382e-5d24-4cae-b7c8-73dc1f7f3b07)
+
+
+- Memory chart when navigating the app Home view
+
+![image](https://github.com/user-attachments/assets/47efe2fe-f559-4b4b-b581-06705c4a0ee9)
+
+Now when comparing to after we made the micro-optimizations we see the following results:
+
+- App performance and GUI rendering
+
+![image](https://github.com/user-attachments/assets/4d493f9a-a4a8-40de-8c59-869bd12866aa)
+
+- Time for build when changing views
+
+![image](https://github.com/user-attachments/assets/d27f6db5-33a3-40cb-9c0a-e89271736f15)
+
+- Memory allocation in the application
+
+![image](https://github.com/user-attachments/assets/5e3c6a96-01a9-4e30-a9b8-49b8f8e72303)
+
+
+- Memory chart when navigating the app Home view
+
+![image](https://github.com/user-attachments/assets/add7b42c-47e4-409d-8a3f-ce376cc8172c)
+
+All in all, we see slight improvements in UI build time for some of the slow frames of the application which go down from 28ms to just a little more than the 16ms rendering threshold. We also see improvements in the total size of the memory being used by the app going down by 8MB as well as reducing instances of certain classes most notably `ProductModel`. In terms of the memory chart there is also a slight improvement as we see a more stable line for the RSS which indicates the total memory consumed by the app.
 
 ## 5. View Catalogue
 
