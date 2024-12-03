@@ -507,6 +507,10 @@ In the Swift app, we implemented a similar multithreading strategy to enhance pe
 
 For the flutter application we used a library for storage and caching of images, we used especially `cached_network_image`, so the images from the network are stored in a local directory for easy access and rendering. This change helps the app to load and run smoothly, because it doesn't need to fetch multiple times the same image from the network every time we load the same screen, also, it helps different screens that access the same image, for example after loading the home page if the user enters the detail view of a product the image is already loaded in the cache so it doesn't need to make another request for the image. Inside the app we only need to change all the `Image.network` to `CachedNetworkImage`, we can also personalize the placeholder while it loads and an error widget if the request failed.
 
+### Swift
+
+For the Swift application, we implemented a caching strategy to improve performance and reduce network usage by caching images of products. We utilized the **Kingfisher** library, which provides an efficient way to download and cache images from the network. Kingfisher stores images locally in a cache directory, ensuring that the app doesn't repeatedly fetch the same image from the network when navigating across screens. This significantly enhances the app's responsiveness. For example, if a product's image is loaded on the home screen, it will already be available in the cache when the user navigates to the product detail view, eliminating the need for additional network requests. In our implementation, we replaced direct calls to `UIImageView` with Kingfisher's `kf.setImage` method, which handles downloading, caching, and displaying the image seamlessly. Additionally, placeholders can be customized to show while the image loads, and fallback images are displayed in case of a failed request. This approach aligns with the goals of Flutter's caching strategy, ensuring a smooth user experience and optimized performance.
+
 ## 8. Ethics Video
 
 [Video](https://youtu.be/32Vgno2wp6s).
