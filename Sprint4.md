@@ -502,6 +502,10 @@ For the Swift application, the MyOrdersView implements a local storage strategy 
 
 In the Flutter app, we implemented a new class similar to the previous multithreading solution. We created the class `favorites_service.dart` that is designed as a singleton to petition the favorite product data using a secondary thread, this helps the performance by giving this task to a separate isolate. It can only have one instance of the class due to the private constructor, providing a centralized way to load and access product data across the app. It starts with the function `loadFavoritesInBackground` that spawns a new isolate to fetch the data from Firebase, when the user goes to the favorites screen, it checks the thread if the products are loaded with the line `FavoritesService.instance.favoriteProducts`. This helps the app performance because the process of retrieving products is a costly one. Due to the storage of the `userID` this fetch can be executed at the start of the app.
 
+### Swift
+
+In the Swift app, we implemented a similar multithreading strategy to enhance performance as the one for the last Sprint. A new method, `fetchFavoritesInBackground`, was added to the `ExplorerViewModel` to handle data fetching using a secondary thread. This method leverages `DispatchQueue.global` with a quality-of-service level set to `.userInitiated`, ensuring priority for tasks critical to user experience. Initially, it loads the "IDs" for all favorites of an user in the background, updating the `isFavorite` of each of these producta upon success. Simultaneously, products are fetched asynchronously from Firestore with the method `loadProductsFromFirestore`. This approach centralizes data loading while maintaining UI responsiveness, marking `isDataLoaded` as true once both processes (products and favorites ids) completes. 
+
 ## 7.f. Caching Strategy for Sprint 4
 
 > [!NOTE]
