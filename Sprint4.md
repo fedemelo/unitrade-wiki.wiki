@@ -97,6 +97,117 @@ Since you have to show the implementation of micro optimization, you have to sho
 
 ### Swift App Micro-optimizations
 
+- **Avoid Creating Unnecessary Objects**
+The first micro optimization identified in the subject of application is related to the creation of unnecessary objects. In this case, the unnecessary object creation does not happen inside a loop but rather inside a method that is called multiple times. The method that was identified as the culprit is the following:
+
+```
+private func updateFirebase(for product: Product, isPurchase: Bool) {
+    guard let userId = Auth.auth().currentUser?.uid else {
+        showAlert(message: "User is not authenticated.")
+        return
+    }
+    
+    let documentRef = firestore.collection("products").document(product.id)
+    let dateFormatter = DateFormatter()
+    dateFormatter.dateFormat = "yyyy-MM-dd"
+    let currentDate = dateFormatter.string(from: Date())
+    
+    firestore.collection("users").document(userId).getDocument { [weak self] (document, error) in
+        var buyerSemester: String? = nil
+        
+        if let document = document, document.exists {
+            let data = document.data()
+            buyerSemester = data?["semester"] as? String
+        } else if let error = error {
+            self?.showAlert(message: "Failed to retrieve user data: \(error.localizedDescription)")
+        } else {
+            self?.showAlert(message: "User data not found.")
+        }
+        
+        documentRef.updateData([
+            "in_stock": false,
+            "buyer_id": userId,
+            "buyer_semester": buyerSemester ?? NSNull(),
+            "purchase_date": currentDate,
+            "purchase_screen": purchaseScreen
+        ]) { error in
+            if let error = error {
+                self?.showAlert(message: "Failed to update product: \(error.localizedDescription)")
+            } else {
+                let successMessage = isPurchase
+                ? "Product purchased successfully!"
+                : "Product rented successfully!"
+                self?.showAlert(message: successMessage)
+            }
+        }
+    }
+}
+```
+
+The method above has the responsibility of updating a product in the Firebase Firestore database. The method is called every time a user buys or rents a product. The problem with this method is that it creates a new `DateFormatter` object every time it is called. This is unnecessary because the `DateFormatter` object is not dependent on any other object in the method. A solution to this problem is to create the `DateFormatter` object as a class variable and use it in the method. However, an even better solution And the one that was implemented was to create a lazy property to avoid repeated creation.
+
+The lazy property that was created is shown below:
+```
+private lazy var dateFormatter: DateFormatter = {
+    let formatter = DateFormatter()
+    formatter.dateFormat = "yyyy-MM-dd"
+    return formatter
+}()
+```
+
+The code snippet below shows the final optimized version of the method, where the object is not created each time the method is called but rather is created only once when the class is instantiated.
+
+```
+private func updateFirebase(for product: Product, isPurchase: Bool) {
+    guard let userId = Auth.auth().currentUser?.uid else {
+        showAlert(message: "User is not authenticated.")
+        return
+    }
+    
+    let documentRef = firestore.collection("products").document(product.id)
+    let currentDate = dateFormatter.string(from: Date())
+    
+    firestore.collection("users").document(userId).getDocument { [weak self] (document, error) in
+        var buyerSemester: String? = nil
+        
+        if let document = document, document.exists {
+            let data = document.data()
+            buyerSemester = data?["semester"] as? String
+        } else if let error = error {
+            self?.showAlert(message: "Failed to retrieve user data: \(error.localizedDescription)")
+        } else {
+            self?.showAlert(message: "User data not found.")
+        }
+        
+        documentRef.updateData([
+            "in_stock": false,
+            "buyer_id": userId,
+            "buyer_semester": buyerSemester ?? NSNull(),
+            "purchase_date": currentDate,
+            "purchase_screen": "home"
+        ]) { error in
+            if let error = error {
+                self?.showAlert(message: "Failed to update product: \(error.localizedDescription)")
+            } else {
+                let successMessage = isPurchase
+                ? "Product purchased successfully!"
+                : "Product rented successfully!"
+                self?.showAlert(message: successMessage)
+            }
+        }
+    }
+}
+```
+
+The micro-optimization surprisingly was able to substantially optimize the memory usage of the application when uploading successive products. This can be attributed to the fact that the object is now created once instead of being created for each product upload.
+
+The following graph shows the memory usage when a product is uploaded three times before the micro-optimization was implemented:
+
+TODO
+
+The following graph shows the memory usage when a product is uploaded three times after the micro-optimization was implemented:
+
+TODO
 
 
 ### Flutter App Micro-optimizations
@@ -284,5 +395,5 @@ TODO
 
 ## 8. Ethics Video
 
-TODO: Link to the video here.
+[Video](https://youtu.be/32Vgno2wp6s).
 
