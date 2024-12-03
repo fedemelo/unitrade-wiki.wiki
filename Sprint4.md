@@ -494,7 +494,9 @@ For the Flutter application, we will use Hive as a NoSQL database to store produ
 
 ## 7.e. Multi-threading Strategy for Sprint 4
 
-TODO
+### Flutter
+
+In the Flutter app, we implemented a new class similar to the previous multithreading solution. We created the class `favorites_service.dart` that is designed as a singleton to petition the favorite product data using a secondary thread, this helps the performance by giving this task to a separate isolate. It can only have one instance of the class due to the private constructor, providing a centralized way to load and access product data across the app. It starts with the function `loadFavoritesInBackground` that spawns a new isolate to fetch the data from Firebase, when the user goes to the favorites screen, it checks the thread if the products are loaded with the line `FavoritesService.instance.favoriteProducts`. This helps the app performance because the process of retrieving products is a costly one. Due to the storage of the `userID` this fetch can be executed at the start of the app.
 
 ## 7.f. Caching Strategy for Sprint 4
 
