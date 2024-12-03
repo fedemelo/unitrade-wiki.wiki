@@ -12,6 +12,7 @@ As in Sprint 3, the numbering of the sections in this document follows the numbe
     - [4. New Features: Sprint 4](#4-new-features-sprint-4)
   - [2. Value Proposition](#2-value-proposition)
   - [3. Micro-optimization Strategies](#3-micro-optimization-strategies)
+    - [Flutter app micro-optimization](#flutter-app-micro-optimization)
   - [5. View Catalogue](#5-view-catalogue)
   - [6 \& 7b. Business Questions](#6--7b-business-questions)
   - [7.c. Eventual Connectivity Strategy for Sprint 4](#7c-eventual-connectivity-strategy-for-sprint-4)
@@ -224,18 +225,30 @@ The following table contains the business questions that were implemented for th
 > Out of the 14 business questions defined in the Sprint 1 Deliverable, [6 were implemented in the Sprint 2 Deliverable](./Sprint2#1-business-questions), and [6 more were implemented in the Sprint 3 Deliverable](./Sprint3#3--9b-business-questions), leaving only 2 business questions left to be implemented in the Sprint 4 Deliverable.
 > Consequently, four of the following business questions are new and were not defined in the Sprint 1 Deliverable.
 
-| №   | Business question | Type   | Rationale | View in which it was implemented |
-| --- | ----------------- | ------ | --------- | -------------------------------- |
-| 1   | What proportion of users buy or rent from the Home View versus the My Favorites view? | Type 3 | This helps the business understand where users are making purchasing decisions and optimize both views accordingly. | Analytics Dashboard |
-| 2   | Is the average response time for buying or renting an item in the marketplace, in Android and iOS, below the defined objetive threshold of 1 second | Type 1 | Ensuring a fast response time is crucial for user satisfaction and retention. | Analytics Dashboard |
-| 3   | Which user demographic by semester is most likely to buy or rent materials? | Type 4 | Understanding purchase or rental behavior by semester aids in targeted marketing and partnerships with third-party companies. | Analytics Dashboard |
-| 4   | Is the last time that the user bought or rented a product within the expected range of 30 days? | Type 2 | If users are not buying or renting products within the expected timeframe, it could indicate a lack of interest or issues with the app or the products offered in it. | My Orders |
-| 5   | Does the average number of favorites per user exceed our maximum expected limit of 6 favorites? | Type 3 | If users are exceeding the favorites limit, it could indicate the need for design adjustments or introducing a filtering mechanism. | Analytics Dashboard |
-| 6   | Which items has the user saved to My Favorites for future consideration? | Type * (2 and 3) | Helps evaluate the user’s behavior and preferences, which in turn may lead to modify My Favorites view (e.g., adding categories or folders) or determine whether the feature is helpful. | My Favorites |
+| №   | Business question                                                                                                                                   | Type             | Rationale                                                                                                                                                                                | View in which it was implemented |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------- |
+| 1   | What proportion of users buy or rent from the Home View versus the My Favorites view?                                                               | Type 3           | This helps the business understand where users are making purchasing decisions and optimize both views accordingly.                                                                      | Analytics Dashboard              |
+| 2   | Is the average response time for buying or renting an item in the marketplace, in Android and iOS, below the defined objetive threshold of 1 second | Type 1           | Ensuring a fast response time is crucial for user satisfaction and retention.                                                                                                            | Analytics Dashboard              |
+| 3   | Which user demographic by semester is most likely to buy or rent materials?                                                                         | Type 4           | Understanding purchase or rental behavior by semester aids in targeted marketing and partnerships with third-party companies.                                                            | Analytics Dashboard              |
+| 4   | Is the last time that the user bought or rented a product within the expected range of 30 days?                                                     | Type 2           | If users are not buying or renting products within the expected timeframe, it could indicate a lack of interest or issues with the app or the products offered in it.                    | My Orders                        |
+| 5   | Does the average number of favorites per user exceed our maximum expected limit of 6 favorites?                                                     | Type 3           | If users are exceeding the favorites limit, it could indicate the need for design adjustments or introducing a filtering mechanism.                                                      | Analytics Dashboard              |
+| 6   | Which items has the user saved to My Favorites for future consideration?                                                                            | Type * (2 and 3) | Helps evaluate the user’s behavior and preferences, which in turn may lead to modify My Favorites view (e.g., adding categories or folders) or determine whether the feature is helpful. | My Favorites                     |
 
 ## 7.c. Eventual Connectivity Strategy for Sprint 4
 
 TODO
+| Name                   | Strategies | Sprint 4? |
+| ---------------------- | ---------- | --------- |
+| Login View             |            |           |
+| Preferences Setup View |            |           |
+| Home View              |            |           |
+| Upload Product View    |            |           |
+| Profile View           |            |           |
+| Theme Settings         |            |           |
+| My Listings            |            |           |
+| My Favorites           |            | X         |
+| My Orders              |            | X         |
+| Detail                 |            | X         |
 
 ## 7.d. Local Storage Strategy for Sprint 4
 
