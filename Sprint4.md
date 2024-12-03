@@ -157,11 +157,11 @@ Before this micro-optimization, every interaction that required accessing catego
 
 The following graph shows the CPU usage before the micro-optimization, where the `createCategories()` method was called multiple times during user interactions. Tha graph shown corresponds to the user entering the home screen, where the categories are, and then switching between that screen and another three times:
 
-TODO
+<img width="321" alt="Bildschirmfoto 2024-12-02 um 9 58 35 PM" src="https://github.com/user-attachments/assets/e318c56c-f338-4560-9638-e989ab597574">
 
 The following graph shows the memory usage after implementing the computed property. As before, the test consisted of the user entering the home screen and switching between that screen and another three times:
 
-TODO
+<img width="319" alt="Bildschirmfoto 2024-12-02 um 10 00 10 PM" src="https://github.com/user-attachments/assets/6315bb22-c83b-4e91-93f5-93e8a5f1d2e0">
 
 By avoiding unnecessary object creation, this micro-optimization helped streamline the performance of the `ExplorerView`..
 
