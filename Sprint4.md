@@ -148,6 +148,9 @@ TODO
 
 ## 7.f. Caching Strategy for Sprint 4
 
+> [!NOTE]
+> Notice this strategy is not implemented on a new feature. This was allowed by Professor Vivian.
+
 TODO
 
 ## 8. Ethics Video
