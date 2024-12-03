@@ -12,7 +12,8 @@ As in Sprint 3, the numbering of the sections in this document follows the numbe
     - [4. New Features: Sprint 4](#4-new-features-sprint-4)
   - [2. Value Proposition](#2-value-proposition)
   - [3. Micro-optimization Strategies](#3-micro-optimization-strategies)
-    - [Flutter app micro-optimization](#flutter-app-micro-optimization)
+    - [Swift App Micro-optimizations](#swift-app-micro-optimizations)
+    - [Flutter App Micro-optimization](#flutter-app-micro-optimization)
   - [5. View Catalogue](#5-view-catalogue)
   - [6 \& 7b. Business Questions](#6--7b-business-questions)
   - [7.c. Eventual Connectivity Strategy for Sprint 4](#7c-eventual-connectivity-strategy-for-sprint-4)
@@ -94,7 +95,11 @@ UniTrade makes money through a smart mix of charging small fees on transactions 
 
 Since you have to show the implementation of micro optimization, you have to show your code and the results on the profiling tool before implementing the micro-optimization, then you have to show also snippets of code for the implementation and also the results of the profiling tool."
 
-### Flutter app micro-optimization
+### Swift App Micro-optimizations
+
+
+
+### Flutter App Micro-optimization
 
 For the first micro-optimization, we decided to take a look into the package that the application is currently using for checking whether the device has connection or not (connection meaning either wifi or mobile data). Previously, our application was using `connectivity_plus` package in order to constantly monitor internet connection changes. However, we noticed during our development process that this service sometimes taking some time before actually notifying changes in the connection status of the devices. We did some tests inside the app to see how the package was performing and when toggling on/off the mobile data for the phone we got the following results:
 
