@@ -98,7 +98,7 @@ Since you have to show the implementation of micro optimization, you have to sho
 ### Swift App Micro-optimizations
 
 - **Avoid Creating Unnecessary Objects**
-The first micro optimization identified in the subject of application is related to the creation of unnecessary objects. In this case, the unnecessary object creation does not happen inside a loop but rather inside a method that is called multiple times. The method that was identified as the culprit is the following:
+The first micro optimization identified in the Swift application is related to the creation of unnecessary objects. In this case, the unnecessary object creation does not happen inside a loop but rather inside a method that is called multiple times. The method that was identified as the culprit is the following:
 
 ```
 private func updateFirebase(for product: Product, isPurchase: Bool) {
