@@ -187,6 +187,12 @@ for (int i = 0; i < products.length; i++) {
 }
 ```
 
+- **Use Transparent Backgrounds**
+
+Although we did not find any overdraw In the application as every screen was in X1 Overdraw (Blue color) we still discovered some instances in which containers and other widgets were painting the background with the same color as the surface, we decided to change the background color the containers to transparent in order to avoid instances that may cause overdrawing. The change is as follows:
+
+`color: Theme.of(context).colorScheme.surface,` changes to `color: Colors.transparent,`
+
 ## 5. View Catalogue
 
 The following table lists all the views in the app. The features available in each view have been detailed in the [Delivered Features section](#1-7a--4-delivered-features) above.
