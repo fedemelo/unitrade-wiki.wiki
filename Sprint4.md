@@ -484,9 +484,19 @@ Let me know if further adjustments are needed!
 
 For the Flutter application, we will use Hive as a NoSQL database to store products that will be shown when the user has no internet connection. This implementation will be done mainly for the MyOrders view in which the user can see all of the products he has rented/bought over time. Hive uses a concept called boxes which is basically a data storage unite which could be equivalent to a table in a traditional database. For this strategy we have created a new box in which we save and extract the products by products id. It uses key-value pair storage and also allows for persistent storage and uses thread-safe mechanisms, making them suitable for background operations. This implementation is useful as it allows us to show the user information even when no connection is available, and maintain a smooth flow throughout the app. 
 
+### Swift
+
+For the Swift application, the MyOrdersView implements a local storage strategy using UserDefaults to ensure a seamless user experience, even in offline scenarios. When the user has an internet connection, the app retrieves the latest order data from Firestore and saves it in UserDefaults for future access. If the user is offline, the app automatically retrieves and displays the orders stored in UserDefaults, ensuring data availability regardless of connectivity.
+
 ## 7.e. Multi-threading Strategy for Sprint 4
 
-TODO
+### Flutter
+
+In the Flutter app, we implemented a new class similar to the previous multithreading solution. We created the class `favorites_service.dart` that is designed as a singleton to petition the favorite product data using a secondary thread, this helps the performance by giving this task to a separate isolate. It can only have one instance of the class due to the private constructor, providing a centralized way to load and access product data across the app. It starts with the function `loadFavoritesInBackground` that spawns a new isolate to fetch the data from Firebase, when the user goes to the favorites screen, it checks the thread if the products are loaded with the line `FavoritesService.instance.favoriteProducts`. This helps the app performance because the process of retrieving products is a costly one. Due to the storage of the `userID` this fetch can be executed at the start of the app.
+
+### Swift
+
+In the Swift app, we implemented a similar multithreading strategy to enhance performance as the one for the last Sprint. A new method, `fetchFavoritesInBackground`, was added to the `ExplorerViewModel` to handle data fetching using a secondary thread. This method leverages `DispatchQueue.global` with a quality-of-service level set to `.userInitiated`, ensuring priority for tasks critical to user experience. Initially, it loads the "IDs" for all favorites of an user in the background, updating the `isFavorite` of each of these producta upon success. Simultaneously, products are fetched asynchronously from Firestore with the method `loadProductsFromFirestore`. This approach centralizes data loading while maintaining UI responsiveness, marking `isDataLoaded` as true once both processes (products and favorites ids) completes. 
 
 ## 7.f. Caching Strategy for Sprint 4
 
