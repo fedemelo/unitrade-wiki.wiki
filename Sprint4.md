@@ -199,13 +199,13 @@ private func updateFirebase(for product: Product, isPurchase: Bool) {
 }
 ```
 
-The micro-optimization surprisingly was able to substantially optimize the memory usage of the application when uploading successive products. This can be attributed to the fact that the object is now created once instead of being created for each product upload.
+The micro-optimization surprisingly was able to substantially optimize the memory usage of the application when buying successive products. This can be attributed to the fact that the object is now created once instead of being created for each product upload.
 
-The following graph shows the memory usage when a product is uploaded three times before the micro-optimization was implemented:
+The following graph shows the memory usage when three different products are bought before the micro-optimization was implemented:
 
 <img width="419" alt="Bildschirmfoto 2024-12-02 um 9 31 59 PM" src="https://github.com/user-attachments/assets/222a8501-6c96-4570-88e1-957042a9727c">
 
-The following graph shows the memory usage when a product is uploaded three times after the micro-optimization was implemented:
+The following graph shows the memory usage when three different products are bought after the micro-optimization was implemented:
 
 <img width="412" alt="Bildschirmfoto 2024-12-02 um 9 33 46 PM" src="https://github.com/user-attachments/assets/7d9ae291-595e-40a6-bc1c-986a1aa7d1b0">
 
