@@ -161,9 +161,9 @@ The following graph shows the CPU usage before the micro-optimization, where the
 
 The following graph shows the memory usage after implementing the computed property. As before, the test consisted of the user entering the home screen and switching between that screen and another three times:
 
-<img width="319" alt="Bildschirmfoto 2024-12-02 um 10 00 10 PM" src="https://github.com/user-attachments/assets/6315bb22-c83b-4e91-93f5-93e8a5f1d2e0">
+<img width="319" alt="Bildschirmfoto 2024-12-02 um 10 00 10 PM" src="https://github.com/user-attachments/assets/6315bb22-c83b-4e91-93f5-93e8a5f1d2e0"> 
 
-By avoiding unnecessary object creation, this micro-optimization helped streamline the performance of the `ExplorerView`..
+Naturally, the graphs have similar behaviors as they represent the same user interactions. The graph that corresponds to the main thread CPU usage is also included, as all of the operations happen on the main thread. It is important to notice that the difference between the two graphs is the scale in which the peaks happen. In the first graph, that corresponds to the operation without the micro-optimization, the peaks are higher, with the first one piking up to 192% CPU usage, while in the second graph, that corresponds to the operation with the micro-optimization, the peaks are lower, with the first one piking up to 152% CPU usage and the second peak being proportionally lower (and, therefore, lower than its corresponding peak on the first graph). This shows that the micro-optimization helped streamline the performance of the `ExplorerView`.
 
 - **Avoid Frequent Date Formatter Creation in Method**
 
@@ -277,8 +277,6 @@ The following graph shows the memory usage when three different products are bou
 The following graph shows the memory usage when three different products are bought after the micro-optimization was implemented:
 
 <img width="412" alt="Bildschirmfoto 2024-12-02 um 9 33 46 PM" src="https://github.com/user-attachments/assets/7d9ae291-595e-40a6-bc1c-986a1aa7d1b0">
-
-- **Avoid Creating Unnecessary Objects**
 
 ### Flutter App Micro-optimizations
 
