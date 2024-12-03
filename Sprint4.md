@@ -106,6 +106,87 @@ Either way, we opted for a different connectivity package called `internet_conne
 
 Same as before, these values are higher than what the raw connection status checking time actually is but it does show a mayor improvement in performance. Furthermore, when using the app we found that new package consistently exhibited faster response times when detecting changes in internet connectivity. As before, the recorded values include overhead, but the relative improvement in performance is clear.
 
+
+We also did a number of micro-optimizations in different parts of the application; a list of this micro-optimizations is presented below:
+
+- **Avoid Creating Unnecessary Objects**
+
+In components where an object was instantiated multiple times, we instead created a single instance as a member variable of the corresponding class to repeat object creation. The following snippet illustrates the code before the micro-optimization
+```
+  MyOrdersViewmodel() {
+    fetchProducts();
+  }
+
+  Future<void> fetchProducts() async {
+    isLoading = true;
+    isOfflineData = false;
+    notifyListeners();
+    try {
+      var connectivity = ConnectivityService();
+      hasConnection = await connectivity.checkConnectivity();
+
+      if (hasConnection) {
+        await _fetchProductsFromFirebase();
+      } else {
+        isOfflineData = true;
+        await fetchProductsFromHive();
+      }
+    } catch (e) {
+      print("Error fetching products: $e");
+    } finally {
+      isLoading = false;
+      notifyListeners();
+    }
+  }
+```
+The problem in this case is that the object is instantiated inside the `fetchProducts` method every time it is called. Instead, what we can do is just to create a single instance of the `ConnectivityService` object and use it inside the method. Here is the code snippet after micro-optimization:
+```
+  final ConnectivityService _connectivityService = ConnectivityService();
+  MyOrdersViewmodel() {
+    fetchProducts();
+  }
+
+  Future<void> fetchProducts() async {
+    isLoading = true;
+    isOfflineData = false;
+    notifyListeners();
+    try {
+      hasConnection = await _connectivityService.checkConnectivity();
+
+      if (hasConnection) {
+        await _fetchProductsFromFirebase();
+      } else {
+        isOfflineData = true;
+        await fetchProductsFromHive();
+      }
+    } catch (e) {
+      print("Error fetching products: $e");
+    } finally {
+      isLoading = false;
+      notifyListeners();
+    }
+  }
+```
+
+- **Use Indexed Loops Instead of `for-each` Loops**
+
+In the application we found some instances in which we iterated over an object, an example of this is when we are saving products in local storage in which case we use a `for-each` loop to iterate over the array and save each product, the code snippet for this is shown below:
+```
+final box = await Hive.openBox<ProductModel>('myOrders');
+await box.clear();
+for (var product in products) {
+  box.put(product.id, product);
+}
+```
+
+Instead, we changed this loop to a indexed loop which is the recommended implementation for better performance in memory-intensive scenarios. The code snippet for the new implementation goes as follows:
+```
+for (int i = 0; i < products.length; i++) {
+  final product = products[i];
+  box.put(product.id, product);
+}
+```
+
 ## 5. View Catalogue
 
 The following table lists all the views in the app. The features available in each view have been detailed in the [Delivered Features section](#1-7a--4-delivered-features) above.
