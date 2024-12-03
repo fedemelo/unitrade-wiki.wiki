@@ -169,7 +169,7 @@ Naturally, the graphs have similar behaviors as they represent the same user int
 
 The second micro optimization identified in the Swift application is related to the creation of unnecessary objects. In this case, the unnecessary object creation does not happen inside a loop but rather inside a method that is called multiple times. The method that was identified as the culprit is the following:
 
-```
+```swift
 private func updateFirebase(for product: Product, isPurchase: Bool) {
     guard let userId = Auth.auth().currentUser?.uid else {
         showAlert(message: "User is not authenticated.")
@@ -216,7 +216,7 @@ private func updateFirebase(for product: Product, isPurchase: Bool) {
 The method above has the responsibility of updating a product in the Firebase Firestore database. The method is called every time a user buys or rents a product. The problem with this method is that it creates a new `DateFormatter` object every time it is called. This is unnecessary because the `DateFormatter` object is not dependent on any other object in the method. A solution to this problem is to create the `DateFormatter` object as a class variable and use it in the method. However, an even better solution And the one that was implemented was to create a lazy property to avoid repeated creation.
 
 The lazy property that was created is shown below:
-```
+```swift
 private lazy var dateFormatter: DateFormatter = {
     let formatter = DateFormatter()
     formatter.dateFormat = "yyyy-MM-dd"
@@ -226,7 +226,7 @@ private lazy var dateFormatter: DateFormatter = {
 
 The code snippet below shows the final optimized version of the method, where the object is not created each time the method is called but rather is created only once when the class is instantiated.
 
-```
+```swift
 private func updateFirebase(for product: Product, isPurchase: Bool) {
     guard let userId = Auth.auth().currentUser?.uid else {
         showAlert(message: "User is not authenticated.")
@@ -297,7 +297,7 @@ We also did a number of micro-optimizations in different parts of the applicatio
 - **Avoid Creating Unnecessary Objects**
 
 In components where an object was instantiated multiple times, we instead created a single instance as a member variable of the corresponding class to repeat object creation. The following snippet illustrates the code before the micro-optimization
-```
+```dart
   MyOrdersViewmodel() {
     fetchProducts();
   }
@@ -325,7 +325,7 @@ In components where an object was instantiated multiple times, we instead create
   }
 ```
 The problem in this case is that the object is instantiated inside the `fetchProducts` method every time it is called. Instead, what we can do is just to create a single instance of the `ConnectivityService` object and use it inside the method. Here is the code snippet after micro-optimization:
-```
+```dart
   final ConnectivityService _connectivityService = ConnectivityService();
   MyOrdersViewmodel() {
     fetchProducts();
@@ -356,7 +356,7 @@ The problem in this case is that the object is instantiated inside the `fetchPro
 - **Use Indexed Loops Instead of `for-each` Loops**
 
 In the application we found some instances in which we iterated over an object, an example of this is when we are saving products in local storage in which case we use a `for-each` loop to iterate over the array and save each product, the code snippet for this is shown below:
-```
+```dart
 final box = await Hive.openBox<ProductModel>('myOrders');
 await box.clear();
 for (var product in products) {
@@ -365,7 +365,7 @@ for (var product in products) {
 ```
 
 Instead, we changed this loop to a indexed loop which is the recommended implementation for better performance in memory-intensive scenarios. The code snippet for the new implementation goes as follows:
-```
+```dart
 for (int i = 0; i < products.length; i++) {
   final product = products[i];
   box.put(product.id, product);
@@ -382,7 +382,7 @@ Although we did not find any overdraw In the application as every screen was in 
 
 In files where functionalities such as local storage with Hive are used and Boxes are opened, it is important to take care of the life cycle of the objects that help use handle local storage. Because of this, it is important to add a way to dispose of these objects in the appropriate way. The `dispose()` method was overridden in the classes were it is necessary. The code snippet added is shown below:
 
-```
+```dart
 @override
 void dispose() {
   Hive.close();
