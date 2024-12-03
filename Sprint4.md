@@ -193,6 +193,18 @@ Although we did not find any overdraw In the application as every screen was in 
 
 `color: Theme.of(context).colorScheme.surface,` changes to `color: Colors.transparent,`
 
+-- **Use Lifecycle Methods Properly to Avoid Memory Leaks**
+
+In files where functionalities such as local storage with Hive are used and Boxes are opened, it is important to take care of the life cycle of the objects that help use handle local storage. Because of this, it is important to add a way to dispose of these objects in the appropriate way. The `dispose()` method was overridden in the classes were it is necessary. The code snippet added is shown below:
+
+```
+@override
+void dispose() {
+  Hive.close();
+  super.dispose();
+}
+```
+
 ## 5. View Catalogue
 
 The following table lists all the views in the app. The features available in each view have been detailed in the [Delivered Features section](#1-7a--4-delivered-features) above.
