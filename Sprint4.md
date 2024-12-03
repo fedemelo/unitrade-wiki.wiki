@@ -207,8 +207,7 @@ The following graph shows the memory usage when a product is uploaded three time
 
 The following graph shows the memory usage when a product is uploaded three times after the micro-optimization was implemented:
 
-![Uploading Bildschirmfoto 2024-12-02 um 9.33.46 PM.png…]()
-
+<img width="412" alt="Bildschirmfoto 2024-12-02 um 9 33 46 PM" src="https://github.com/user-attachments/assets/7d9ae291-595e-40a6-bc1c-986a1aa7d1b0">
 
 ### Flutter App Micro-optimizations
 
