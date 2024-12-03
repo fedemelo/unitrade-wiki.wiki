@@ -93,6 +93,105 @@ UniTrade makes money through a smart mix of charging small fees on transactions 
 
 Since you have to show the implementation of micro optimization, you have to show your code and the results on the profiling tool before implementing the micro-optimization, then you have to show also snippets of code for the implementation and also the results of the profiling tool."
 
+### Flutter app micro-optimization
+
+For the first micro-optimization, we decided to take a look into the package that the application is currently using for checking whether the device has connection or not (connection meaning either wifi or mobile data). Previously, our application was using `connectivity_plus` package in order to constantly monitor internet connection changes. However, we noticed during our development process that this service sometimes taking some time before actually notifying changes in the connection status of the devices. We did some tests inside the app to see how the package was performing and when toggling on/off the mobile data for the phone we got the following results:
+
+![image](https://github.com/user-attachments/assets/6a467642-e1bb-4c80-b5b0-ef9ef0d0a6a3)
+
+This means that when the mobile phone experiences some sort of change in the connection status, the app takes about 10 seconds before it registers the change. This value should be taken with a grain of salt, because the process corresponds to an operation done by another package it did not appear in the CPU profiler as a process, because of this we had to manually record the start/end time of the process using Flutter logging tools which means that the raw duration of getting the internet status is lower than 10 seconds.
+Either way, we opted for a different connectivity package called `internet_connection_checker_plus` which is faster and lighter flutter package built on top of our previously used `connectivity_plus` package. When executing the same tests in the flutter app but with the new package we got the following results:
+
+![image](https://github.com/user-attachments/assets/911a57a9-760e-4564-9254-648a0128ae98)
+
+Same as before, these values are higher than what the raw connection status checking time actually is but it does show a mayor improvement in performance. Furthermore, when using the app we found that new package consistently exhibited faster response times when detecting changes in internet connectivity. As before, the recorded values include overhead, but the relative improvement in performance is clear.
+
+
+We also did a number of micro-optimizations in different parts of the application; a list of this micro-optimizations is presented below:
+
+- **Avoid Creating Unnecessary Objects**
+
+In components where an object was instantiated multiple times, we instead created a single instance as a member variable of the corresponding class to repeat object creation. The following snippet illustrates the code before the micro-optimization
+```
+  MyOrdersViewmodel() {
+    fetchProducts();
+  }
+
+  Future<void> fetchProducts() async {
+    isLoading = true;
+    isOfflineData = false;
+    notifyListeners();
+    try {
+      var connectivity = ConnectivityService();
+      hasConnection = await connectivity.checkConnectivity();
+
+      if (hasConnection) {
+        await _fetchProductsFromFirebase();
+      } else {
+        isOfflineData = true;
+        await fetchProductsFromHive();
+      }
+    } catch (e) {
+      print("Error fetching products: $e");
+    } finally {
+      isLoading = false;
+      notifyListeners();
+    }
+  }
+```
+The problem in this case is that the object is instantiated inside the `fetchProducts` method every time it is called. Instead, what we can do is just to create a single instance of the `ConnectivityService` object and use it inside the method. Here is the code snippet after micro-optimization:
+```
+  final ConnectivityService _connectivityService = ConnectivityService();
+  MyOrdersViewmodel() {
+    fetchProducts();
+  }
+
+  Future<void> fetchProducts() async {
+    isLoading = true;
+    isOfflineData = false;
+    notifyListeners();
+    try {
+      hasConnection = await _connectivityService.checkConnectivity();
+
+      if (hasConnection) {
+        await _fetchProductsFromFirebase();
+      } else {
+        isOfflineData = true;
+        await fetchProductsFromHive();
+      }
+    } catch (e) {
+      print("Error fetching products: $e");
+    } finally {
+      isLoading = false;
+      notifyListeners();
+    }
+  }
+```
+
+- **Use Indexed Loops Instead of `for-each` Loops**
+
+In the application we found some instances in which we iterated over an object, an example of this is when we are saving products in local storage in which case we use a `for-each` loop to iterate over the array and save each product, the code snippet for this is shown below:
+```
+final box = await Hive.openBox<ProductModel>('myOrders');
+await box.clear();
+for (var product in products) {
+  box.put(product.id, product);
+}
+```
+
+Instead, we changed this loop to a indexed loop which is the recommended implementation for better performance in memory-intensive scenarios. The code snippet for the new implementation goes as follows:
+```
+for (int i = 0; i < products.length; i++) {
+  final product = products[i];
+  box.put(product.id, product);
+}
+```
+
+- **Use Transparent Backgrounds**
+
+Although we did not find any overdraw In the application as every screen was in X1 Overdraw (Blue color) we still discovered some instances in which containers and other widgets were painting the background with the same color as the surface, we decided to change the background color the containers to transparent in order to avoid instances that may cause overdrawing. The change is as follows:
+
+`color: Theme.of(context).colorScheme.surface,` changes to `color: Colors.transparent,`
 
 ## 5. View Catalogue
 
