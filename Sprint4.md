@@ -492,6 +492,10 @@ TODO
 
 For the Flutter application, we will use Hive as a NoSQL database to store products that will be shown when the user has no internet connection. This implementation will be done mainly for the MyOrders view in which the user can see all of the products he has rented/bought over time. Hive uses a concept called boxes which is basically a data storage unite which could be equivalent to a table in a traditional database. For this strategy we have created a new box in which we save and extract the products by products id. It uses key-value pair storage and also allows for persistent storage and uses thread-safe mechanisms, making them suitable for background operations. This implementation is useful as it allows us to show the user information even when no connection is available, and maintain a smooth flow throughout the app. 
 
+### Swift
+
+For the Swift application, the MyOrdersView implements a local storage strategy using UserDefaults to ensure a seamless user experience, even in offline scenarios. When the user has an internet connection, the app retrieves the latest order data from Firestore and saves it in UserDefaults for future access. If the user is offline, the app automatically retrieves and displays the orders stored in UserDefaults, ensuring data availability regardless of connectivity.
+
 ## 7.e. Multi-threading Strategy for Sprint 4
 
 ### Flutter
