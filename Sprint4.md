@@ -488,7 +488,7 @@ TODO
 
 ## 7.d. Local Storage Strategy for Sprint 4
 
-### Flutter implementation
+### Flutter
 
 For the Flutter application, we will use Hive as a NoSQL database to store products that will be shown when the user has no internet connection. This implementation will be done mainly for the MyOrders view in which the user can see all of the products he has rented/bought over time. Hive uses a concept called boxes which is basically a data storage unite which could be equivalent to a table in a traditional database. For this strategy we have created a new box in which we save and extract the products by products id. It uses key-value pair storage and also allows for persistent storage and uses thread-safe mechanisms, making them suitable for background operations. This implementation is useful as it allows us to show the user information even when no connection is available, and maintain a smooth flow throughout the app. 
 
@@ -501,7 +501,9 @@ TODO
 > [!NOTE]
 > Notice this strategy is not implemented on a new feature. This was allowed by Professor Vivian.
 
-TODO
+### Flutter
+
+For the flutter application we used a library for storage and caching of images, we used especially `cached_network_image`, so the images from the network are stored in a local directory for easy access and rendering. This change helps the app to load and run smoothly, because it doesn't need to fetch multiple times the same image from the network every time we load the same screen, also, it helps different screens that access the same image, for example after loading the home page if the user enters the detail view of a product the image is already loaded in the cache so it doesn't need to make another request for the image. Inside the app we only need to change all the `Image.network` to `CachedNetworkImage`, we can also personalize the placeholder while it loads and an error widget if the request failed.
 
 ## 8. Ethics Video
 
