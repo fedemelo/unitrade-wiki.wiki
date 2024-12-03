@@ -18,9 +18,10 @@ As in Sprint 3, the numbering of the sections in this document follows the numbe
   - [6 \& 7b. Business Questions](#6--7b-business-questions)
   - [7.c. Eventual Connectivity Strategy for Sprint 4](#7c-eventual-connectivity-strategy-for-sprint-4)
   - [7.d. Local Storage Strategy for Sprint 4](#7d-local-storage-strategy-for-sprint-4)
-    - [Flutter implementation](#flutter-implementation)
+    - [Flutter](#flutter)
   - [7.e. Multi-threading Strategy for Sprint 4](#7e-multi-threading-strategy-for-sprint-4)
   - [7.f. Caching Strategy for Sprint 4](#7f-caching-strategy-for-sprint-4)
+    - [Flutter](#flutter-1)
   - [8. Ethics Video](#8-ethics-video)
 
 
@@ -89,12 +90,6 @@ UniTrade is a marketplace app made for university students. It solves their prob
 UniTrade makes money through a smart mix of charging small fees on transactions (5%-10%), offering premium features, and showing ads that match student interests. Business questions from Sprint 3 and Sprint 4, such as analyzing where users shop (Favorites or Home View) and studying purchase habits by semester, help improve these strategies. For example, knowing which semester students are most likely to buy helps target ads better. By collecting and analyzing data from features like the "Favorites" list, the app gets smarter over time, giving students a better experience while also helping UniTrade grow as a business.
 
 ## 3. Micro-optimization Strategies
-
-***TODO***: How many micro-optimization strategies?
-
-***TODO***: "Design, implement and justify micro-optimization strategies within the app. For this you have tofirst evaluate the performance using the profiling tool before  the  micro-optimization  implementation,  then  implement  the  optimization, finally use the profiling tool again to test the modified feature. 
-
-Since you have to show the implementation of micro optimization, you have to show your code and the results on the profiling tool before implementing the micro-optimization, then you have to show also snippets of code for the implementation and also the results of the profiling tool."
 
 ### Swift App Micro-optimizations
 
@@ -472,19 +467,16 @@ The following table contains the business questions that were implemented for th
 
 ## 7.c. Eventual Connectivity Strategy for Sprint 4
 
-TODO
+Every single view in the application was implemented with an eventual connectivity strategy. For all existing views, eventual connectivity strategies have been described in [previous deliverables](#2-6--9c-eventual-connectivity). THe following table summarizes the eventual connectivity strategy for each new view implemented in Sprint 4.
+
 | Name                   | Strategies | Sprint 4? |
 | ---------------------- | ---------- | --------- |
-| Login View             |            |           |
-| Preferences Setup View |            |           |
-| Home View              |            |           |
-| Upload Product View    |            |           |
-| Profile View           |            |           |
-| Theme Settings         |            |           |
-| My Listings            |            |           |
+
 | My Favorites           |            | X         |
 | My Orders              | The eventual connectivity strategy that was followed for this view was **network falling back to local storage**. The application will first check if connection is available, if so it will request the users bought/rented products to display and also save them in local storage. In case no connection is available, it will then search local storage for previously saved products and display them instead indicating that the information might be outdated. In case there is nothing on local storage it will just display a message indicating that no connection is available, however this case is a rare case that the user will usually not encounter.           | X         |
-| Detail                 |            | X         |
+| Detail                 | The eventual connectivity strategy for this view ensures that all actions related to **BUY NOW** and **RENT NOW** work seamlessly under connectivity constraints: (1) If the user is offline and tries to perform these actions, a pop-up informs them of the lack of internet. That is, users are not allowed to buy or rent products without an internet connection, as that could potentially block other users from buying or renting the same product. (2) If the user is online, the app will proceed with the purchase or rental as usual. | X         |
+
+Let me know if further adjustments are needed!
 
 ## 7.d. Local Storage Strategy for Sprint 4
 
