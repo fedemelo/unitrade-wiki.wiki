@@ -203,11 +203,11 @@ The micro-optimization surprisingly was able to substantially optimize the memor
 
 The following graph shows the memory usage when a product is uploaded three times before the micro-optimization was implemented:
 
-TODO
+<img width="419" alt="Bildschirmfoto 2024-12-02 um 9 31 59 PM" src="https://github.com/user-attachments/assets/222a8501-6c96-4570-88e1-957042a9727c">
 
 The following graph shows the memory usage when a product is uploaded three times after the micro-optimization was implemented:
 
-TODO
+![Uploading Bildschirmfoto 2024-12-02 um 9.33.46 PM.png…]()
 
 
 ### Flutter App Micro-optimizations
