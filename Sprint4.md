@@ -13,7 +13,7 @@ As in Sprint 3, the numbering of the sections in this document follows the numbe
   - [2. Value Proposition](#2-value-proposition)
   - [3. Micro-optimization Strategies](#3-micro-optimization-strategies)
     - [Swift App Micro-optimizations](#swift-app-micro-optimizations)
-    - [Flutter App Micro-optimization](#flutter-app-micro-optimization)
+    - [Flutter App Micro-optimizations](#flutter-app-micro-optimizations)
   - [5. View Catalogue](#5-view-catalogue)
   - [6 \& 7b. Business Questions](#6--7b-business-questions)
   - [7.c. Eventual Connectivity Strategy for Sprint 4](#7c-eventual-connectivity-strategy-for-sprint-4)
@@ -99,7 +99,7 @@ Since you have to show the implementation of micro optimization, you have to sho
 
 
 
-### Flutter App Micro-optimization
+### Flutter App Micro-optimizations
 
 For the first micro-optimization, we decided to take a look into the package that the application is currently using for checking whether the device has connection or not (connection meaning either wifi or mobile data). Previously, our application was using `connectivity_plus` package in order to constantly monitor internet connection changes. However, we noticed during our development process that this service sometimes taking some time before actually notifying changes in the connection status of the devices. We did some tests inside the app to see how the package was performing and when toggling on/off the mobile data for the phone we got the following results:
 
