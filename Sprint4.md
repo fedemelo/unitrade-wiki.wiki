@@ -19,9 +19,12 @@ As in Sprint 3, the numbering of the sections in this document follows the numbe
   - [7.c. Eventual Connectivity Strategy for Sprint 4](#7c-eventual-connectivity-strategy-for-sprint-4)
   - [7.d. Local Storage Strategy for Sprint 4](#7d-local-storage-strategy-for-sprint-4)
     - [Flutter](#flutter)
+    - [Swift](#swift)
   - [7.e. Multi-threading Strategy for Sprint 4](#7e-multi-threading-strategy-for-sprint-4)
-  - [7.f. Caching Strategy for Sprint 4](#7f-caching-strategy-for-sprint-4)
     - [Flutter](#flutter-1)
+    - [Swift](#swift-1)
+  - [7.f. Caching Strategy for Sprint 4](#7f-caching-strategy-for-sprint-4)
+    - [Flutter](#flutter-2)
   - [8. Ethics Video](#8-ethics-video)
 
 
@@ -471,10 +474,10 @@ Every single view in the application was implemented with an eventual connectivi
 
 | Name                   | Strategies | Sprint 4? |
 | ---------------------- | ---------- | --------- |
-
-| My Favorites           |            | X         |
+| Overall | In all the screens of the aplication a banner was added to inform the user when there is no internet connection. This banner is shown when the app detects no internet connection and is shown above the bottom navigation bar, with a clear text and a no cknection icon. The banner disappears once the connection is reestablished. | X |
 | My Orders              | The eventual connectivity strategy that was followed for this view was **network falling back to local storage**. The application will first check if connection is available, if so it will request the users bought/rented products to display and also save them in local storage. In case no connection is available, it will then search local storage for previously saved products and display them instead indicating that the information might be outdated. In case there is nothing on local storage it will just display a message indicating that no connection is available, however this case is a rare case that the user will usually not encounter.           | X         |
 | Detail                 | The eventual connectivity strategy for this view ensures that all actions related to **BUY NOW** and **RENT NOW** work seamlessly under connectivity constraints: (1) If the user is offline and tries to perform these actions, a pop-up informs them of the lack of internet. That is, users are not allowed to buy or rent products without an internet connection, as that could potentially block other users from buying or renting the same product. (2) If the user is online, the app will proceed with the purchase or rental as usual. | X         |
+| My Favorites           | The eventual connectivity strategy for this view involves displaying a No Internet Connection screen with an icon when the user attempts to access it without internet. Once connectivity is restored, the favorite items are fetched and displayed. This approach ensures clarity for the user while avoiding confusion with outdated or unavailable data. Favorite products where not saved on local storage, as they are not critical information and the user can wait for the connection to be restored. | X         |
 
 Let me know if further adjustments are needed!
 
