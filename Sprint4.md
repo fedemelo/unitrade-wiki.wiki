@@ -414,7 +414,7 @@ TODO
 | Theme Settings         |            |           |
 | My Listings            |            |           |
 | My Favorites           |            | X         |
-| My Orders              |            | X         |
+| My Orders              | The eventual connectivity strategy that was followed for this view was **network falling back to local storage**. The application will first check if connection is available, if so it will request the users bought/rented products to display and also save them in local storage. In case no connection is available, it will then search local storage for previously saved products and display them instead indicating that the information might be outdated. In case there is nothing on local storage it will just display a message indicating that no connection is available, however this case is a rare case that the user will usually not encounter.           | X         |
 | Detail                 |            | X         |
 
 ## 7.d. Local Storage Strategy for Sprint 4
